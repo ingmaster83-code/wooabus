@@ -29,6 +29,36 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
 
+import threading
+# 일일 호출 한도(서비스당 10,000회) 소진 감지 — 소진 후엔 호출을 즉시 포기해서 6시간 작업 한도에 잘리지 않게 함
+DAILY_LIMIT = 10000
+QUOTA_OUT = threading.Event()
+_STATE = {"calls": 0, "streak": 0}
+_LOCK = threading.Lock()
+FAILED = object()  # 호출 실패(한도·오류) — "오늘 운행 없음(None)"과 구분해서 기존 시간표를 지우지 않음
+
+
+def reset_quota():
+    QUOTA_OUT.clear()
+    with _LOCK:
+        _STATE["calls"] = 0
+        _STATE["streak"] = 0
+
+
+def _mark_fail():
+    with _LOCK:
+        _STATE["streak"] += 1
+        if _STATE["streak"] >= 3 and not QUOTA_OUT.is_set():
+            QUOTA_OUT.set()
+            print(f"  [한도 소진 추정] 연속 실패 3회 — 이후 호출 생략 (이번 실행 호출 {_STATE['calls']}회)")
+
+
+def probe_budget(cap):
+    with _LOCK:
+        used = _STATE["calls"]
+    return max(0, min(cap, DAILY_LIMIT - used - 300))
+
+
 def _need_key():
     import os, sys
     return os.environ.get("DATA_GO_KR_API_KEY") or sys.exit("환경변수 DATA_GO_KR_API_KEY 가 필요합니다(키를 코드에 넣지 마세요).")
@@ -70,16 +100,23 @@ def get(base, op, params, attempt=1):
     p = dict(params)
     p["serviceKey"] = SERVICE_KEY
     p["_type"] = "json"
+    if QUOTA_OUT.is_set():
+        return None
+    with _LOCK:
+        _STATE["calls"] += 1
     try:
         r = requests.get(f"{base}/{op}", params=p, timeout=15)
         if r.status_code == 429:
             if attempt >= 6:
                 print(f"  [실패-429] {op} {params}")
-                return []
+                _mark_fail()
+                return None
             time.sleep(4 * attempt)
             return get(base, op, params, attempt + 1)
         r.raise_for_status()
         data = r.json()
+        with _LOCK:
+            _STATE["streak"] = 0
         body = data.get("response", {}).get("body", {})
         items = body.get("items")
         if not items:
@@ -91,14 +128,15 @@ def get(base, op, params, attempt=1):
     except Exception as e:
         if attempt >= 3:
             print(f"  [실패] {op} {params}: {e}")
-            return []
+            _mark_fail()
+            return None
         time.sleep(2 * attempt)
         return get(base, op, params, attempt + 1)
 
 
 def fetch_all_terminals(base, op, extra=None):
     """터미널은 목록이 numOfRows 한 번에 다 받아지는 규모(수백 건)라 페이지네이션 없이 처리."""
-    return get(base, op, {"numOfRows": 2000, "pageNo": 1, **(extra or {})})
+    return get(base, op, {"numOfRows": 2000, "pageNo": 1, **(extra or {})}) or []
 
 
 def pick_major(terminals, name_key="terminalNm"):
@@ -111,10 +149,14 @@ def pick_major(terminals, name_key="terminalNm"):
 
 
 def probe_route(base, dep_id, arr_id, dep_nm, arr_nm):
+    if QUOTA_OUT.is_set():
+        return FAILED
     time.sleep(REQUEST_DELAY)
     items = get(base, "GetStrtpntAlocFndExpbusInfo" if base == EXPRESS_BASE
                 else "GetStrtpntAlocFndSuberbsBusInfo",
                 {"depTerminalId": dep_id, "arrTerminalId": arr_id, "numOfRows": 200, "pageNo": 1})
+    if items is None:
+        return FAILED
     if not items:
         return None
     trips = []
@@ -146,9 +188,14 @@ def save_json(path, obj):
 
 def process_category(label, base, terminal_op, terminals_file, routes_file, tested_file, name_key, daily_mode):
     print(f"\n=== {label} ===")
+    reset_quota()  # 고속·시외는 서비스(한도)가 따로
     terminals = fetch_all_terminals(base, terminal_op)
+    if len(terminals) < 50:  # 조회 실패 — 기존 목록 사용
+        print(f"  터미널 목록 조회 실패({len(terminals)}개) — 기존 목록 사용")
+        terminals = load_json(DATA_DIR / terminals_file, [])
+    else:
+        save_json(DATA_DIR / terminals_file, terminals)
     print(f"  전체 터미널 {len(terminals)}개 수집")
-    save_json(DATA_DIR / terminals_file, terminals)
 
     majors = pick_major(terminals, name_key)
     # 터미널ID 기준 dedupe
@@ -180,7 +227,9 @@ def process_category(label, base, terminal_op, terminals_file, routes_file, test
         futs = [ex.submit(_refresh, k) for k in refresh_keys]
         for i, fut in enumerate(as_completed(futs), 1):
             key, res = fut.result()
-            if res:
+            if res is FAILED:
+                pass  # 호출 실패 — 기존 시간표 유지
+            elif res:
                 routes_by_key[key] = res
                 refreshed += 1
             else:
@@ -198,7 +247,7 @@ def process_category(label, base, terminal_op, terminals_file, routes_file, test
     #                (예전에 탐색해서 노선이 없던 조합도 30일 지나면 재시도 — 신설 노선 반영)
     if daily_mode:
         pending_pool = terminals
-        budget = NEW_PROBE_BUDGET
+        budget = probe_budget(NEW_PROBE_BUDGET)
         stale_after_days = 30
     else:
         pending_pool = uniq_majors
@@ -245,6 +294,8 @@ def process_category(label, base, terminal_op, terminals_file, routes_file, test
         futs = [ex.submit(_probe, c) for c in candidates]
         for i, fut in enumerate(as_completed(futs), 1):
             key, res = fut.result()
+            if res is FAILED:
+                continue  # 호출 실패 — 다음에 다시 탐색
             tested[key] = {"date": TODAY}
             if res:
                 routes_by_key[key] = res
@@ -256,7 +307,7 @@ def process_category(label, base, terminal_op, terminals_file, routes_file, test
     final_routes = [r for r in routes_by_key.values()]
     save_json(DATA_DIR / routes_file, final_routes)
     save_json(DATA_DIR / tested_file, tested)
-    print(f"  저장 완료: 총 {len(final_routes)}개 노선 -> {routes_file}")
+    print(f"  저장 완료: 총 {len(final_routes)}개 노선 -> {routes_file} (API 호출 {_STATE['calls']}회, 한도소진={QUOTA_OUT.is_set()})")
 
 
 def main():
