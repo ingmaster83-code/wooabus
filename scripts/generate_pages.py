@@ -75,6 +75,7 @@ HEADER_TMPL = """<header>
 """
 
 MOBILE_AD = """<div class="mobile-top-ad">
+  <div class="ad-label">광고</div>
   <ins class="adsbygoogle" style="display:block;width:100%;min-height:60px"
     data-ad-client="ca-pub-6464921081676309"
     data-ad-slot="7080296704"
@@ -83,7 +84,10 @@ MOBILE_AD = """<div class="mobile-top-ad">
   <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
 </div>"""
 
-MID_AD = """<div style="margin:24px 0;">
+RELATED_HTML = '<!-- crosslinks-2026-11 --><section class="wooa-related" style="max-width:1100px;margin:32px auto 8px;padding:0 16px"><h2 style="font-size:1.05rem;margin:0 0 10px">함께 보면 좋은 우아하우스 서비스</h2><div style="display:flex;flex-wrap:wrap;gap:8px"><a href="https://wooastay.wooahouse.com/" style="display:inline-block;padding:6px 12px;border:1px solid rgba(128,128,128,.35);border-radius:999px;font-size:.88rem;text-decoration:none;color:inherit">우아숙박 모텔·호텔·펜션</a><a href="https://wooametro.wooahouse.com/" style="display:inline-block;padding:6px 12px;border:1px solid rgba(128,128,128,.35);border-radius:999px;font-size:.88rem;text-decoration:none;color:inherit">우아지하철 지하철 혼잡도·첫차 막차</a><a href="https://wooasplash.wooahouse.com/" style="display:inline-block;padding:6px 12px;border:1px solid rgba(128,128,128,.35);border-radius:999px;font-size:.88rem;text-decoration:none;color:inherit">우아스플래시 해수욕장·계곡</a><a href="https://wooatide.wooahouse.com/" style="display:inline-block;padding:6px 12px;border:1px solid rgba(128,128,128,.35);border-radius:999px;font-size:.88rem;text-decoration:none;color:inherit">우아물때 물때표</a><a href="https://wooacourse.wooahouse.com/" style="display:inline-block;padding:6px 12px;border:1px solid rgba(128,128,128,.35);border-radius:999px;font-size:.88rem;text-decoration:none;color:inherit">우아여행코스 여행 코스</a><a href="https://wooarest.wooahouse.com/" style="display:inline-block;padding:6px 12px;border:1px solid rgba(128,128,128,.35);border-radius:999px;font-size:.88rem;text-decoration:none;color:inherit">우아휴양림 자연휴양림</a><a href="https://wooastreet.wooahouse.com/" style="display:inline-block;padding:6px 12px;border:1px solid rgba(128,128,128,.35);border-radius:999px;font-size:.88rem;text-decoration:none;color:inherit">우아거리 이색거리·골목</a></div></section>\n'  # apply_crosslinks.py 블록(크론 재생성 때도 유지)
+
+MID_AD = """<div class="ad-wrap" style="margin:32px 0;">
+<div class="ad-label">광고</div>
 <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6464921081676309" data-ad-slot="7080296704" data-ad-format="auto" data-full-width-responsive="true"></ins>
 <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
 </div>"""
@@ -290,7 +294,7 @@ def gen_city_page(sido, sigungu, routes):
 <aside class="tool-sidebar"></aside>
 </div>
 
-{COUPANG_HTML}{COUPANG_DISCLOSURE_INLINE}<footer class="footer" data-root="../../"></footer>
+{COUPANG_HTML}{COUPANG_DISCLOSURE_INLINE}{RELATED_HTML}<footer class="footer" data-root="../../"></footer>
 
 <script src="../../js/wooahouse-originals-tool.js"></script>
 <script src="../../js/wooa-sidebar.js"></script>
@@ -369,7 +373,7 @@ def gen_sido_page(sido, city_map):
 <aside class="tool-sidebar"></aside>
 </div>
 
-{COUPANG_HTML}{COUPANG_DISCLOSURE_INLINE}<footer class="footer" data-root="../"></footer>
+{COUPANG_HTML}{COUPANG_DISCLOSURE_INLINE}{RELATED_HTML}<footer class="footer" data-root="../"></footer>
 
 <script src="../js/wooahouse-originals-tool.js"></script>
 <script src="../js/wooa-sidebar.js"></script>
@@ -460,7 +464,7 @@ def gen_index(sido_map):
   <aside class="index-sidebar"></aside>
 </div>
 
-{COUPANG_HTML}{COUPANG_DISCLOSURE_INLINE}<footer class="footer" data-root=""></footer>
+{COUPANG_HTML}{COUPANG_DISCLOSURE_INLINE}{RELATED_HTML}<footer class="footer" data-root=""></footer>
 
 <script src="js/wooahouse-originals-tool.js"></script>
 <script src="js/wooa-sidebar.js"></script>

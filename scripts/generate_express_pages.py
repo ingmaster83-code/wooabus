@@ -19,7 +19,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 from generate_pages import (  # noqa: E402
     page_head, HEADER_TMPL, HEAD_COMMON, BASE_URL, SITE_NAME, YEAR, TODAY,
-    COUPANG_HTML, COUPANG_DISCLOSURE_INLINE, MOBILE_AD,
+    COUPANG_HTML, COUPANG_DISCLOSURE_INLINE, MOBILE_AD, RELATED_HTML,
 )
 
 ROOT = Path(__file__).parent.parent
@@ -133,7 +133,7 @@ def wrap_side(body):
 
 
 def footer_html(root):
-    return f"""{COUPANG_HTML}{COUPANG_DISCLOSURE_INLINE}<footer class="footer" data-root="{root}"></footer>
+    return f"""{COUPANG_HTML}{COUPANG_DISCLOSURE_INLINE}{RELATED_HTML}<footer class="footer" data-root="{root}"></footer>
 
 <script src="{root}js/wooahouse-originals-tool.js"></script>
 <script src="{root}js/wooa-sidebar.js"></script>
@@ -191,12 +191,12 @@ def gen_route_page(cat_label, cat_slug, route, book_label, book_url):
   <h1 style="font-size:1.45rem;font-weight:800;margin-bottom:6px;">{CAT_ICON.get(cat_label, "🚌")} {dep_nm} → {arr_nm} {cat_label}</h1>
   <p style="color:#374151;line-height:1.75;margin:12px 0 20px;">{intro}</p>
 
-  {MOBILE_AD}
-
   <div style="margin:20px 0;">
     <a href="{book_url}" style="display:block;text-align:center;padding:14px;border-radius:10px;background:#0D9488;color:#fff;font-weight:700;text-decoration:none;">🎫 {book_label}에서 예매하기 →</a>
     {'<p style="text-align:center;font-size:.78rem;color:#9CA3AF;margin-top:6px;">SRT(수서고속철도) 구간은 <a href="https://etk.srail.kr" style="color:#9CA3AF;">SRT 홈페이지</a>에서도 확인해보세요.</p>' if cat_label == '기차' else ''}
   </div>
+
+  <div style="margin:32px 0 8px;">{MOBILE_AD}</div>
 
   <h2 style="font-size:1.05rem;font-weight:700;margin:24px 0 10px;">오늘({TODAY}) 시간표</h2>
   {route_table_html(route)}
@@ -256,7 +256,7 @@ def gen_terminal_page(cat_label, cat_slug, term_nm, term_id, routes_from, book_l
   <h1 style="font-size:1.4rem;font-weight:800;margin-bottom:6px;">{CAT_ICON.get(cat_label, "🚏")} {term_nm} {cat_label} 시간표</h1>
   <p style="color:#6B7280;font-size:.92rem;margin-bottom:20px;">{term_nm}에서 출발하는 노선 {len(routes_from)}개</p>
 
-  {MOBILE_AD}
+  <div style="margin:8px 0 28px;">{MOBILE_AD}</div>
 
   <div>{"".join(rows) if rows else '<p style="color:#6B7280;">등록된 노선이 없습니다.</p>'}</div>
 
@@ -284,7 +284,7 @@ def gen_category_index(cat_label, cat_slug, terminals_with_routes, book_label, b
   <h1 style="font-size:1.5rem;font-weight:800;margin-bottom:8px;">{CAT_ICON.get(cat_label, "🚌")} 전국 {cat_label} 시간표</h1>
   <p style="color:#6B7280;margin-bottom:20px;">출발 {stop_word(cat_label)}을(를) 선택하면 해당 {stop_word(cat_label)}에서 가는 전체 노선을 볼 수 있어요.</p>
 
-  {MOBILE_AD}
+  <div style="margin:8px 0 28px;">{MOBILE_AD}</div>
 
   <div style="background:#F9FAFB;border-radius:12px;padding:18px;margin:16px 0 28px;">
     <label style="font-size:.85rem;font-weight:600;color:#374151;">출발 {stop_word(cat_label)}</label>

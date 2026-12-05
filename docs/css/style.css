@@ -126,7 +126,8 @@ nav a:hover { background: rgba(255,255,255,0.18); color: white; }
 /* ───── Mobile Top Ad ───── */
 .mobile-top-ad {
   display: none;
-  padding: 8px 16px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
   background: white;
   border-bottom: 1px solid var(--border);
   text-align: center;
@@ -714,3 +715,7 @@ nav a:hover { background: rgba(255,255,255,0.18); color: white; }
   .forms-grid { grid-template-columns: repeat(2, 1fr); }
   .info-grid { grid-template-columns: 1fr 1fr; }
 }
+
+/* ───── 광고 라벨·여백 (우발 클릭 방지) ───── */
+.ad-label { font-size: 11px; line-height: 1; color: #9CA3AF; text-align: center; margin: 0 0 6px; letter-spacing: .08em; }
+.ad-wrap:has(ins.adsbygoogle[data-ad-status="unfilled"]), .mobile-top-ad:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none !important; }
