@@ -368,12 +368,20 @@
   "terminalNm": "평택"
  },
  {
+  "terminalId": "NAEK185",
+  "terminalNm": "양주옥정"
+ },
+ {
   "terminalId": "NAEK186",
   "terminalNm": "운천"
  },
  {
   "terminalId": "NAEK187",
   "terminalNm": "장현"
+ },
+ {
+  "terminalId": "NAEK188",
+  "terminalNm": "고석정"
  },
  {
   "terminalId": "NAEK190",
@@ -430,6 +438,10 @@
  {
   "terminalId": "NAEK222",
   "terminalNm": "정선"
+ },
+ {
+  "terminalId": "NAEK223",
+  "terminalNm": "정선남면환승센터"
  },
  {
   "terminalId": "NAEK230",
@@ -1212,6 +1224,10 @@
   "terminalNm": "호남제일"
  },
  {
+  "terminalId": "NAEK606",
+  "terminalNm": "전주역"
+ },
+ {
   "terminalId": "NAEK609",
   "terminalNm": "전주시외"
  },
@@ -1545,7 +1561,7 @@
  },
  {
   "terminalId": "NAEK850",
-  "terminalNm": "점촌"
+  "terminalNm": "점촌(문경시청)"
  },
  {
   "terminalId": "NAEK851",
