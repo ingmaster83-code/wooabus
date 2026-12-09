@@ -381,6 +381,10 @@ def main():
         all_urls.extend(urls)
         total += n
     merge_sitemap(all_urls)
+    # 도착지별 허브 (강릉행 고속버스 등)
+    sys.modules.setdefault("generate_express_pages", sys.modules[__name__])
+    import add_arrival_pages
+    add_arrival_pages.run()
     print(f"\n총 {total}개 고속버스/시외버스/기차 페이지 생성, sitemap {len(all_urls)}개 URL 추가")
 
 
