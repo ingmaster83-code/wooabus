@@ -164,6 +164,10 @@
   "terminalNm": "병점역"
  },
  {
+  "terminalId": "NAEK129",
+  "terminalNm": "동천(경부)"
+ },
+ {
   "terminalId": "NAEK130",
   "terminalNm": "안성"
  },
