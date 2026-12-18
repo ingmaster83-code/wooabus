@@ -60,26 +60,6 @@
   "cityName": "서울특별시"
  },
  {
-  "terminalId": "NAT011154",
-  "terminalNm": "전의",
-  "cityName": "세종특별자치시"
- },
- {
-  "terminalId": "NAT011298",
-  "terminalNm": "조치원",
-  "cityName": "세종특별자치시"
- },
- {
-  "terminalId": "NAT011403",
-  "terminalNm": "부강",
-  "cityName": "세종특별자치시"
- },
- {
-  "terminalId": "NAT011079",
-  "terminalNm": "소정리",
-  "cityName": "세종특별자치시"
- },
- {
   "terminalId": "NAT014281",
   "terminalNm": "구포",
   "cityName": "부산광역시"
@@ -253,286 +233,6 @@
   "terminalId": "NAT750781",
   "terminalNm": "북울산",
   "cityName": "울산광역시"
- },
- {
-  "terminalId": "NAT010415",
-  "terminalNm": "수원",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT010754",
-  "terminalNm": "평택",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT020524",
-  "terminalNm": "양평",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT010239",
-  "terminalNm": "안양",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT010570",
-  "terminalNm": "오산",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT140098",
-  "terminalNm": "퇴계원",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT140277",
-  "terminalNm": "마석",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT140362",
-  "terminalNm": "대성리",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT140436",
-  "terminalNm": "청평",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT140576",
-  "terminalNm": "가평",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT020178",
-  "terminalNm": "덕소",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT020641",
-  "terminalNm": "용문",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT020677",
-  "terminalNm": "지평",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT020845",
-  "terminalNm": "양동",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT020760",
-  "terminalNm": "일신",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT010670",
-  "terminalNm": "서정리",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT020803",
-  "terminalNm": "매곡",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT020884",
-  "terminalNm": "삼산",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT140133",
-  "terminalNm": "사릉",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT140214",
-  "terminalNm": "평내호평",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT130312",
-  "terminalNm": "의정부",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT130888",
-  "terminalNm": "신탄리",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT020471",
-  "terminalNm": "아신",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT020717",
-  "terminalNm": "석불",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT110147",
-  "terminalNm": "행신",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT110165",
-  "terminalNm": "능곡",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT110180",
-  "terminalNm": "대곡",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT110249",
-  "terminalNm": "일산",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT110265",
-  "terminalNm": "탄현",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT110407",
-  "terminalNm": "파주",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT110460",
-  "terminalNm": "문산",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT110520",
-  "terminalNm": "임진강",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT110557",
-  "terminalNm": "도라산",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT130531",
-  "terminalNm": "동두천",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT130556",
-  "terminalNm": "소요산",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT130597",
-  "terminalNm": "초성리",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT130627",
-  "terminalNm": "한탄강",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT130652",
-  "terminalNm": "전곡",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT130738",
-  "terminalNm": "연천",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT130774",
-  "terminalNm": "신망리",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT130844",
-  "terminalNm": "대광리",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT150057",
-  "terminalNm": "원릉",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT150167",
-  "terminalNm": "일영",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT150191",
-  "terminalNm": "장흥",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT150231",
-  "terminalNm": "송추",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NATH10219",
-  "terminalNm": "광명",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT250428",
-  "terminalNm": "부발",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT280090",
-  "terminalNm": "가남",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT250007",
-  "terminalNm": "판교(경기)",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT460000",
-  "terminalNm": "서화성",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT460073",
-  "terminalNm": "화성시청",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT460187",
-  "terminalNm": "향남",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT460378",
-  "terminalNm": "안중",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NATH30326",
-  "terminalNm": "동탄",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT110497",
-  "terminalNm": "운천",
-  "cityName": "경기도"
- },
- {
-  "terminalId": "NAT060121",
-  "terminalNm": "부천",
-  "cityName": "경기도"
  },
  {
   "terminalId": "NAT601605",
@@ -915,84 +615,134 @@
   "cityName": "충청북도"
  },
  {
-  "terminalId": "NAT030718",
-  "terminalNm": "함열",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT010971",
+  "terminalNm": "천안",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT030879",
-  "terminalNm": "익산",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT030396",
+  "terminalNm": "연산",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT031056",
-  "terminalNm": "김제",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT030508",
+  "terminalNm": "논산",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT031179",
-  "terminalNm": "신태인",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT030607",
+  "terminalNm": "강경",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT031314",
-  "terminalNm": "정읍",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT080147",
+  "terminalNm": "온양온천",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT040133",
-  "terminalNm": "삼례",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT080309",
+  "terminalNm": "도고온천",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT040257",
-  "terminalNm": "전주",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT080353",
+  "terminalNm": "신례원",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT040536",
-  "terminalNm": "임실",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT080402",
+  "terminalNm": "예산",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT040667",
-  "terminalNm": "오수",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT080492",
+  "terminalNm": "삽교",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT040868",
-  "terminalNm": "남원",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT080622",
+  "terminalNm": "홍성",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT030667",
-  "terminalNm": "용동",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT080749",
+  "terminalNm": "광천",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT040173",
-  "terminalNm": "동산",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT080952",
+  "terminalNm": "대천",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT040352",
-  "terminalNm": "신리",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT081240",
+  "terminalNm": "판교(충남)",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT040496",
-  "terminalNm": "관촌",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT081343",
+  "terminalNm": "서천",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT081388",
-  "terminalNm": "군산",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT030254",
+  "terminalNm": "계룡",
+  "cityName": "충청남도"
  },
  {
-  "terminalId": "NAT320131",
-  "terminalNm": "대야",
-  "cityName": "전북특별자치도"
+  "terminalId": "NAT340090",
+  "terminalNm": "연무대",
+  "cityName": "충청남도"
+ },
+ {
+  "terminalId": "NAT010848",
+  "terminalNm": "성환",
+  "cityName": "충청남도"
+ },
+ {
+  "terminalId": "NAT080827",
+  "terminalNm": "청소",
+  "cityName": "충청남도"
+ },
+ {
+  "terminalId": "NAT080216",
+  "terminalNm": "신창",
+  "cityName": "충청남도"
+ },
+ {
+  "terminalId": "NATH10960",
+  "terminalNm": "천안아산",
+  "cityName": "충청남도"
+ },
+ {
+  "terminalId": "NAT080045",
+  "terminalNm": "아산",
+  "cityName": "충청남도"
+ },
+ {
+  "terminalId": "NAT081318",
+  "terminalNm": "장항",
+  "cityName": "충청남도"
+ },
+ {
+  "terminalId": "NATH20438",
+  "terminalNm": "공주",
+  "cityName": "충청남도"
+ },
+ {
+  "terminalId": "NAT081099",
+  "terminalNm": "웅천",
+  "cityName": "충청남도"
+ },
+ {
+  "terminalId": "NAT460553",
+  "terminalNm": "인주",
+  "cityName": "충청남도"
+ },
+ {
+  "terminalId": "NAT460641",
+  "terminalNm": "합덕",
+  "cityName": "충청남도"
  },
  {
   "terminalId": "NAT031486",
