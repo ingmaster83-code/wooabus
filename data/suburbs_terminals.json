@@ -1,5 +1,2060 @@
 [
  {
+  "terminalId": "NAI1582901",
+  "cityName": "경기도",
+  "terminalNm": "군포시청"
+ },
+ {
+  "terminalId": "NAI1586201",
+  "cityName": "경기도",
+  "terminalNm": "군포(산본)"
+ },
+ {
+  "terminalId": "NAI1588001",
+  "cityName": "경기도",
+  "terminalNm": "군포"
+ },
+ {
+  "terminalId": "NAI1606601",
+  "cityName": "경기도",
+  "terminalNm": "의왕TG"
+ },
+ {
+  "terminalId": "NAI1607801",
+  "cityName": "경기도",
+  "terminalNm": "의왕"
+ },
+ {
+  "terminalId": "NAI1622801",
+  "cityName": "경기도",
+  "terminalNm": "수원광교박물관"
+ },
+ {
+  "terminalId": "NAI1625001",
+  "cityName": "경기도",
+  "terminalNm": "장안문"
+ },
+ {
+  "terminalId": "NAI1630901",
+  "cityName": "경기도",
+  "terminalNm": "연수원"
+ },
+ {
+  "terminalId": "NAI1636301",
+  "cityName": "경기도",
+  "terminalNm": "당수동"
+ },
+ {
+  "terminalId": "NAI1640001",
+  "cityName": "경기도",
+  "terminalNm": "호매실도서관"
+ },
+ {
+  "terminalId": "NAI1641901",
+  "cityName": "경기도",
+  "terminalNm": "성균관대"
+ },
+ {
+  "terminalId": "NAI1645502",
+  "cityName": "경기도",
+  "terminalNm": "수원역(공항)"
+ },
+ {
+  "terminalId": "NAI1648801",
+  "cityName": "경기도",
+  "terminalNm": "해든호텔 하이엔드수원"
+ },
+ {
+  "terminalId": "NAI1649102",
+  "cityName": "경기도",
+  "terminalNm": "이비스앰버서더수원"
+ },
+ {
+  "terminalId": "NAI1649801",
+  "cityName": "경기도",
+  "terminalNm": "동수원(공항버스터미널)"
+ },
+ {
+  "terminalId": "NAI1650001",
+  "cityName": "경기도",
+  "terminalNm": "아주대"
+ },
+ {
+  "terminalId": "NAI1650801",
+  "cityName": "경기도",
+  "terminalNm": "신풍초등학교.자연앤데시앙"
+ },
+ {
+  "terminalId": "NAI1654501",
+  "cityName": "경기도",
+  "terminalNm": "영통(더마레보호텔)공항행"
+ },
+ {
+  "terminalId": "NAI1658503",
+  "cityName": "경기도",
+  "terminalNm": "수원TR(공항)"
+ },
+ {
+  "terminalId": "NAI1663601",
+  "cityName": "경기도",
+  "terminalNm": "영신여고앞"
+ },
+ {
+  "terminalId": "NAI1668301",
+  "cityName": "경기",
+  "terminalNm": "래미안영통마크원1단지"
+ },
+ {
+  "terminalId": "NAI1670301",
+  "cityName": "경기도",
+  "terminalNm": "영통(더마레보호텔)"
+ },
+ {
+  "terminalId": "NAI1684201",
+  "cityName": "경기도",
+  "terminalNm": "수지지역난방공사"
+ },
+ {
+  "terminalId": "NAI1686701",
+  "cityName": "경기도",
+  "terminalNm": "죽전역"
+ },
+ {
+  "terminalId": "NAI1689001",
+  "cityName": "경기도",
+  "terminalNm": "단국대(죽전캠퍼스)"
+ },
+ {
+  "terminalId": "NAI1689603",
+  "cityName": "경기도",
+  "terminalNm": "용인포은아트홀(죽전역)"
+ },
+ {
+  "terminalId": "NAI1690801",
+  "cityName": "경기도",
+  "terminalNm": "연원마을"
+ },
+ {
+  "terminalId": "NAI1694401",
+  "cityName": "경기도",
+  "terminalNm": "광교마을"
+ },
+ {
+  "terminalId": "NAI1694903",
+  "cityName": "경기도",
+  "terminalNm": "신갈버스정류장(경부하행)"
+ },
+ {
+  "terminalId": "NAI1695902",
+  "cityName": "경기도",
+  "terminalNm": "어정역"
+ },
+ {
+  "terminalId": "NAI1697301",
+  "cityName": "경기도",
+  "terminalNm": "신갈(수원)"
+ },
+ {
+  "terminalId": "NAI1697904",
+  "cityName": "경기도",
+  "terminalNm": "강남대역"
+ },
+ {
+  "terminalId": "NAI1700301",
+  "cityName": "경기도",
+  "terminalNm": "동백"
+ },
+ {
+  "terminalId": "NAI1701702",
+  "cityName": "경기도",
+  "terminalNm": "용인대"
+ },
+ {
+  "terminalId": "NAI1702301",
+  "cityName": "경기도",
+  "terminalNm": "에버랜드"
+ },
+ {
+  "terminalId": "NAI1705801",
+  "cityName": "경기",
+  "terminalNm": "명지대"
+ },
+ {
+  "terminalId": "NAI1706402",
+  "cityName": "경기도",
+  "terminalNm": "기흥역(분당선)"
+ },
+ {
+  "terminalId": "NAI1706702",
+  "cityName": "경기도",
+  "terminalNm": "수원IC"
+ },
+ {
+  "terminalId": "NAI1709401",
+  "cityName": "경기도",
+  "terminalNm": "신갈(용인)"
+ },
+ {
+  "terminalId": "NAI1711601",
+  "cityName": "경기도",
+  "terminalNm": "곽터"
+ },
+ {
+  "terminalId": "NAI1711604",
+  "cityName": "경기도",
+  "terminalNm": "닥상"
+ },
+ {
+  "terminalId": "NAI1714501",
+  "cityName": "경기도",
+  "terminalNm": "신평리"
+ },
+ {
+  "terminalId": "NAI1715801",
+  "cityName": "경기도",
+  "terminalNm": "양지"
+ },
+ {
+  "terminalId": "NAI1715901",
+  "cityName": "경기도",
+  "terminalNm": "죽산"
+ },
+ {
+  "terminalId": "NAI1716701",
+  "cityName": "경기도",
+  "terminalNm": "좌찬"
+ },
+ {
+  "terminalId": "NAI1730301",
+  "cityName": "경기도",
+  "terminalNm": "수광리"
+ },
+ {
+  "terminalId": "NAI1730801",
+  "cityName": "경기도",
+  "terminalNm": "도예촌"
+ },
+ {
+  "terminalId": "NAI1732401",
+  "cityName": "경기도",
+  "terminalNm": "부발"
+ },
+ {
+  "terminalId": "NAI1733602",
+  "cityName": "경기도",
+  "terminalNm": "가남"
+ },
+ {
+  "terminalId": "NAI1738702",
+  "cityName": "경기도",
+  "terminalNm": "오천(3)"
+ },
+ {
+  "terminalId": "NAI1738902",
+  "cityName": "경기도",
+  "terminalNm": "청강대"
+ },
+ {
+  "terminalId": "NAI1740601",
+  "cityName": "경기도",
+  "terminalNm": "테르메덴"
+ },
+ {
+  "terminalId": "NAI1741401",
+  "cityName": "경기도",
+  "terminalNm": "이황리"
+ },
+ {
+  "terminalId": "NAI1750101",
+  "cityName": "경기도",
+  "terminalNm": "산정리"
+ },
+ {
+  "terminalId": "NAI1750104",
+  "cityName": "경기도",
+  "terminalNm": "난실리"
+ },
+ {
+  "terminalId": "NAI1751601",
+  "cityName": "경기도",
+  "terminalNm": "동아방송대"
+ },
+ {
+  "terminalId": "NAI1752001",
+  "cityName": "경기도",
+  "terminalNm": "두원공대"
+ },
+ {
+  "terminalId": "NAI1754201",
+  "cityName": "경기도",
+  "terminalNm": "소내리"
+ },
+ {
+  "terminalId": "NAI1754701",
+  "cityName": "경기도",
+  "terminalNm": "중앙대(안성)"
+ },
+ {
+  "terminalId": "NAI1756101",
+  "cityName": "경기도",
+  "terminalNm": "공도"
+ },
+ {
+  "terminalId": "NAI1756202",
+  "cityName": "경기도",
+  "terminalNm": "풍림아파트(안성)"
+ },
+ {
+  "terminalId": "NAI1758501",
+  "cityName": "경기도",
+  "terminalNm": "안성"
+ },
+ {
+  "terminalId": "NAI1759101",
+  "cityName": "경기도",
+  "terminalNm": "안성시민회관"
+ },
+ {
+  "terminalId": "NAI1772001",
+  "cityName": "경기도",
+  "terminalNm": "동부아파트(송탄)"
+ },
+ {
+  "terminalId": "NAI1775601",
+  "cityName": "경기도",
+  "terminalNm": "송탄"
+ },
+ {
+  "terminalId": "NAI1779403",
+  "cityName": "경기도",
+  "terminalNm": "덕지사"
+ },
+ {
+  "terminalId": "NAI1780601",
+  "cityName": "경기도",
+  "terminalNm": "청북고등학교"
+ },
+ {
+  "terminalId": "NAI1781103",
+  "cityName": "경기도",
+  "terminalNm": "청북공단"
+ },
+ {
+  "terminalId": "NAI1781601",
+  "cityName": "경기도",
+  "terminalNm": "반룡한의원"
+ },
+ {
+  "terminalId": "NAI1781704",
+  "cityName": "경기도",
+  "terminalNm": "금곡리(평택시)"
+ },
+ {
+  "terminalId": "NAI1782401",
+  "cityName": "경기도",
+  "terminalNm": "평택지제역"
+ },
+ {
+  "terminalId": "NAI1791701",
+  "cityName": "경기도",
+  "terminalNm": "평택역"
+ },
+ {
+  "terminalId": "NAI1793501",
+  "cityName": "경기도",
+  "terminalNm": "안중오거리"
+ },
+ {
+  "terminalId": "NAI1795801",
+  "cityName": "경기도",
+  "terminalNm": "포승공단"
+ },
+ {
+  "terminalId": "NAI1798301",
+  "cityName": "경기도",
+  "terminalNm": "안정리"
+ },
+ {
+  "terminalId": "NAI1810601",
+  "cityName": "경기도",
+  "terminalNm": "세마역(오산)"
+ },
+ {
+  "terminalId": "NAI1810804",
+  "cityName": "경기도",
+  "terminalNm": "세교고인돌공원"
+ },
+ {
+  "terminalId": "NAI1811402",
+  "cityName": "경기도",
+  "terminalNm": "오산대역후문"
+ },
+ {
+  "terminalId": "NAI1812602",
+  "cityName": "경기도",
+  "terminalNm": "세교2지구7단지"
+ },
+ {
+  "terminalId": "NAI1813203",
+  "cityName": "경기도",
+  "terminalNm": "운암주공1단지"
+ },
+ {
+  "terminalId": "NAI1813901",
+  "cityName": "경기도",
+  "terminalNm": "신양아파트사거리"
+ },
+ {
+  "terminalId": "NAI1823702",
+  "cityName": "경기도",
+  "terminalNm": "화성(새솔동)"
+ },
+ {
+  "terminalId": "NAI1829201",
+  "cityName": "경기도",
+  "terminalNm": "쌍학리"
+ },
+ {
+  "terminalId": "NAI1830201",
+  "cityName": "경기도",
+  "terminalNm": "봉담중심상가"
+ },
+ {
+  "terminalId": "NAI1831602",
+  "cityName": "경기도",
+  "terminalNm": "봉담국민체육센터"
+ },
+ {
+  "terminalId": "NAI1833101",
+  "cityName": "경기도",
+  "terminalNm": "장안대학교"
+ },
+ {
+  "terminalId": "NAI1834301",
+  "cityName": "경기도",
+  "terminalNm": "신일해피트리2차(봉담)"
+ },
+ {
+  "terminalId": "NAI1839701",
+  "cityName": "경기도",
+  "terminalNm": "병점중심상가"
+ },
+ {
+  "terminalId": "NAI1841201",
+  "cityName": "경기도",
+  "terminalNm": "병점(화성)"
+ },
+ {
+  "terminalId": "NAI1842901",
+  "cityName": "경기도",
+  "terminalNm": "신일아파트"
+ },
+ {
+  "terminalId": "NAI1844201",
+  "cityName": "경기도",
+  "terminalNm": "나루마을"
+ },
+ {
+  "terminalId": "NAI1844502",
+  "cityName": "경기도",
+  "terminalNm": "동탄(예당마을)"
+ },
+ {
+  "terminalId": "NAI1845401",
+  "cityName": "경기도",
+  "terminalNm": "동탄(미디어,신라호텔)"
+ },
+ {
+  "terminalId": "NAI1847803",
+  "cityName": "경기도",
+  "terminalNm": "동탄역(포스코더샵,롯데캐슬)"
+ },
+ {
+  "terminalId": "NAI1854301",
+  "cityName": "경기도",
+  "terminalNm": "마도(화성시)"
+ },
+ {
+  "terminalId": "NAI1856401",
+  "cityName": "경기도",
+  "terminalNm": "한라비발디아파트"
+ },
+ {
+  "terminalId": "NAI1858101",
+  "cityName": "경기도",
+  "terminalNm": "수촌리"
+ },
+ {
+  "terminalId": "NAI1858202",
+  "cityName": "경기도",
+  "terminalNm": "해창2리"
+ },
+ {
+  "terminalId": "NAI1858404",
+  "cityName": "경기도",
+  "terminalNm": "어은1리"
+ },
+ {
+  "terminalId": "NAI1859302",
+  "cityName": "경기도",
+  "terminalNm": "발안시장종점"
+ },
+ {
+  "terminalId": "NAI1859305",
+  "cityName": "경기도",
+  "terminalNm": "발안리"
+ },
+ {
+  "terminalId": "NAI1859602",
+  "cityName": "경기도",
+  "terminalNm": "화성시보건소"
+ },
+ {
+  "terminalId": "NAI1861401",
+  "cityName": "경기도",
+  "terminalNm": "제약공단사원아파트앞"
+ },
+ {
+  "terminalId": "NAI1861601",
+  "cityName": "경기도",
+  "terminalNm": "향남2지구"
+ },
+ {
+  "terminalId": "NAI1862302",
+  "cityName": "경기도",
+  "terminalNm": "구문천리"
+ },
+ {
+  "terminalId": "NAI1863501",
+  "cityName": "경기도",
+  "terminalNm": "요당3리"
+ },
+ {
+  "terminalId": "NAI2103101",
+  "cityName": "인천광역시",
+  "terminalNm": "임학사거리"
+ },
+ {
+  "terminalId": "NAI2104602",
+  "cityName": "인천광역시",
+  "terminalNm": "작전동"
+ },
+ {
+  "terminalId": "NAI2106002",
+  "cityName": "인천광역시",
+  "terminalNm": "계양(계산)"
+ },
+ {
+  "terminalId": "NAI2112001",
+  "cityName": "인천광역시",
+  "terminalNm": "작전동홈플러스"
+ },
+ {
+  "terminalId": "NAI2133401",
+  "cityName": "인천광역시",
+  "terminalNm": "부평구청역"
+ },
+ {
+  "terminalId": "NAI2136301",
+  "cityName": "인천광역시",
+  "terminalNm": "현대아파트(부평)"
+ },
+ {
+  "terminalId": "NAI2141401",
+  "cityName": "인천광역시",
+  "terminalNm": "부개동"
+ },
+ {
+  "terminalId": "NAI2155401",
+  "cityName": "인천광역시",
+  "terminalNm": "인천시청"
+ },
+ {
+  "terminalId": "NAI2156102",
+  "cityName": "인천광역시",
+  "terminalNm": "구월2동사무소"
+ },
+ {
+  "terminalId": "NAI2164202",
+  "cityName": "인천광역시",
+  "terminalNm": "남동구청"
+ },
+ {
+  "terminalId": "NAI2197501",
+  "cityName": "인천광역시",
+  "terminalNm": "동막역(1번출구)"
+ },
+ {
+  "terminalId": "NAI2198401",
+  "cityName": "인천광역시",
+  "terminalNm": "테크노파크역"
+ },
+ {
+  "terminalId": "NAI2199803",
+  "cityName": "인천광역시",
+  "terminalNm": "쉐라톤그랜드인천호텔"
+ },
+ {
+  "terminalId": "NAI2200105",
+  "cityName": "인천광역시",
+  "terminalNm": "더프라우(송도)"
+ },
+ {
+  "terminalId": "NAI2200402",
+  "cityName": "인천광역시",
+  "terminalNm": "송도(인천)"
+ },
+ {
+  "terminalId": "NAI2200408",
+  "cityName": "인천광역시",
+  "terminalNm": "인천스타트업파크(인천대입구역)"
+ },
+ {
+  "terminalId": "NAI2200803",
+  "cityName": "인천광역시",
+  "terminalNm": "홀리데이인인천송도호텔"
+ },
+ {
+  "terminalId": "NAI2201103",
+  "cityName": "인천광역시",
+  "terminalNm": "송도힐스테이트5단지(해양경찰청)"
+ },
+ {
+  "terminalId": "NAI2210601",
+  "cityName": "인천광역시",
+  "terminalNm": "제물포역"
+ },
+ {
+  "terminalId": "NAI2220701",
+  "cityName": "인천광역시",
+  "terminalNm": "용현동"
+ },
+ {
+  "terminalId": "NAI2224202",
+  "cityName": "인천광역시",
+  "terminalNm": "인천(심야)"
+ },
+ {
+  "terminalId": "NAI2238201",
+  "cityName": "인천광역시",
+  "terminalNm": "인천공항1터미널"
+ },
+ {
+  "terminalId": "NAI2238205",
+  "cityName": "인천광역시",
+  "terminalNm": "합동청사"
+ },
+ {
+  "terminalId": "NAI2270301",
+  "cityName": "인천광역시",
+  "terminalNm": "풍림3차"
+ },
+ {
+  "terminalId": "NAI2401401",
+  "cityName": "강원도",
+  "terminalNm": "동송"
+ },
+ {
+  "terminalId": "NAI2402601",
+  "cityName": "강원도",
+  "terminalNm": "상노리"
+ },
+ {
+  "terminalId": "NAI2403101",
+  "cityName": "강원도",
+  "terminalNm": "문혜2리"
+ },
+ {
+  "terminalId": "NAI2404501",
+  "cityName": "강원도",
+  "terminalNm": "지포리"
+ },
+ {
+  "terminalId": "NAI2405402",
+  "cityName": "강원도",
+  "terminalNm": "학사리"
+ },
+ {
+  "terminalId": "NAI2406203",
+  "cityName": "강원도",
+  "terminalNm": "신술리"
+ },
+ {
+  "terminalId": "NAI2406303",
+  "cityName": "강원도",
+  "terminalNm": "38연대"
+ },
+ {
+  "terminalId": "NAI2410001",
+  "cityName": "강원도",
+  "terminalNm": "검문소"
+ },
+ {
+  "terminalId": "NAI2412101",
+  "cityName": "강원도",
+  "terminalNm": "군인아파트"
+ },
+ {
+  "terminalId": "NAI2413903",
+  "cityName": "강원도",
+  "terminalNm": "간척2리"
+ },
+ {
+  "terminalId": "NAI2414601",
+  "cityName": "강원도",
+  "terminalNm": "달거리"
+ },
+ {
+  "terminalId": "NAI2414802",
+  "cityName": "강원도",
+  "terminalNm": "검문소(명월)"
+ },
+ {
+  "terminalId": "NAI2415001",
+  "cityName": "강원도",
+  "terminalNm": "광덕4리"
+ },
+ {
+  "terminalId": "NAI2415702",
+  "cityName": "강원도",
+  "terminalNm": "햇골"
+ },
+ {
+  "terminalId": "NAI2420003",
+  "cityName": "강원도",
+  "terminalNm": "지촌"
+ },
+ {
+  "terminalId": "NAI2420006",
+  "cityName": "강원도",
+  "terminalNm": "현지사"
+ },
+ {
+  "terminalId": "NAI2420009",
+  "cityName": "강원도",
+  "terminalNm": "지암리"
+ },
+ {
+  "terminalId": "NAI2420012",
+  "cityName": "강원도",
+  "terminalNm": "상호아파트(춘천)"
+ },
+ {
+  "terminalId": "NAI2420601",
+  "cityName": "강원도",
+  "terminalNm": "한샘고"
+ },
+ {
+  "terminalId": "NAI2420802",
+  "cityName": "강원도",
+  "terminalNm": "추곡(춘천)"
+ },
+ {
+  "terminalId": "NAI2423501",
+  "cityName": "강원도",
+  "terminalNm": "현대아파트(춘천)"
+ },
+ {
+  "terminalId": "NAI2426001",
+  "cityName": "강원도",
+  "terminalNm": "운교"
+ },
+ {
+  "terminalId": "NAI2427602",
+  "cityName": "강원도",
+  "terminalNm": "소양뱃터"
+ },
+ {
+  "terminalId": "NAI2435401",
+  "cityName": "강원도",
+  "terminalNm": "중앙시장(춘천)"
+ },
+ {
+  "terminalId": "NAI2440901",
+  "cityName": "강원도",
+  "terminalNm": "춘천병원"
+ },
+ {
+  "terminalId": "NAI2441002",
+  "cityName": "강원도",
+  "terminalNm": "동산(춘천시)"
+ },
+ {
+  "terminalId": "NAI2443501",
+  "cityName": "강원도",
+  "terminalNm": "춘천"
+ },
+ {
+  "terminalId": "NAI2446201",
+  "cityName": "강원도",
+  "terminalNm": "덕두원"
+ },
+ {
+  "terminalId": "NAI2446303",
+  "cityName": "강원도",
+  "terminalNm": "당림리"
+ },
+ {
+  "terminalId": "NAI2446403",
+  "cityName": "강원도",
+  "terminalNm": "남이섬"
+ },
+ {
+  "terminalId": "NAI2446502",
+  "cityName": "강원도",
+  "terminalNm": "전력IT단지"
+ },
+ {
+  "terminalId": "NAI2446506",
+  "cityName": "강원도",
+  "terminalNm": "강촌유원지"
+ },
+ {
+  "terminalId": "NAI2446801",
+  "cityName": "강원도",
+  "terminalNm": "발산리"
+ },
+ {
+  "terminalId": "NAI2450401",
+  "cityName": "강원도",
+  "terminalNm": "오미리"
+ },
+ {
+  "terminalId": "NAI2451402",
+  "cityName": "강원도",
+  "terminalNm": "고대리"
+ },
+ {
+  "terminalId": "NAI2451602",
+  "cityName": "강원도",
+  "terminalNm": "월명리"
+ },
+ {
+  "terminalId": "NAI2451614",
+  "cityName": "강원도",
+  "terminalNm": "4반"
+ },
+ {
+  "terminalId": "NAI2451701",
+  "cityName": "강원도",
+  "terminalNm": "수인리(강원)"
+ },
+ {
+  "terminalId": "NAI2452401",
+  "cityName": "강원도",
+  "terminalNm": "양구"
+ },
+ {
+  "terminalId": "NAI2454901",
+  "cityName": "강원도",
+  "terminalNm": "송청리"
+ },
+ {
+  "terminalId": "NAI2455406",
+  "cityName": "강원도",
+  "terminalNm": "청1리"
+ },
+ {
+  "terminalId": "NAI2455801",
+  "cityName": "강원도",
+  "terminalNm": "대월"
+ },
+ {
+  "terminalId": "NAI2456301",
+  "cityName": "강원도",
+  "terminalNm": "해안"
+ },
+ {
+  "terminalId": "NAI2460001",
+  "cityName": "강원도",
+  "terminalNm": "서화(강원)"
+ },
+ {
+  "terminalId": "NAI2460302",
+  "cityName": "강원도",
+  "terminalNm": "일건"
+ },
+ {
+  "terminalId": "NAI2460401",
+  "cityName": "강원도",
+  "terminalNm": "사천리(시내)"
+ },
+ {
+  "terminalId": "NAI2460501",
+  "cityName": "강원도",
+  "terminalNm": "백담사입구"
+ },
+ {
+  "terminalId": "NAI2460504",
+  "cityName": "강원도",
+  "terminalNm": "창바위(시내)"
+ },
+ {
+  "terminalId": "NAI2460603",
+  "cityName": "강원도",
+  "terminalNm": "용대삼거리"
+ },
+ {
+  "terminalId": "NAI2460606",
+  "cityName": "강원도",
+  "terminalNm": "삼초소"
+ },
+ {
+  "terminalId": "NAI2460701",
+  "cityName": "강원도",
+  "terminalNm": "장수대"
+ },
+ {
+  "terminalId": "NAI2461206",
+  "cityName": "강원도",
+  "terminalNm": "남교리(시내)"
+ },
+ {
+  "terminalId": "NAI2461224",
+  "cityName": "강원도",
+  "terminalNm": "원통(2400)"
+ },
+ {
+  "terminalId": "NAI2462301",
+  "cityName": "강원도",
+  "terminalNm": "가아리(시내)"
+ },
+ {
+  "terminalId": "NAI2462304",
+  "cityName": "강원도",
+  "terminalNm": "신덕"
+ },
+ {
+  "terminalId": "NAI2463502",
+  "cityName": "강원도",
+  "terminalNm": "장남(시내)"
+ },
+ {
+  "terminalId": "NAI2463508",
+  "cityName": "강원도",
+  "terminalNm": "덕산(시내)"
+ },
+ {
+  "terminalId": "NAI2463511",
+  "cityName": "강원도",
+  "terminalNm": "가리산(시내)"
+ },
+ {
+  "terminalId": "NAI2463514",
+  "cityName": "강원도",
+  "terminalNm": "귀둔(시내)"
+ },
+ {
+  "terminalId": "NAI2463520",
+  "cityName": "강원도",
+  "terminalNm": "중답(시내)"
+ },
+ {
+  "terminalId": "NAI2463523",
+  "cityName": "강원도",
+  "terminalNm": "피아시(시내)"
+ },
+ {
+  "terminalId": "NAI2463550",
+  "cityName": "강원도",
+  "terminalNm": "용대리"
+ },
+ {
+  "terminalId": "NAI2463599",
+  "cityName": "강원도",
+  "terminalNm": "덕산(윗길)"
+ },
+ {
+  "terminalId": "NAI2464201",
+  "cityName": "강원도",
+  "terminalNm": "하추입구(시내)"
+ },
+ {
+  "terminalId": "NAI2464801",
+  "cityName": "강원도",
+  "terminalNm": "신남"
+ },
+ {
+  "terminalId": "NAI2465201",
+  "cityName": "강원도",
+  "terminalNm": "어론(시내)"
+ },
+ {
+  "terminalId": "NAI2465323",
+  "cityName": "강원도",
+  "terminalNm": "밤골(시내)"
+ },
+ {
+  "terminalId": "NAI2465326",
+  "cityName": "강원도",
+  "terminalNm": "독가촌(시내)"
+ },
+ {
+  "terminalId": "NAI2465329",
+  "cityName": "강원도",
+  "terminalNm": "바람불이(시내)"
+ },
+ {
+  "terminalId": "NAI2465801",
+  "cityName": "강원도",
+  "terminalNm": "군단앞"
+ },
+ {
+  "terminalId": "NAI2466403",
+  "cityName": "강원도",
+  "terminalNm": "고석평(시내)"
+ },
+ {
+  "terminalId": "NAI2466602",
+  "cityName": "강원도",
+  "terminalNm": "미다리(시내)"
+ },
+ {
+  "terminalId": "NAI2470101",
+  "cityName": "강원도",
+  "terminalNm": "현내"
+ },
+ {
+  "terminalId": "NAI2472301",
+  "cityName": "강원도",
+  "terminalNm": "거진(군부대)"
+ },
+ {
+  "terminalId": "NAI2474001",
+  "cityName": "강원도",
+  "terminalNm": "간성(군부대)"
+ },
+ {
+  "terminalId": "NAI2474201",
+  "cityName": "강원도",
+  "terminalNm": "진부령"
+ },
+ {
+  "terminalId": "NAI2474204",
+  "cityName": "강원도",
+  "terminalNm": "진부령(시내)"
+ },
+ {
+  "terminalId": "NAI2490401",
+  "cityName": "강원도",
+  "terminalNm": "설악"
+ },
+ {
+  "terminalId": "NAI2500701",
+  "cityName": "강원도",
+  "terminalNm": "낙산"
+ },
+ {
+  "terminalId": "NAI2500901",
+  "cityName": "강원도",
+  "terminalNm": "낙산버스터미널"
+ },
+ {
+  "terminalId": "NAI2503103",
+  "cityName": "강원도",
+  "terminalNm": "작업장"
+ },
+ {
+  "terminalId": "NAI2503303",
+  "cityName": "강원도",
+  "terminalNm": "한계령"
+ },
+ {
+  "terminalId": "NAI2503622",
+  "cityName": "강원도",
+  "terminalNm": "대곡2리(대명)"
+ },
+ {
+  "terminalId": "NAI2503702",
+  "cityName": "강원도",
+  "terminalNm": "송천"
+ },
+ {
+  "terminalId": "NAI2503902",
+  "cityName": "강원도",
+  "terminalNm": "황이"
+ },
+ {
+  "terminalId": "NAI2504401",
+  "cityName": "강원도",
+  "terminalNm": "손양"
+ },
+ {
+  "terminalId": "NAI2505801",
+  "cityName": "강원도",
+  "terminalNm": "남애리"
+ },
+ {
+  "terminalId": "NAI2510301",
+  "cityName": "강원도",
+  "terminalNm": "굴업(시내)"
+ },
+ {
+  "terminalId": "NAI2510801",
+  "cityName": "강원도",
+  "terminalNm": "양덕원"
+ },
+ {
+  "terminalId": "NAI2511601",
+  "cityName": "강원도",
+  "terminalNm": "북방"
+ },
+ {
+  "terminalId": "NAI2513451",
+  "cityName": "강원도",
+  "terminalNm": "시동(시내)"
+ },
+ {
+  "terminalId": "NAI2513519",
+  "cityName": "강원도",
+  "terminalNm": "광주동(시내)"
+ },
+ {
+  "terminalId": "NAI2513546",
+  "cityName": "강원도",
+  "terminalNm": "동산(시)"
+ },
+ {
+  "terminalId": "NAI2513552",
+  "cityName": "강원도",
+  "terminalNm": "물걸리(시)"
+ },
+ {
+  "terminalId": "NAI2513555",
+  "cityName": "강원도",
+  "terminalNm": "반곡"
+ },
+ {
+  "terminalId": "NAI2513558",
+  "cityName": "강원도",
+  "terminalNm": "방아다리(시)"
+ },
+ {
+  "terminalId": "NAI2513561",
+  "cityName": "강원도",
+  "terminalNm": "병원앞"
+ },
+ {
+  "terminalId": "NAI2513564",
+  "cityName": "강원도",
+  "terminalNm": "부사원"
+ },
+ {
+  "terminalId": "NAI2513567",
+  "cityName": "강원도",
+  "terminalNm": "산숫골"
+ },
+ {
+  "terminalId": "NAI2513573",
+  "cityName": "강원도",
+  "terminalNm": "삼현리"
+ },
+ {
+  "terminalId": "NAI2513579",
+  "cityName": "강원도",
+  "terminalNm": "서봉사"
+ },
+ {
+  "terminalId": "NAI2513592",
+  "cityName": "강원도",
+  "terminalNm": "스키장"
+ },
+ {
+  "terminalId": "NAI2513602",
+  "cityName": "강원도",
+  "terminalNm": "양지말"
+ },
+ {
+  "terminalId": "NAI2513605",
+  "cityName": "강원도",
+  "terminalNm": "어유포(광판)"
+ },
+ {
+  "terminalId": "NAI2513611",
+  "cityName": "강원도",
+  "terminalNm": "와동"
+ },
+ {
+  "terminalId": "NAI2513615",
+  "cityName": "경기도",
+  "terminalNm": "용두리휴게소(시내)"
+ },
+ {
+  "terminalId": "NAI2513618",
+  "cityName": "강원도",
+  "terminalNm": "용태리"
+ },
+ {
+  "terminalId": "NAI2513621",
+  "cityName": "강원도",
+  "terminalNm": "원동종점"
+ },
+ {
+  "terminalId": "NAI2513627",
+  "cityName": "강원도",
+  "terminalNm": "장수원(시)"
+ },
+ {
+  "terminalId": "NAI2513633",
+  "cityName": "강원도",
+  "terminalNm": "절골(시)"
+ },
+ {
+  "terminalId": "NAI2513636",
+  "cityName": "강원도",
+  "terminalNm": "조하대(조가터)"
+ },
+ {
+  "terminalId": "NAI2513639",
+  "cityName": "강원도",
+  "terminalNm": "주음치"
+ },
+ {
+  "terminalId": "NAI2513642",
+  "cityName": "강원도",
+  "terminalNm": "중와야리"
+ },
+ {
+  "terminalId": "NAI2513645",
+  "cityName": "강원도",
+  "terminalNm": "철정2리(시)"
+ },
+ {
+  "terminalId": "NAI2513648",
+  "cityName": "강원도",
+  "terminalNm": "팔봉"
+ },
+ {
+  "terminalId": "NAI2513651",
+  "cityName": "강원도",
+  "terminalNm": "하남(시내)"
+ },
+ {
+  "terminalId": "NAI2513654",
+  "cityName": "강원도",
+  "terminalNm": "합강"
+ },
+ {
+  "terminalId": "NAI2513657",
+  "cityName": "전라남도",
+  "terminalNm": "화방"
+ },
+ {
+  "terminalId": "NAI2513660",
+  "cityName": "강원도",
+  "terminalNm": "후동종점"
+ },
+ {
+  "terminalId": "NAI2513666",
+  "cityName": "강원도",
+  "terminalNm": "청석대비(시내)"
+ },
+ {
+  "terminalId": "NAI2515602",
+  "cityName": "강원도",
+  "terminalNm": "신내(시내)"
+ },
+ {
+  "terminalId": "NAI2515702",
+  "cityName": "강원도",
+  "terminalNm": "말고개(시내)"
+ },
+ {
+  "terminalId": "NAI2515901",
+  "cityName": "강원도",
+  "terminalNm": "조가터"
+ },
+ {
+  "terminalId": "NAI2515905",
+  "cityName": "강원도",
+  "terminalNm": "연애"
+ },
+ {
+  "terminalId": "NAI2516003",
+  "cityName": "강원도",
+  "terminalNm": "중촌(시내)"
+ },
+ {
+  "terminalId": "NAI2516201",
+  "cityName": "강원도",
+  "terminalNm": "와야리"
+ },
+ {
+  "terminalId": "NAI2516302",
+  "cityName": "강원도",
+  "terminalNm": "내촌"
+ },
+ {
+  "terminalId": "NAI2516401",
+  "cityName": "강원도",
+  "terminalNm": "철정"
+ },
+ {
+  "terminalId": "NAI2516410",
+  "cityName": "강원도",
+  "terminalNm": "철정(시내)"
+ },
+ {
+  "terminalId": "NAI2516503",
+  "cityName": "강원도",
+  "terminalNm": "어론삼거리"
+ },
+ {
+  "terminalId": "NAI2516702",
+  "cityName": "강원도",
+  "terminalNm": "검산"
+ },
+ {
+  "terminalId": "NAI2517001",
+  "cityName": "강원도",
+  "terminalNm": "상뱃재"
+ },
+ {
+  "terminalId": "NAI2517004",
+  "cityName": "강원도",
+  "terminalNm": "절애"
+ },
+ {
+  "terminalId": "NAI2517103",
+  "cityName": "강원도",
+  "terminalNm": "운두"
+ },
+ {
+  "terminalId": "NAI2520002",
+  "cityName": "강원도",
+  "terminalNm": "풍수원"
+ },
+ {
+  "terminalId": "NAI2521201",
+  "cityName": "강원도",
+  "terminalNm": "옥동(강원)"
+ },
+ {
+  "terminalId": "NAI2524401",
+  "cityName": "강원도",
+  "terminalNm": "용둔"
+ },
+ {
+  "terminalId": "NAI2524501",
+  "cityName": "강원도",
+  "terminalNm": "정금"
+ },
+ {
+  "terminalId": "NAI2524802",
+  "cityName": "강원도",
+  "terminalNm": "우항"
+ },
+ {
+  "terminalId": "NAI2525301",
+  "cityName": "강원도",
+  "terminalNm": "속실"
+ },
+ {
+  "terminalId": "NAI2525601",
+  "cityName": "강원도",
+  "terminalNm": "청일"
+ },
+ {
+  "terminalId": "NAI2525901",
+  "cityName": "강원도",
+  "terminalNm": "한치"
+ },
+ {
+  "terminalId": "NAI2526301",
+  "cityName": "강원도",
+  "terminalNm": "두원"
+ },
+ {
+  "terminalId": "NAI2526501",
+  "cityName": "강원도",
+  "terminalNm": "둔내"
+ },
+ {
+  "terminalId": "NAI2526601",
+  "cityName": "강원도",
+  "terminalNm": "현천4리"
+ },
+ {
+  "terminalId": "NAI2526871",
+  "cityName": "강원도",
+  "terminalNm": "신대2리(시내)"
+ },
+ {
+  "terminalId": "NAI2530901",
+  "cityName": "강원도",
+  "terminalNm": "면온"
+ },
+ {
+  "terminalId": "NAI2531401",
+  "cityName": "강원도",
+  "terminalNm": "평창휴게소"
+ },
+ {
+  "terminalId": "NAI2533201",
+  "cityName": "강원도",
+  "terminalNm": "진부공용"
+ },
+ {
+  "terminalId": "NAI2535101",
+  "cityName": "강원도",
+  "terminalNm": "알펜시아"
+ },
+ {
+  "terminalId": "NAI2535601",
+  "cityName": "강원도",
+  "terminalNm": "대화3리"
+ },
+ {
+  "terminalId": "NAI2535801",
+  "cityName": "강원도",
+  "terminalNm": "대화"
+ },
+ {
+  "terminalId": "NAI2536403",
+  "cityName": "강원도",
+  "terminalNm": "계촌3리"
+ },
+ {
+  "terminalId": "NAI2536502",
+  "cityName": "강원도",
+  "terminalNm": "면소"
+ },
+ {
+  "terminalId": "NAI2536505",
+  "cityName": "강원도",
+  "terminalNm": "방림4리"
+ },
+ {
+  "terminalId": "NAI2536901",
+  "cityName": "강원도",
+  "terminalNm": "뱃재"
+ },
+ {
+  "terminalId": "NAI2537102",
+  "cityName": "강원도",
+  "terminalNm": "조동"
+ },
+ {
+  "terminalId": "NAI2537602",
+  "cityName": "강원도",
+  "terminalNm": "앞애실"
+ },
+ {
+  "terminalId": "NAI2537605",
+  "cityName": "강원도",
+  "terminalNm": "진바리"
+ },
+ {
+  "terminalId": "NAI2537608",
+  "cityName": "강원도",
+  "terminalNm": "사천(판)"
+ },
+ {
+  "terminalId": "NAI2537612",
+  "cityName": "강원도",
+  "terminalNm": "말교"
+ },
+ {
+  "terminalId": "NAI2537615",
+  "cityName": "강원도",
+  "terminalNm": "간촌"
+ },
+ {
+  "terminalId": "NAI2537618",
+  "cityName": "강원도",
+  "terminalNm": "신1리"
+ },
+ {
+  "terminalId": "NAI2537802",
+  "cityName": "강원도",
+  "terminalNm": "마지2리"
+ },
+ {
+  "terminalId": "NAI2538001",
+  "cityName": "강원도",
+  "terminalNm": "수리재"
+ },
+ {
+  "terminalId": "NAI2538101",
+  "cityName": "강원도",
+  "terminalNm": "평안1리"
+ },
+ {
+  "terminalId": "NAI2538402",
+  "cityName": "강원도",
+  "terminalNm": "백룡동굴"
+ },
+ {
+  "terminalId": "NAI2540401",
+  "cityName": "강원도",
+  "terminalNm": "주문진해변(청시행)"
+ },
+ {
+  "terminalId": "NAI2544001",
+  "cityName": "강원도",
+  "terminalNm": "아산병원(강릉)"
+ },
+ {
+  "terminalId": "NAI2546701",
+  "cityName": "강원도",
+  "terminalNm": "선박"
+ },
+ {
+  "terminalId": "NAI2553233",
+  "cityName": "강원도",
+  "terminalNm": "과학고(시내)"
+ },
+ {
+  "terminalId": "NAI2562001",
+  "cityName": "강원도",
+  "terminalNm": "새목"
+ },
+ {
+  "terminalId": "NAI2564001",
+  "cityName": "강원도",
+  "terminalNm": "삽당령"
+ },
+ {
+  "terminalId": "NAI2564401",
+  "cityName": "강원도",
+  "terminalNm": "고단"
+ },
+ {
+  "terminalId": "NAI2574902",
+  "cityName": "강원도",
+  "terminalNm": "동해(직)"
+ },
+ {
+  "terminalId": "NAI2590102",
+  "cityName": "강원도",
+  "terminalNm": "번천"
+ },
+ {
+  "terminalId": "NAI2590303",
+  "cityName": "강원도",
+  "terminalNm": "삼거리"
+ },
+ {
+  "terminalId": "NAI2590402",
+  "cityName": "강원도",
+  "terminalNm": "하장입구"
+ },
+ {
+  "terminalId": "NAI2590406",
+  "cityName": "강원도",
+  "terminalNm": "무사리"
+ },
+ {
+  "terminalId": "NAI2590502",
+  "cityName": "강원도",
+  "terminalNm": "상거노"
+ },
+ {
+  "terminalId": "NAI2590505",
+  "cityName": "강원도",
+  "terminalNm": "천기삼거리"
+ },
+ {
+  "terminalId": "NAI2590508",
+  "cityName": "강원도",
+  "terminalNm": "활기"
+ },
+ {
+  "terminalId": "NAI2590602",
+  "cityName": "강원도",
+  "terminalNm": "도경역"
+ },
+ {
+  "terminalId": "NAI2591701",
+  "cityName": "강원도",
+  "terminalNm": "죽서루"
+ },
+ {
+  "terminalId": "NAI2592901",
+  "cityName": "강원도",
+  "terminalNm": "삼척"
+ },
+ {
+  "terminalId": "NAI2593601",
+  "cityName": "강원도",
+  "terminalNm": "근덕"
+ },
+ {
+  "terminalId": "NAI2594202",
+  "cityName": "강원도",
+  "terminalNm": "서하리"
+ },
+ {
+  "terminalId": "NAI2594205",
+  "cityName": "강원도",
+  "terminalNm": "대기입구"
+ },
+ {
+  "terminalId": "NAI2594301",
+  "cityName": "강원도",
+  "terminalNm": "마차역"
+ },
+ {
+  "terminalId": "NAI2594304",
+  "cityName": "강원도",
+  "terminalNm": "신기분교"
+ },
+ {
+  "terminalId": "NAI2594402",
+  "cityName": "강원도",
+  "terminalNm": "발리골입구"
+ },
+ {
+  "terminalId": "NAI2594701",
+  "cityName": "강원도",
+  "terminalNm": "도계"
+ },
+ {
+  "terminalId": "NAI2594705",
+  "cityName": "강원도",
+  "terminalNm": "우창주유소"
+ },
+ {
+  "terminalId": "NAI2594901",
+  "cityName": "강원도",
+  "terminalNm": "강원대(도계)"
+ },
+ {
+  "terminalId": "NAI2595103",
+  "cityName": "강원도",
+  "terminalNm": "흥전"
+ },
+ {
+  "terminalId": "NAI2595203",
+  "cityName": "강원도",
+  "terminalNm": "심포"
+ },
+ {
+  "terminalId": "NAI2595206",
+  "cityName": "강원도",
+  "terminalNm": "심포리"
+ },
+ {
+  "terminalId": "NAI2595302",
+  "cityName": "강원도",
+  "terminalNm": "기곡"
+ },
+ {
+  "terminalId": "NAI2595501",
+  "cityName": "강원도",
+  "terminalNm": "풍곡"
+ },
+ {
+  "terminalId": "NAI2600701",
+  "cityName": "강원도",
+  "terminalNm": "태백"
+ },
+ {
+  "terminalId": "NAI2604801",
+  "cityName": "강원도",
+  "terminalNm": "동점"
+ },
+ {
+  "terminalId": "NAI2610101",
+  "cityName": "강원도",
+  "terminalNm": "나전"
+ },
+ {
+  "terminalId": "NAI2610601",
+  "cityName": "강원도",
+  "terminalNm": "여량"
+ },
+ {
+  "terminalId": "NAI2613201",
+  "cityName": "강원도",
+  "terminalNm": "정선"
+ },
+ {
+  "terminalId": "NAI2614502",
+  "cityName": "강원도",
+  "terminalNm": "남면(정선군)"
+ },
+ {
+  "terminalId": "NAI2615002",
+  "cityName": "강원도",
+  "terminalNm": "도사리"
+ },
+ {
+  "terminalId": "NAI2615508",
+  "cityName": "강원도",
+  "terminalNm": "고한"
+ },
+ {
+  "terminalId": "NAI2620901",
+  "cityName": "강원도",
+  "terminalNm": "마차삼거리"
+ },
+ {
+  "terminalId": "NAI2621002",
+  "cityName": "강원도",
+  "terminalNm": "문곡삼거리"
+ },
+ {
+  "terminalId": "NAI2621202",
+  "cityName": "강원도",
+  "terminalNm": "서면(영월)"
+ },
+ {
+  "terminalId": "NAI2621801",
+  "cityName": "강원도",
+  "terminalNm": "창월리"
+ },
+ {
+  "terminalId": "NAI2624201",
+  "cityName": "강원도",
+  "terminalNm": "석항"
+ },
+ {
+  "terminalId": "NAI2624502",
+  "cityName": "강원도",
+  "terminalNm": "옥동(영월군)"
+ },
+ {
+  "terminalId": "NAI2624601",
+  "cityName": "강원도",
+  "terminalNm": "예미"
+ },
+ {
+  "terminalId": "NAI2630201",
+  "cityName": "강원도",
+  "terminalNm": "샘골"
+ },
+ {
+  "terminalId": "NAI2635901",
+  "cityName": "강원도",
+  "terminalNm": "월운"
+ },
+ {
+  "terminalId": "NAI2638201",
+  "cityName": "강원도",
+  "terminalNm": "원주"
+ },
+ {
+  "terminalId": "NAI2640302",
+  "cityName": "강원도",
+  "terminalNm": "흥업사거리"
+ },
+ {
+  "terminalId": "NAI2645301",
+  "cityName": "강원도",
+  "terminalNm": "단구동"
+ },
+ {
+  "terminalId": "NAI2650601",
+  "cityName": "강원도",
+  "terminalNm": "신림"
+ },
+ {
+  "terminalId": "NAI2700301",
+  "cityName": "충청북도",
+  "terminalNm": "매포"
+ },
+ {
+  "terminalId": "NAI2701101",
+  "cityName": "충청북도",
+  "terminalNm": "단양"
+ },
+ {
+  "terminalId": "NAI2701701",
+  "cityName": "충청북도",
+  "terminalNm": "별방"
+ },
+ {
+  "terminalId": "NAI2701802",
+  "cityName": "충청북도",
+  "terminalNm": "군간"
+ },
+ {
+  "terminalId": "NAI2702102",
+  "cityName": "충청북도",
+  "terminalNm": "사평리(가곡)"
+ },
+ {
+  "terminalId": "NAI2702105",
+  "cityName": "충청북도",
+  "terminalNm": "여울목"
+ },
+ {
+  "terminalId": "NAI2702501",
+  "cityName": "충청북도",
+  "terminalNm": "장회"
+ },
+ {
+  "terminalId": "NAI2702701",
+  "cityName": "충청북도",
+  "terminalNm": "대강"
+ },
+ {
+  "terminalId": "NAI2710501",
+  "cityName": "충청북도",
+  "terminalNm": "백운"
+ },
+ {
+  "terminalId": "NAI2713601",
+  "cityName": "충청북도",
+  "terminalNm": "세명대"
+ },
+ {
+  "terminalId": "NAI2719601",
+  "cityName": "충청북도",
+  "terminalNm": "제천역"
+ },
+ {
+  "terminalId": "NAI2721402",
+  "cityName": "충북",
+  "terminalNm": "청풍문화유산단지"
+ },
+ {
+  "terminalId": "NAI2722001",
+  "cityName": "충청북도",
+  "terminalNm": "적곡(충북)"
+ },
+ {
+  "terminalId": "NAI2722301",
+  "cityName": "충청북도",
+  "terminalNm": "덕산(제천시)"
+ },
+ {
+  "terminalId": "NAI2722601",
+  "cityName": "충청북도",
+  "terminalNm": "수살리"
+ },
+ {
+  "terminalId": "NAI2722604",
+  "cityName": "충청북도",
+  "terminalNm": "월악산"
+ },
+ {
+  "terminalId": "NAI2730301",
+  "cityName": "충청북도",
+  "terminalNm": "용포"
+ },
+ {
+  "terminalId": "NAI2731301",
+  "cityName": "충청북도",
+  "terminalNm": "엄정"
+ },
+ {
+  "terminalId": "NAI2732901",
+  "cityName": "충청북도",
+  "terminalNm": "목행"
+ },
+ {
+  "terminalId": "NAI2744701",
+  "cityName": "충청북도",
+  "terminalNm": "코카콜라"
+ },
+ {
+  "terminalId": "NAI2746101",
+  "cityName": "충청북도",
+  "terminalNm": "화곡"
+ },
+ {
+  "terminalId": "NAI2746901",
+  "cityName": "충청북도",
+  "terminalNm": "교통대학"
+ },
+ {
+  "terminalId": "NAI2747201",
+  "cityName": "충청북도",
+  "terminalNm": "대소원"
+ },
+ {
+  "terminalId": "NAI2749401",
+  "cityName": "충청북도",
+  "terminalNm": "살미"
+ },
+ {
+  "terminalId": "NAI2760001",
+  "cityName": "충청북도",
+  "terminalNm": "단평리"
+ },
+ {
+  "terminalId": "NAI2761901",
+  "cityName": "충청북도",
+  "terminalNm": "생극"
+ },
+ {
+  "terminalId": "NAI2763601",
+  "cityName": "충청북도",
+  "terminalNm": "무극(금왕)"
+ },
+ {
+  "terminalId": "NAI2764902",
+  "cityName": "충청북도",
+  "terminalNm": "송산골"
+ },
+ {
+  "terminalId": "NAI2766801",
+  "cityName": "충청북도",
+  "terminalNm": "대소"
+ },
+ {
+  "terminalId": "NAI2772601",
+  "cityName": "충청북도",
+  "terminalNm": "보천"
+ },
+ {
+  "terminalId": "NAI2773301",
+  "cityName": "충청북도",
+  "terminalNm": "맹동"
+ },
+ {
+  "terminalId": "NAI2780501",
+  "cityName": "충청북도",
+  "terminalNm": "광혜원"
+ },
+ {
+  "terminalId": "NAI2782601",
+  "cityName": "충청북도",
+  "terminalNm": "사석"
+ },
+ {
+  "terminalId": "NAI2790301",
+  "cityName": "충청북도",
+  "terminalNm": "도안삼거리"
+ },
+ {
+  "terminalId": "NAI2800201",
+  "cityName": "충청북도",
+  "terminalNm": "목도"
+ },
+ {
+  "terminalId": "NAI2801301",
+  "cityName": "충청북도",
+  "terminalNm": "연풍"
+ },
+ {
+  "terminalId": "NAI2801801",
+  "cityName": "충청북도",
+  "terminalNm": "칠성"
+ },
+ {
+  "terminalId": "NAI2803301",
+  "cityName": "충청북도",
+  "terminalNm": "괴산"
+ },
+ {
+  "terminalId": "NAI2803701",
+  "cityName": "충청북도",
+  "terminalNm": "문무아파트(괴산)"
+ },
+ {
+  "terminalId": "NAI2806001",
+  "cityName": "충청북도",
+  "terminalNm": "화양동"
+ },
+ {
+  "terminalId": "NAI2806502",
+  "cityName": "충청북도",
+  "terminalNm": "송면"
+ },
+ {
+  "terminalId": "NAI2812001",
+  "cityName": "충청북도",
+  "terminalNm": "청주북부터미널"
+ },
+ {
+  "terminalId": "NAI2815001",
+  "cityName": "충청북도",
+  "terminalNm": "충북보건대"
+ },
+ {
+  "terminalId": "NAI2816401",
+  "cityName": "충청북도",
+  "terminalNm": "오송역환승센터"
+ },
+ {
+  "terminalId": "NAI2816601",
+  "cityName": "충청북도",
+  "terminalNm": "오송랜드"
+ },
+ {
+  "terminalId": "NAI2819901",
+  "cityName": "충청북도",
+  "terminalNm": "미원"
+ },
+ {
+  "terminalId": "NAI2833901",
+  "cityName": "충청북도",
+  "terminalNm": "청주율량"
+ },
+ {
+  "terminalId": "NAI2839601",
+  "cityName": "충청북도",
+  "terminalNm": "롯데마트(청주)"
+ },
+ {
+  "terminalId": "NAI2848501",
+  "cityName": "충청북도",
+  "terminalNm": "청주대정류소"
+ },
+ {
+  "terminalId": "NAI2856201",
+  "cityName": "충청북도",
+  "terminalNm": "사창사거리"
+ },
+ {
+  "terminalId": "NAI2863501",
+  "cityName": "충청북도",
+  "terminalNm": "남청주"
+ },
+ {
+  "terminalId": "NAI2864401",
+  "cityName": "충청북도",
+  "terminalNm": "충북대병원"
+ },
+ {
+  "terminalId": "NAI2890001",
+  "cityName": "충청북도",
+  "terminalNm": "창리"
+ },
+ {
+  "terminalId": "NAI2891101",
+  "cityName": "충청북도",
+  "terminalNm": "보은"
+ },
+ {
+  "terminalId": "NAI2891203",
+  "cityName": "충청북도",
+  "terminalNm": "복무센터(보은)"
+ },
+ {
+  "terminalId": "NAI2892501",
+  "cityName": "충청북도",
+  "terminalNm": "원남(보은)"
+ },
+ {
+  "terminalId": "NAI2899101",
+  "cityName": "충청북도",
+  "terminalNm": "장재리"
+ },
+ {
+  "terminalId": "NAI2901301",
+  "cityName": "충청북도",
+  "terminalNm": "청산"
+ },
+ {
+  "terminalId": "NAI2902401",
+  "cityName": "충청북도",
+  "terminalNm": "동이"
+ },
+ {
+  "terminalId": "NAI2910002",
+  "cityName": "충청북도",
+  "terminalNm": "금곡(영동)"
+ },
+ {
+  "terminalId": "NAI2910601",
+  "cityName": "충청북도",
+  "terminalNm": "옥계(충북)"
+ },
+ {
   "terminalId": "NAI2912001",
   "cityName": "충청북도",
   "terminalNm": "추풍령"
@@ -2135,19 +4190,9 @@
   "terminalNm": "상동역"
  },
  {
-  "terminalId": "NAI5040903",
-  "cityName": "경상남도",
-  "terminalNm": "가곡"
- },
- {
   "terminalId": "NAI5041102",
   "cityName": "경상남도",
   "terminalNm": "죽남"
- },
- {
-  "terminalId": "NAI5041103",
-  "cityName": "경상남도",
-  "terminalNm": "금천"
  },
  {
   "terminalId": "NAI5041201",
@@ -2155,24 +4200,9 @@
   "terminalNm": "희곡"
  },
  {
-  "terminalId": "NAI5041202",
-  "cityName": "경상남도",
-  "terminalNm": "긴늪"
- },
- {
   "terminalId": "NAI5041302",
   "cityName": "경상남도",
   "terminalNm": "임고"
- },
- {
-  "terminalId": "NAI5041401",
-  "cityName": "경상남도",
-  "terminalNm": "가인(밀양시)"
- },
- {
-  "terminalId": "NAI5041501",
-  "cityName": "경상남도",
-  "terminalNm": "얼음골"
  },
  {
   "terminalId": "NAI5041701",
@@ -2180,19 +4210,9 @@
   "terminalNm": "동화(태룡)"
  },
  {
-  "terminalId": "NAI5042301",
-  "cityName": "경상남도",
-  "terminalNm": "밀양"
- },
- {
   "terminalId": "NAI5042309",
   "cityName": "경상남도",
   "terminalNm": "밀양(완행)"
- },
- {
-  "terminalId": "NAI5044201",
-  "cityName": "경상남도",
-  "terminalNm": "초등"
  },
  {
   "terminalId": "NAI5044701",
@@ -2200,19 +4220,9 @@
   "terminalNm": "봉황"
  },
  {
-  "terminalId": "NAI5044901",
-  "cityName": "경상남도",
-  "terminalNm": "금동"
- },
- {
   "terminalId": "NAI5044903",
   "cityName": "경상남도",
   "terminalNm": "예림"
- },
- {
-  "terminalId": "NAI5044909",
-  "cityName": "경상남도",
-  "terminalNm": "예림(완행)"
  },
  {
   "terminalId": "NAI5045302",
@@ -2220,19 +4230,9 @@
   "terminalNm": "세천.무름"
  },
  {
-  "terminalId": "NAI5045309",
-  "cityName": "경상남도",
-  "terminalNm": "평촌(밀양시)"
- },
- {
   "terminalId": "NAI5045401",
   "cityName": "경상남도",
   "terminalNm": "파서"
- },
- {
-  "terminalId": "NAI5045402",
-  "cityName": "경상남도",
-  "terminalNm": "은산"
  },
  {
   "terminalId": "NAI5045501",
@@ -2250,19 +4250,9 @@
   "terminalNm": "금곡(밀양)"
  },
  {
-  "terminalId": "NAI5046401",
-  "cityName": "경상남도",
-  "terminalNm": "용성"
- },
- {
   "terminalId": "NAI5046403",
   "cityName": "경상남도",
   "terminalNm": "임천(밀양시)"
- },
- {
-  "terminalId": "NAI5046702",
-  "cityName": "경상남도",
-  "terminalNm": "삼랑진"
  },
  {
   "terminalId": "NAI5046704",
@@ -2270,19 +4260,9 @@
   "terminalNm": "거족"
  },
  {
-  "terminalId": "NAI5046705",
-  "cityName": "경상남도",
-  "terminalNm": "낙동(밀양)"
- },
- {
   "terminalId": "NAI5050201",
   "cityName": "경상남도",
   "terminalNm": "통도사"
- },
- {
-  "terminalId": "NAI5050202",
-  "cityName": "경상남도",
-  "terminalNm": "통도사(신평)"
  },
  {
   "terminalId": "NAI5052501",
@@ -2290,29 +4270,9 @@
   "terminalNm": "용당"
  },
  {
-  "terminalId": "NAI5053601",
-  "cityName": "경상남도",
-  "terminalNm": "서창"
- },
- {
-  "terminalId": "NAI5058701",
-  "cityName": "경상남도",
-  "terminalNm": "원동(경남)"
- },
- {
-  "terminalId": "NAI5080001",
-  "cityName": "경상남도",
-  "terminalNm": "성포"
- },
- {
   "terminalId": "NAI5080003",
   "cityName": "경상남도",
   "terminalNm": "송촌"
- },
- {
-  "terminalId": "NAI5080004",
-  "cityName": "경상남도",
-  "terminalNm": "독산"
  },
  {
   "terminalId": "NAI5080102",
@@ -2320,19 +4280,9 @@
   "terminalNm": "사촌(김해)"
  },
  {
-  "terminalId": "NAI5080201",
-  "cityName": "경상남도",
-  "terminalNm": "나전(김해)"
- },
- {
   "terminalId": "NAI5080501",
   "cityName": "경상남도",
   "terminalNm": "소락"
- },
- {
-  "terminalId": "NAI5080601",
-  "cityName": "경상남도",
-  "terminalNm": "지나"
  },
  {
   "terminalId": "NAI5080605",
@@ -2340,19 +4290,9 @@
   "terminalNm": "덕산(동읍)"
  },
  {
-  "terminalId": "NAI5080700",
-  "cityName": "경상남도",
-  "terminalNm": "매리"
- },
- {
   "terminalId": "NAI5080702",
   "cityName": "부산광역시",
   "terminalNm": "강서구청역"
- },
- {
-  "terminalId": "NAI5080704",
-  "cityName": "부산광역시",
-  "terminalNm": "구포시장"
  },
  {
   "terminalId": "NAI5080708",
@@ -2360,19 +4300,9 @@
   "terminalNm": "소감입구"
  },
  {
-  "terminalId": "NAI5080903",
-  "cityName": "경상남도",
-  "terminalNm": "원지"
- },
- {
   "terminalId": "NAI5084602",
   "cityName": "경상남도",
   "terminalNm": "시호2구"
- },
- {
-  "terminalId": "NAI5084603",
-  "cityName": "경상남도",
-  "terminalNm": "시호1구"
  },
  {
   "terminalId": "NAI5084605",
@@ -2380,19 +4310,9 @@
   "terminalNm": "한림정종전"
  },
  {
-  "terminalId": "NAI5084801",
-  "cityName": "경상남도",
-  "terminalNm": "한림초등학교"
- },
- {
   "terminalId": "NAI5084804",
   "cityName": "경상남도",
   "terminalNm": "청원아파트"
- },
- {
-  "terminalId": "NAI5084805",
-  "cityName": "경상남도",
-  "terminalNm": "한림정"
  },
  {
   "terminalId": "NAI5084902",
@@ -2400,19 +4320,9 @@
   "terminalNm": "기산마을"
  },
  {
-  "terminalId": "NAI5084903",
-  "cityName": "경상남도",
-  "terminalNm": "가동마을"
- },
- {
   "terminalId": "NAI5084905",
   "cityName": "경상남도",
   "terminalNm": "신전"
- },
- {
-  "terminalId": "NAI5084906",
-  "cityName": "경상남도",
-  "terminalNm": "가동(김해)"
  },
  {
   "terminalId": "NAI5085302",
@@ -2420,19 +4330,9 @@
   "terminalNm": "망천"
  },
  {
-  "terminalId": "NAI5085701",
-  "cityName": "경상남도",
-  "terminalNm": "주호"
- },
- {
   "terminalId": "NAI5085803",
   "cityName": "경상남도",
   "terminalNm": "서재골(진영)"
- },
- {
-  "terminalId": "NAI5086001",
-  "cityName": "경상남도",
-  "terminalNm": "금산갈비"
  },
  {
   "terminalId": "NAI5086003",
@@ -2440,19 +4340,9 @@
   "terminalNm": "진영공설운동장"
  },
  {
-  "terminalId": "NAI5086101",
-  "cityName": "경상남도",
-  "terminalNm": "이진캐스빌(진영)"
- },
- {
   "terminalId": "NAI5086201",
   "cityName": "경상남도",
   "terminalNm": "코아루"
- },
- {
-  "terminalId": "NAI5086202",
-  "cityName": "경상남도",
-  "terminalNm": "중흥신도시"
  },
  {
   "terminalId": "NAI5086204",
@@ -2460,19 +4350,9 @@
   "terminalNm": "진영중학교(진영)"
  },
  {
-  "terminalId": "NAI5086205",
-  "cityName": "경상남도",
-  "terminalNm": "진영자이"
- },
- {
   "terminalId": "NAI5086210",
   "cityName": "경상남도",
   "terminalNm": "신도시부동산(진영)"
- },
- {
-  "terminalId": "NAI5086406",
-  "cityName": "경상남도",
-  "terminalNm": "본산입구"
  },
  {
   "terminalId": "NAI5086602",
@@ -2480,19 +4360,9 @@
   "terminalNm": "삼성아파트"
  },
  {
-  "terminalId": "NAI5086603",
-  "cityName": "경상남도",
-  "terminalNm": "거성아파트"
- },
- {
   "terminalId": "NAI5086605",
   "cityName": "경상남도",
   "terminalNm": "중흥2차"
- },
- {
-  "terminalId": "NAI5086606",
-  "cityName": "경상남도",
-  "terminalNm": "중흥1차후문"
  },
  {
   "terminalId": "NAI5086701",
@@ -2500,19 +4370,9 @@
   "terminalNm": "진영농협"
  },
  {
-  "terminalId": "NAI5086702",
-  "cityName": "경상남도",
-  "terminalNm": "구.진영역(폐역)"
- },
- {
   "terminalId": "NAI5086809",
   "cityName": "경상남도",
   "terminalNm": "진영"
- },
- {
-  "terminalId": "NAI5086901",
-  "cityName": "경상남도",
-  "terminalNm": "용담마을"
  },
  {
   "terminalId": "NAI5087001",
@@ -2520,19 +4380,9 @@
   "terminalNm": "의전"
  },
  {
-  "terminalId": "NAI5087004",
-  "cityName": "경상남도",
-  "terminalNm": "유목"
- },
- {
   "terminalId": "NAI5087101",
   "cityName": "경상남도",
   "terminalNm": "광대현"
- },
- {
-  "terminalId": "NAI5087102",
-  "cityName": "경상남도",
-  "terminalNm": "좌곤리"
  },
  {
   "terminalId": "NAI5087201",
@@ -2540,19 +4390,9 @@
   "terminalNm": "길천도예원"
  },
  {
-  "terminalId": "NAI5087301",
-  "cityName": "경상남도",
-  "terminalNm": "시례마을"
- },
- {
   "terminalId": "NAI5087303",
   "cityName": "경상남도",
   "terminalNm": "다곡"
- },
- {
-  "terminalId": "NAI5087304",
-  "cityName": "경상남도",
-  "terminalNm": "관곡"
  },
  {
   "terminalId": "NAI5087306",
@@ -2560,19 +4400,9 @@
   "terminalNm": "청천"
  },
  {
-  "terminalId": "NAI5087401",
-  "cityName": "경상남도",
-  "terminalNm": "신안마을"
- },
- {
   "terminalId": "NAI5087403",
   "cityName": "경상남도",
   "terminalNm": "진례파출소"
- },
- {
-  "terminalId": "NAI5087404",
-  "cityName": "경상남도",
-  "terminalNm": "진례"
  },
  {
   "terminalId": "NAI5087602",
@@ -2580,19 +4410,9 @@
   "terminalNm": "화전마을"
  },
  {
-  "terminalId": "NAI5087603",
-  "cityName": "경상남도",
-  "terminalNm": "산본"
- },
- {
   "terminalId": "NAI5087606",
   "cityName": "경상남도",
   "terminalNm": "초전"
- },
- {
-  "terminalId": "NAI5088001",
-  "cityName": "경상남도",
-  "terminalNm": "생림"
  },
  {
   "terminalId": "NAI5092201",
@@ -2600,19 +4420,9 @@
   "terminalNm": "정암"
  },
  {
-  "terminalId": "NAI5092202",
-  "cityName": "경상남도",
-  "terminalNm": "정암(완행)"
- },
- {
   "terminalId": "NAI5092302",
   "cityName": "경상남도",
   "terminalNm": "성모병원(김해)"
- },
- {
-  "terminalId": "NAI5092401",
-  "cityName": "경상남도",
-  "terminalNm": "김해시청"
  },
  {
   "terminalId": "NAI5093301",
@@ -2620,19 +4430,9 @@
   "terminalNm": "김해소방서"
  },
  {
-  "terminalId": "NAI5093401",
-  "cityName": "경상남도",
-  "terminalNm": "삼정"
- },
- {
   "terminalId": "NAI5093701",
   "cityName": "전라북도",
   "terminalNm": "도계"
- },
- {
-  "terminalId": "NAI5093702",
-  "cityName": "강원도",
-  "terminalNm": "도계소방서"
  },
  {
   "terminalId": "NAI5093801",
@@ -2640,29 +4440,14 @@
   "terminalNm": "김해"
  },
  {
-  "terminalId": "NAI5093802",
-  "cityName": "경상남도",
-  "terminalNm": "김해터미널"
- },
- {
   "terminalId": "NAI5094001",
   "cityName": "경상남도",
   "terminalNm": "부원역"
  },
  {
-  "terminalId": "NAI5094601",
-  "cityName": "경상남도",
-  "terminalNm": "박물관역"
- },
- {
   "terminalId": "NAI5096801",
   "cityName": "경상남도",
   "terminalNm": "주촌"
- },
- {
-  "terminalId": "NAI5097101",
-  "cityName": "경상남도",
-  "terminalNm": "갑을병원"
  },
  {
   "terminalId": "NAI5097104",
@@ -2675,19 +4460,9 @@
   "terminalNm": "코아상가"
  },
  {
-  "terminalId": "NAI5098302",
-  "cityName": "경상남도",
-  "terminalNm": "부영2차삼거리"
- },
- {
   "terminalId": "NAI5099501",
   "cityName": "경상남도",
   "terminalNm": "대동3단지"
- },
- {
-  "terminalId": "NAI5099502",
-  "cityName": "경상남도",
-  "terminalNm": "창원(터널)"
  },
  {
   "terminalId": "NAI5100701",
@@ -2695,19 +4470,9 @@
   "terminalNm": "김해장유(경남)"
  },
  {
-  "terminalId": "NAI5100702",
-  "cityName": "경상남도",
-  "terminalNm": "장유농협"
- },
- {
   "terminalId": "NAI5100704",
   "cityName": "경상남도",
   "terminalNm": "김해장유(고속)"
- },
- {
-  "terminalId": "NAI5100705",
-  "cityName": "경상남도",
-  "terminalNm": "장유터미널"
  },
  {
   "terminalId": "NAI5101101",
@@ -2715,24 +4480,9 @@
   "terminalNm": "장유"
  },
  {
-  "terminalId": "NAI5101102",
-  "cityName": "경상남도",
-  "terminalNm": "장유(공항리무진)"
- },
- {
   "terminalId": "NAI5102101",
   "cityName": "경상남도",
   "terminalNm": "폭포수(창원)"
- },
- {
-  "terminalId": "NAI5102102",
-  "cityName": "경상남도",
-  "terminalNm": "장유부곡"
- },
- {
-  "terminalId": "NAI5110602",
-  "cityName": "경상남도",
-  "terminalNm": "명호,관점"
  },
  {
   "terminalId": "NAI5110802",
@@ -2740,19 +4490,9 @@
   "terminalNm": "월촌(완행)"
  },
  {
-  "terminalId": "NAI5111901",
-  "cityName": "경상남도",
-  "terminalNm": "일동"
- },
- {
   "terminalId": "NAI5112201",
   "cityName": "경상남도",
   "terminalNm": "유등입구"
- },
- {
-  "terminalId": "NAI5112202",
-  "cityName": "경상남도",
-  "terminalNm": "유청"
  },
  {
   "terminalId": "NAI5112204",
@@ -2760,19 +4500,9 @@
   "terminalNm": "유등종점"
  },
  {
-  "terminalId": "NAI5112205",
-  "cityName": "경상남도",
-  "terminalNm": "동곡(창원)"
- },
- {
   "terminalId": "NAI5112302",
   "cityName": "경상남도",
   "terminalNm": "용등"
- },
- {
-  "terminalId": "NAI5112303",
-  "cityName": "경상남도",
-  "terminalNm": "신곡"
  },
  {
   "terminalId": "NAI5112402",
@@ -2780,19 +4510,9 @@
   "terminalNm": "가술"
  },
  {
-  "terminalId": "NAI5112403",
-  "cityName": "경상남도",
-  "terminalNm": "대산"
- },
- {
   "terminalId": "NAI5112502",
   "cityName": "경상남도",
   "terminalNm": "용강검문소"
- },
- {
-  "terminalId": "NAI5112503",
-  "cityName": "경상남도",
-  "terminalNm": "동읍"
  },
  {
   "terminalId": "NAI5112505",
@@ -2800,29 +4520,14 @@
   "terminalNm": "덕산/자여입구"
  },
  {
-  "terminalId": "NAI5112801",
-  "cityName": "경상남도",
-  "terminalNm": "창원/본포입구"
- },
- {
   "terminalId": "NAI5113201",
   "cityName": "경상남도",
   "terminalNm": "용잠삼거리"
  },
  {
-  "terminalId": "NAI5113202",
-  "cityName": "경상남도",
-  "terminalNm": "동읍지구대"
- },
- {
   "terminalId": "NAI5113401",
   "cityName": "경상남도",
   "terminalNm": "덕산"
- },
- {
-  "terminalId": "NAI5113402",
-  "cityName": "경상남도",
-  "terminalNm": "덕산정류소"
  },
  {
   "terminalId": "NAI5117901",
@@ -2835,29 +4540,9 @@
   "terminalNm": "창원역"
  },
  {
-  "terminalId": "NAI5119401",
-  "cityName": "경상남도",
-  "terminalNm": "의창주민센타"
- },
- {
-  "terminalId": "NAI5120202",
-  "cityName": "경상남도",
-  "terminalNm": "39사앞"
- },
- {
-  "terminalId": "NAI5121702",
-  "cityName": "경상남도",
-  "terminalNm": "마산대학교(창원시)"
- },
- {
   "terminalId": "NAI5123102",
   "cityName": "경상남도",
   "terminalNm": "동신아파트"
- },
- {
-  "terminalId": "NAI5135402",
-  "cityName": "경상남도",
-  "terminalNm": "고속도"
  },
  {
   "terminalId": "NAI5135602",
@@ -2865,19 +4550,9 @@
   "terminalNm": "마산시외(공항리무진)"
  },
  {
-  "terminalId": "NAI5135605",
-  "cityName": "경상남도",
-  "terminalNm": "복지상가"
- },
- {
   "terminalId": "NAI5135612",
   "cityName": "경상남도",
   "terminalNm": "신용"
- },
- {
-  "terminalId": "NAI5135613",
-  "cityName": "경상남도",
-  "terminalNm": "퇴래"
  },
  {
   "terminalId": "NAI5135618",
@@ -2885,19 +4560,9 @@
   "terminalNm": "농어촌버스"
  },
  {
-  "terminalId": "NAI5135619",
-  "cityName": "경상남도",
-  "terminalNm": "용담"
- },
- {
   "terminalId": "NAI5135648",
   "cityName": "경상남도",
   "terminalNm": "금산"
- },
- {
-  "terminalId": "NAI5135698",
-  "cityName": "경상남도",
-  "terminalNm": "선진.신기/심야"
  },
  {
   "terminalId": "NAI5136302",
@@ -2905,19 +4570,9 @@
   "terminalNm": "창원시외(공항리무진)"
  },
  {
-  "terminalId": "NAI5136702",
-  "cityName": "경상남도",
-  "terminalNm": "참사랑병원"
- },
- {
   "terminalId": "NAI5139301",
   "cityName": "경상남도",
   "terminalNm": "창원"
- },
- {
-  "terminalId": "NAI5139302",
-  "cityName": "경상남도",
-  "terminalNm": "이룡"
  },
  {
   "terminalId": "NAI5139304",
@@ -2925,24 +4580,9 @@
   "terminalNm": "이령"
  },
  {
-  "terminalId": "NAI5139305",
-  "cityName": "경상남도",
-  "terminalNm": "칠북"
- },
- {
   "terminalId": "NAI5139307",
   "cityName": "경상남도",
   "terminalNm": "기공"
- },
- {
-  "terminalId": "NAI5139308",
-  "cityName": "경상남도",
-  "terminalNm": "야촌"
- },
- {
-  "terminalId": "NAI5139313",
-  "cityName": "경남",
-  "terminalNm": "창원터미널(앞)정류소"
  },
  {
   "terminalId": "NAI5141201",
@@ -2950,19 +4590,9 @@
   "terminalNm": "만남의 광장(마산)"
  },
  {
-  "terminalId": "NAI5143601",
-  "cityName": "경남",
-  "terminalNm": "정우상가"
- },
- {
   "terminalId": "NAI5146901",
   "cityName": "경상남도",
   "terminalNm": "성산"
- },
- {
-  "terminalId": "NAI5149001",
-  "cityName": "경상남도",
-  "terminalNm": "북실"
  },
  {
   "terminalId": "NAI5152401",
@@ -2970,19 +4600,9 @@
   "terminalNm": "창원병원"
  },
  {
-  "terminalId": "NAI5152402",
-  "cityName": "경상남도",
-  "terminalNm": "창원병원(공항리무진)"
- },
- {
   "terminalId": "NAI5153001",
   "cityName": "경상남도",
   "terminalNm": "올림픽공원"
- },
- {
-  "terminalId": "NAI5153601",
-  "cityName": "경상남도",
-  "terminalNm": "창원남산"
  },
  {
   "terminalId": "NAI5156701",
@@ -2990,24 +4610,9 @@
   "terminalNm": "신촌"
  },
  {
-  "terminalId": "NAI5158701",
-  "cityName": "경상남도",
-  "terminalNm": "진해경찰서"
- },
- {
-  "terminalId": "NAI5160401",
-  "cityName": "경상남도",
-  "terminalNm": "용원삼거리"
- },
- {
   "terminalId": "NAI5160801",
   "cityName": "경상남도",
   "terminalNm": "청안동(아파트)"
- },
- {
-  "terminalId": "NAI5161001",
-  "cityName": "경상남도",
-  "terminalNm": "웅동"
  },
  {
   "terminalId": "NAI5162301",
@@ -3015,29 +4620,14 @@
   "terminalNm": "죽곡"
  },
  {
-  "terminalId": "NAI5162901",
-  "cityName": "경상남도",
-  "terminalNm": "진해구청"
- },
- {
   "terminalId": "NAI5167001",
   "cityName": "경상남도",
   "terminalNm": "경화시장"
  },
  {
-  "terminalId": "NAI5167601",
-  "cityName": "경상남도",
-  "terminalNm": "중앙시장(진해)"
- },
- {
   "terminalId": "NAI5169001",
   "cityName": "경상남도",
   "terminalNm": "진해(리무진)"
- },
- {
-  "terminalId": "NAI5169601",
-  "cityName": "경상남도",
-  "terminalNm": "구육대"
  },
  {
   "terminalId": "NAI5175001",
@@ -3050,19 +4640,9 @@
   "terminalNm": "우산"
  },
  {
-  "terminalId": "NAI5178601",
-  "cityName": "경상남도",
-  "terminalNm": "지산(진북)"
- },
- {
   "terminalId": "NAI5178802",
   "cityName": "경상남도",
   "terminalNm": "부평(경남)"
- },
- {
-  "terminalId": "NAI5178803",
-  "cityName": "경상남도",
-  "terminalNm": "연동(경남)"
  },
  {
   "terminalId": "NAI5179201",
@@ -3070,24 +4650,9 @@
   "terminalNm": "암아"
  },
  {
-  "terminalId": "NAI5179401",
-  "cityName": "경상남도",
-  "terminalNm": "진동"
- },
- {
   "terminalId": "NAI5179501",
   "cityName": "경남",
   "terminalNm": "봉암"
- },
- {
-  "terminalId": "NAI5179502",
-  "cityName": "경상남도",
-  "terminalNm": "대정"
- },
- {
-  "terminalId": "NAI5201101",
-  "cityName": "경상남도",
-  "terminalNm": "대산(함안군)"
  },
  {
   "terminalId": "NAI5201601",
@@ -3095,19 +4660,9 @@
   "terminalNm": "소목"
  },
  {
-  "terminalId": "NAI5201701",
-  "cityName": "경상남도",
-  "terminalNm": "함안"
- },
- {
   "terminalId": "NAI5201703",
   "cityName": "경상남도",
   "terminalNm": "함안중고교"
- },
- {
-  "terminalId": "NAI5202701",
-  "cityName": "경상남도",
-  "terminalNm": "예곡"
  },
  {
   "terminalId": "NAI5204101",
@@ -3120,19 +4675,9 @@
   "terminalNm": "이수정"
  },
  {
-  "terminalId": "NAI5204302",
-  "cityName": "경상남도",
-  "terminalNm": "읍내(함안)"
- },
- {
   "terminalId": "NAI5204501",
   "cityName": "경상남도",
   "terminalNm": "검암(경남)"
- },
- {
-  "terminalId": "NAI5204901",
-  "cityName": "경상남도",
-  "terminalNm": "산인"
  },
  {
   "terminalId": "NAI5205401",
@@ -3140,19 +4685,9 @@
   "terminalNm": "강명리"
  },
  {
-  "terminalId": "NAI5205402",
-  "cityName": "경상남도",
-  "terminalNm": "함안면"
- },
- {
   "terminalId": "NAI5205701",
   "cityName": "경상남도",
   "terminalNm": "석무"
- },
- {
-  "terminalId": "NAI5205702",
-  "cityName": "경상남도",
-  "terminalNm": "사평"
  },
  {
   "terminalId": "NAI5206002",
@@ -3160,34 +4695,14 @@
   "terminalNm": "정암"
  },
  {
-  "terminalId": "NAI5206101",
-  "cityName": "경상남도",
-  "terminalNm": "주물"
- },
- {
-  "terminalId": "NAI5206104",
-  "cityName": "경상남도",
-  "terminalNm": "월촌"
- },
- {
   "terminalId": "NAI5206202",
   "cityName": "경상남도",
   "terminalNm": "사도"
  },
  {
-  "terminalId": "NAI5206301",
-  "cityName": "경상남도",
-  "terminalNm": "모정"
- },
- {
   "terminalId": "NAI5206501",
   "cityName": "경상남도",
   "terminalNm": "군북"
- },
- {
-  "terminalId": "NAI5206502",
-  "cityName": "경상남도",
-  "terminalNm": "군북(완행)"
  },
  {
   "terminalId": "NAI5206601",
@@ -3205,29 +4720,9 @@
   "terminalNm": "신기"
  },
  {
-  "terminalId": "NAI5210802",
-  "cityName": "경상남도",
-  "terminalNm": "정곡"
- },
- {
-  "terminalId": "NAI5210901",
-  "cityName": "경상남도",
-  "terminalNm": "세간"
- },
- {
-  "terminalId": "NAI5211101",
-  "cityName": "경상남도",
-  "terminalNm": "청계리"
- },
- {
   "terminalId": "NAI5211202",
   "cityName": "경상남도",
   "terminalNm": "대현(중촌)"
- },
- {
-  "terminalId": "NAI5211203",
-  "cityName": "경상남도",
-  "terminalNm": "계현"
  },
  {
   "terminalId": "NAI5211301",
@@ -3235,19 +4730,9 @@
   "terminalNm": "유곡"
  },
  {
-  "terminalId": "NAI5211302",
-  "cityName": "경상남도",
-  "terminalNm": "관동"
- },
- {
   "terminalId": "NAI5211501",
   "cityName": "경상남도",
   "terminalNm": "압곡"
- },
- {
-  "terminalId": "NAI5211502",
-  "cityName": "경상남도",
-  "terminalNm": "외고"
  },
  {
   "terminalId": "NAI5211601",
@@ -3255,19 +4740,9 @@
   "terminalNm": "마두"
  },
  {
-  "terminalId": "NAI5211602",
-  "cityName": "경상남도",
-  "terminalNm": "구오목"
- },
- {
   "terminalId": "NAI5211604",
   "cityName": "경상남도",
   "terminalNm": "신오목"
- },
- {
-  "terminalId": "NAI5211605",
-  "cityName": "경상남도",
-  "terminalNm": "양지"
  },
  {
   "terminalId": "NAI5211607",
@@ -3275,24 +4750,9 @@
   "terminalNm": "신촌"
  },
  {
-  "terminalId": "NAI5211701",
-  "cityName": "경상남도",
-  "terminalNm": "태부"
- },
- {
   "terminalId": "NAI5211801",
   "cityName": "경상남도",
   "terminalNm": "두곡"
- },
- {
-  "terminalId": "NAI5212003",
-  "cityName": "경상남도",
-  "terminalNm": "송도(대산)"
- },
- {
-  "terminalId": "NAI5212101",
-  "cityName": "경상남도",
-  "terminalNm": "지정"
  },
  {
   "terminalId": "NAI5212202",
@@ -3305,19 +4765,9 @@
   "terminalNm": "원당(의령)"
  },
  {
-  "terminalId": "NAI5212206",
-  "cityName": "경상남도",
-  "terminalNm": "적곡(중교)"
- },
- {
   "terminalId": "NAI5212208",
   "cityName": "경남",
   "terminalNm": "중촌(입구)"
- },
- {
-  "terminalId": "NAI5212209",
-  "cityName": "경남",
-  "terminalNm": "신기(의령)"
  },
  {
   "terminalId": "NAI5212302",
@@ -3325,19 +4775,9 @@
   "terminalNm": "호미예동(의령)"
  },
  {
-  "terminalId": "NAI5212401",
-  "cityName": "경상남도",
-  "terminalNm": "석곡"
- },
- {
   "terminalId": "NAI5212501",
   "cityName": "경상남도",
   "terminalNm": "장내(경남)"
- },
- {
-  "terminalId": "NAI5212502",
-  "cityName": "경남",
-  "terminalNm": "두호(의령)"
  },
  {
   "terminalId": "NAI5212701",
@@ -3350,24 +4790,9 @@
   "terminalNm": "가락"
  },
  {
-  "terminalId": "NAI5212804",
-  "cityName": "경남",
-  "terminalNm": "신촌(의령)"
- },
- {
-  "terminalId": "NAI5213403",
-  "cityName": "경상남도",
-  "terminalNm": "죽공"
- },
- {
   "terminalId": "NAI5213405",
   "cityName": "경상남도",
   "terminalNm": "산남"
- },
- {
-  "terminalId": "NAI5213501",
-  "cityName": "경상남도",
-  "terminalNm": "다사(대의고개)"
  },
  {
   "terminalId": "NAI5213503",
@@ -3375,34 +4800,14 @@
   "terminalNm": "죽전(의령)"
  },
  {
-  "terminalId": "NAI5213504",
-  "cityName": "경상남도",
-  "terminalNm": "평촌(의령)"
- },
- {
-  "terminalId": "NAI5213701",
-  "cityName": "경상남도",
-  "terminalNm": "가례"
- },
- {
   "terminalId": "NAI5213801",
   "cityName": "경상남도",
   "terminalNm": "의령"
  },
  {
-  "terminalId": "NAI5213802",
-  "cityName": "경상남도",
-  "terminalNm": "의령(완행)"
- },
- {
   "terminalId": "NAI5214901",
   "cityName": "경상남도",
   "terminalNm": "남산주유소"
- },
- {
-  "terminalId": "NAI5215601",
-  "cityName": "경상남도",
-  "terminalNm": "명주"
  },
  {
   "terminalId": "NAI5215603",
@@ -3415,19 +4820,9 @@
   "terminalNm": "소화"
  },
  {
-  "terminalId": "NAI5215801",
-  "cityName": "경상남도",
-  "terminalNm": "중리"
- },
- {
   "terminalId": "NAI5215803",
   "cityName": "경상남도",
   "terminalNm": "장고"
- },
- {
-  "terminalId": "NAI5215804",
-  "cityName": "경상남도",
-  "terminalNm": "덕실"
  },
  {
   "terminalId": "NAI5215806",
@@ -3435,19 +4830,9 @@
   "terminalNm": "상리"
  },
  {
-  "terminalId": "NAI5216001",
-  "cityName": "경상남도",
-  "terminalNm": "덕교"
- },
- {
   "terminalId": "NAI5216003",
   "cityName": "경상남도",
   "terminalNm": "보천"
- },
- {
-  "terminalId": "NAI5216004",
-  "cityName": "경상남도",
-  "terminalNm": "향수"
  },
  {
   "terminalId": "NAI5220001",
@@ -3455,24 +4840,9 @@
   "terminalNm": "구평"
  },
  {
-  "terminalId": "NAI5220101",
-  "cityName": "경상남도",
-  "terminalNm": "양촌(동산)"
- },
- {
   "terminalId": "NAI5220103",
   "cityName": "경남",
   "terminalNm": "양촌"
- },
- {
-  "terminalId": "NAI5220401",
-  "cityName": "경상남도",
-  "terminalNm": "생초"
- },
- {
-  "terminalId": "NAI5220901",
-  "cityName": "경상남도",
-  "terminalNm": "철수"
  },
  {
   "terminalId": "NAI5222201",
@@ -3480,19 +4850,9 @@
   "terminalNm": "감서(당동)"
  },
  {
-  "terminalId": "NAI5222202",
-  "cityName": "경상남도",
-  "terminalNm": "당동(완행)"
- },
- {
   "terminalId": "NAI5222501",
   "cityName": "경상남도",
   "terminalNm": "산청"
- },
- {
-  "terminalId": "NAI5222801",
-  "cityName": "경상남도",
-  "terminalNm": "화계"
  },
  {
   "terminalId": "NAI5223201",
@@ -3500,24 +4860,9 @@
   "terminalNm": "대원사"
  },
  {
-  "terminalId": "NAI5223202",
-  "cityName": "경상남도",
-  "terminalNm": "명상"
- },
- {
   "terminalId": "NAI5223301",
   "cityName": "경남",
   "terminalNm": "구만"
- },
- {
-  "terminalId": "NAI5223401",
-  "cityName": "경상남도",
-  "terminalNm": "사리"
- },
- {
-  "terminalId": "NAI5223404",
-  "cityName": "경남",
-  "terminalNm": "덕산(농협)"
  },
  {
   "terminalId": "NAI5223602",
@@ -3525,19 +4870,9 @@
   "terminalNm": "삼당"
  },
  {
-  "terminalId": "NAI5223603",
-  "cityName": "경상남도",
-  "terminalNm": "곡점"
- },
- {
   "terminalId": "NAI5223701",
   "cityName": "경상남도",
   "terminalNm": "거림"
- },
- {
-  "terminalId": "NAI5223703",
-  "cityName": "경상남도",
-  "terminalNm": "예치"
  },
  {
   "terminalId": "NAI5223801",
@@ -3545,24 +4880,9 @@
   "terminalNm": "점동"
  },
  {
-  "terminalId": "NAI5223802",
-  "cityName": "경상남도",
-  "terminalNm": "외공"
- },
- {
   "terminalId": "NAI5223804",
   "cityName": "경상남도",
   "terminalNm": "하신(산청군)"
- },
- {
-  "terminalId": "NAI5223805",
-  "cityName": "경남",
-  "terminalNm": "동당(산청군)"
- },
- {
-  "terminalId": "NAI5223901",
-  "cityName": "경상남도",
-  "terminalNm": "서신(국동)"
  },
  {
   "terminalId": "NAI5224101",
@@ -3570,24 +4890,9 @@
   "terminalNm": "용두"
  },
  {
-  "terminalId": "NAI5224102",
-  "cityName": "경상남도",
-  "terminalNm": "운리"
- },
- {
-  "terminalId": "NAI5224301",
-  "cityName": "경상남도",
-  "terminalNm": "입석"
- },
- {
   "terminalId": "NAI5224401",
   "cityName": "경상남도",
   "terminalNm": "길리"
- },
- {
-  "terminalId": "NAI5224402",
-  "cityName": "경상남도",
-  "terminalNm": "태소"
  },
  {
   "terminalId": "NAI5224501",
@@ -3600,19 +4905,9 @@
   "terminalNm": "구사"
  },
  {
-  "terminalId": "NAI5224701",
-  "cityName": "경상남도",
-  "terminalNm": "관정"
- },
- {
   "terminalId": "NAI5224901",
   "cityName": "경상남도",
   "terminalNm": "원지"
- },
- {
-  "terminalId": "NAI5225102",
-  "cityName": "경남",
-  "terminalNm": "단성"
  },
  {
   "terminalId": "NAI5225202",
@@ -3620,19 +4915,9 @@
   "terminalNm": "남사"
  },
  {
-  "terminalId": "NAI5225203",
-  "cityName": "경상남도",
-  "terminalNm": "소남"
- },
- {
   "terminalId": "NAI5225402",
   "cityName": "경상남도",
   "terminalNm": "법물"
- },
- {
-  "terminalId": "NAI5225404",
-  "cityName": "경상남도",
-  "terminalNm": "청산(산청군)"
  },
  {
   "terminalId": "NAI5225501",
@@ -3640,19 +4925,9 @@
   "terminalNm": "송계"
  },
  {
-  "terminalId": "NAI5225502",
-  "cityName": "경상남도",
-  "terminalNm": "사대"
- },
- {
   "terminalId": "NAI5225701",
   "cityName": "경상남도",
   "terminalNm": "단계"
- },
- {
-  "terminalId": "NAI5225901",
-  "cityName": "경상남도",
-  "terminalNm": "문대"
  },
  {
   "terminalId": "NAI5230001",
@@ -3660,24 +4935,9 @@
   "terminalNm": "의신"
  },
  {
-  "terminalId": "NAI5230003",
-  "cityName": "경상남도",
-  "terminalNm": "단천,범왕"
- },
- {
   "terminalId": "NAI5230202",
   "cityName": "경상남도",
   "terminalNm": "쌍계,용강"
- },
- {
-  "terminalId": "NAI5230203",
-  "cityName": "전라남도",
-  "terminalNm": "모암"
- },
- {
-  "terminalId": "NAI5230302",
-  "cityName": "경상남도",
-  "terminalNm": "화개공용"
  },
  {
   "terminalId": "NAI5230304",
@@ -3685,24 +4945,9 @@
   "terminalNm": "법하,가탄"
  },
  {
-  "terminalId": "NAI5230307",
-  "cityName": "경상남도",
-  "terminalNm": "정금,침전"
- },
- {
-  "terminalId": "NAI5230404",
-  "cityName": "경상남도",
-  "terminalNm": "검두"
- },
- {
   "terminalId": "NAI5230406",
   "cityName": "경상남도",
   "terminalNm": "신흥(화개)"
- },
- {
-  "terminalId": "NAI5230502",
-  "cityName": "경상남도",
-  "terminalNm": "동매,평촌"
  },
  {
   "terminalId": "NAI5230505",
@@ -3720,19 +4965,9 @@
   "terminalNm": "덕계,하신대"
  },
  {
-  "terminalId": "NAI5230804",
-  "cityName": "경상남도",
-  "terminalNm": "축지"
- },
- {
   "terminalId": "NAI5230903",
   "cityName": "경상남도",
   "terminalNm": "청학동"
- },
- {
-  "terminalId": "NAI5230905",
-  "cityName": "경상남도",
-  "terminalNm": "회동,학동"
  },
  {
   "terminalId": "NAI5230909",
@@ -3740,24 +4975,9 @@
   "terminalNm": "하,상존티"
  },
  {
-  "terminalId": "NAI5231001",
-  "cityName": "경상남도",
-  "terminalNm": "나본"
- },
- {
   "terminalId": "NAI5231003",
   "cityName": "경상남도",
   "terminalNm": "청암,화월"
- },
- {
-  "terminalId": "NAI5231004",
-  "cityName": "경상남도",
-  "terminalNm": "평촌(하동)"
- },
- {
-  "terminalId": "NAI5231101",
-  "cityName": "경상남도",
-  "terminalNm": "문암"
  },
  {
   "terminalId": "NAI5231103",
@@ -3770,19 +4990,9 @@
   "terminalNm": "회신"
  },
  {
-  "terminalId": "NAI5231203",
-  "cityName": "경상남도",
-  "terminalNm": "돌고지"
- },
- {
   "terminalId": "NAI5231401",
   "cityName": "경상남도",
   "terminalNm": "옥종"
- },
- {
-  "terminalId": "NAI5231402",
-  "cityName": "경상남도",
-  "terminalNm": "옥종(북천)"
  },
  {
   "terminalId": "NAI5231502",
@@ -3790,24 +5000,9 @@
   "terminalNm": "영당"
  },
  {
-  "terminalId": "NAI5231503",
-  "cityName": "경상남도",
-  "terminalNm": "양천사"
- },
- {
-  "terminalId": "NAI5231601",
-  "cityName": "경상남도",
-  "terminalNm": "서황"
- },
- {
   "terminalId": "NAI5231704",
   "cityName": "경상남도",
   "terminalNm": "가평(경남)"
- },
- {
-  "terminalId": "NAI5231706",
-  "cityName": "경상남도",
-  "terminalNm": "금촌(경남)"
  },
  {
   "terminalId": "NAI5231802",
@@ -3815,19 +5010,9 @@
   "terminalNm": "남포"
  },
  {
-  "terminalId": "NAI5231803",
-  "cityName": "경상남도",
-  "terminalNm": "남포,성황"
- },
- {
   "terminalId": "NAI5231805",
   "cityName": "경상남도",
   "terminalNm": "이명"
- },
- {
-  "terminalId": "NAI5231901",
-  "cityName": "경상남도",
-  "terminalNm": "횡천"
  },
  {
   "terminalId": "NAI5231903",
@@ -3835,19 +5020,9 @@
   "terminalNm": "답곡"
  },
  {
-  "terminalId": "NAI5231904",
-  "cityName": "경상남도",
-  "terminalNm": "전대"
- },
- {
   "terminalId": "NAI5231906",
   "cityName": "경상남도",
   "terminalNm": "온동"
- },
- {
-  "terminalId": "NAI5231907",
-  "cityName": "경상남도",
-  "terminalNm": "여의"
  },
  {
   "terminalId": "NAI5232001",
@@ -3855,29 +5030,14 @@
   "terminalNm": "동점(적량)"
  },
  {
-  "terminalId": "NAI5232008",
-  "cityName": "경상남도",
-  "terminalNm": "국골"
- },
- {
   "terminalId": "NAI5232010",
   "cityName": "경상남도",
   "terminalNm": "명천"
  },
  {
-  "terminalId": "NAI5232501",
-  "cityName": "경상남도",
-  "terminalNm": "하동"
- },
- {
   "terminalId": "NAI5232503",
   "cityName": "경상남도",
   "terminalNm": "하동(교통쉼터)"
- },
- {
-  "terminalId": "NAI5232504",
-  "cityName": "경상남도",
-  "terminalNm": "원앙"
  },
  {
   "terminalId": "NAI5232506",
@@ -3890,19 +5050,9 @@
   "terminalNm": "동산"
  },
  {
-  "terminalId": "NAI5233309",
-  "cityName": "경상남도",
-  "terminalNm": "동산"
- },
- {
   "terminalId": "NAI5233502",
   "cityName": "경상남도",
   "terminalNm": "구정,상쌍"
- },
- {
-  "terminalId": "NAI5233507",
-  "cityName": "경상남도",
-  "terminalNm": "갈사,청도"
  },
  {
   "terminalId": "NAI5233603",
@@ -3910,19 +5060,9 @@
   "terminalNm": "양보,운암"
  },
  {
-  "terminalId": "NAI5233604",
-  "cityName": "경상남도",
-  "terminalNm": "장암,신전"
- },
- {
   "terminalId": "NAI5233606",
   "cityName": "경상남도",
   "terminalNm": "진교(고전)"
- },
- {
-  "terminalId": "NAI5233701",
-  "cityName": "경상남도",
-  "terminalNm": "화촌"
  },
  {
   "terminalId": "NAI5233706",
@@ -3930,29 +5070,9 @@
   "terminalNm": "원박(박달)"
  },
  {
-  "terminalId": "NAI5233803",
-  "cityName": "경상남도",
-  "terminalNm": "지소"
- },
- {
   "terminalId": "NAI5234002",
   "cityName": "경상남도",
   "terminalNm": "대덕(경남)"
- },
- {
-  "terminalId": "NAI5234003",
-  "cityName": "경상남도",
-  "terminalNm": "대덕(횡천)"
- },
- {
-  "terminalId": "NAI5234006",
-  "cityName": "경상남도",
-  "terminalNm": "대덕(고전)"
- },
- {
-  "terminalId": "NAI5234201",
-  "cityName": "경상남도",
-  "terminalNm": "양포"
  },
  {
   "terminalId": "NAI5234402",
@@ -3960,19 +5080,9 @@
   "terminalNm": "지곡(경남)"
  },
  {
-  "terminalId": "NAI5234801",
-  "cityName": "경상남도",
-  "terminalNm": "선창"
- },
- {
   "terminalId": "NAI5234905",
   "cityName": "경상남도",
   "terminalNm": "대전방(하동)"
- },
- {
-  "terminalId": "NAI5234906",
-  "cityName": "경상남도",
-  "terminalNm": "구곡(하동)"
  },
  {
   "terminalId": "NAI5235002",
@@ -3980,19 +5090,9 @@
   "terminalNm": "노량/대교"
  },
  {
-  "terminalId": "NAI5235003",
-  "cityName": "경상남도",
-  "terminalNm": "계황,조금"
- },
- {
   "terminalId": "NAI5235005",
   "cityName": "경상남도",
   "terminalNm": "(구)노량/대교"
- },
- {
-  "terminalId": "NAI5235006",
-  "cityName": "경상남도",
-  "terminalNm": "금남고,진정"
  },
  {
   "terminalId": "NAI5235008",
@@ -4005,21 +5105,6 @@
   "terminalNm": "군부대"
  },
  {
-  "terminalId": "NAI5235101",
-  "cityName": "경상남도",
-  "terminalNm": "대치"
- },
- {
-  "terminalId": "NAI5235202",
-  "cityName": "경상남도",
-  "terminalNm": "남해대교"
- },
- {
-  "terminalId": "NAI5235205",
-  "cityName": "경상남도",
-  "terminalNm": "미범"
- },
- {
   "terminalId": "NAI5235207",
   "cityName": "경상남도",
   "terminalNm": "대송"
@@ -4028,11 +5113,6 @@
   "terminalId": "NAI5235210",
   "cityName": "경상남도",
   "terminalNm": "대송,소송"
- },
- {
-  "terminalId": "NAI5235211",
-  "cityName": "경상남도",
-  "terminalNm": "남해"
  },
  {
   "terminalId": "NAI5235213",
@@ -4045,29 +5125,9 @@
   "terminalNm": "명덕,신평"
  },
  {
-  "terminalId": "NAI5235305",
-  "cityName": "경상남도",
-  "terminalNm": "궁항,고포"
- },
- {
-  "terminalId": "NAI5240002",
-  "cityName": "경상남도",
-  "terminalNm": "덕신(남해)"
- },
- {
-  "terminalId": "NAI5240006",
-  "cityName": "경상남도",
-  "terminalNm": "노량(남해)"
- },
- {
   "terminalId": "NAI5240008",
   "cityName": "경상남도",
   "terminalNm": "덕신노량"
- },
- {
-  "terminalId": "NAI5240101",
-  "cityName": "경상남도",
-  "terminalNm": "왕지"
  },
  {
   "terminalId": "NAI5240104",
@@ -4075,19 +5135,9 @@
   "terminalNm": "동흥"
  },
  {
-  "terminalId": "NAI5240105",
-  "cityName": "경상남도",
-  "terminalNm": "문항"
- },
- {
   "terminalId": "NAI5240108",
   "cityName": "경상남도",
   "terminalNm": "문항(남해)"
- },
- {
-  "terminalId": "NAI5240109",
-  "cityName": "경상남도",
-  "terminalNm": "남양"
  },
  {
   "terminalId": "NAI5240111",
@@ -4095,24 +5145,9 @@
   "terminalNm": "왕지(남해)"
  },
  {
-  "terminalId": "NAI5240112",
-  "cityName": "경상남도",
-  "terminalNm": "수원늘"
- },
- {
-  "terminalId": "NAI5240120",
-  "cityName": "경남",
-  "terminalNm": "남양(금음)"
- },
- {
   "terminalId": "NAI5240202",
   "cityName": "경상남도",
   "terminalNm": "진목"
- },
- {
-  "terminalId": "NAI5240203",
-  "cityName": "경상남도",
-  "terminalNm": "고사"
  },
  {
   "terminalId": "NAI5240301",
@@ -4120,19 +5155,9 @@
   "terminalNm": "도마"
  },
  {
-  "terminalId": "NAI5240302",
-  "cityName": "경상남도",
-  "terminalNm": "오곡"
- },
- {
   "terminalId": "NAI5240305",
   "cityName": "경상남도",
   "terminalNm": "성산(남해)"
- },
- {
-  "terminalId": "NAI5240401",
-  "cityName": "경상남도",
-  "terminalNm": "대사"
  },
  {
   "terminalId": "NAI5240403",
@@ -4150,19 +5175,9 @@
   "terminalNm": "갈화"
  },
  {
-  "terminalId": "NAI5240606",
-  "cityName": "경상남도",
-  "terminalNm": "현촌"
- },
- {
   "terminalId": "NAI5240702",
   "cityName": "경상남도",
   "terminalNm": "풍산아파트(남해)"
- },
- {
-  "terminalId": "NAI5241201",
-  "cityName": "경남",
-  "terminalNm": "심천(남해)"
  },
  {
   "terminalId": "NAI5242001",
@@ -4170,39 +5185,14 @@
   "terminalNm": "남해사거리"
  },
  {
-  "terminalId": "NAI5243301",
-  "cityName": "경상남도",
-  "terminalNm": "상가(남해군)"
- },
- {
   "terminalId": "NAI5243601",
   "cityName": "경상남도",
   "terminalNm": "가천"
  },
  {
-  "terminalId": "NAI5243604",
-  "cityName": "경상남도",
-  "terminalNm": "홍현2리"
- },
- {
   "terminalId": "NAI5244102",
   "cityName": "경상남도",
   "terminalNm": "설리"
- },
- {
-  "terminalId": "NAI5244104",
-  "cityName": "경상남도",
-  "terminalNm": "두모"
- },
- {
-  "terminalId": "NAI5244201",
-  "cityName": "경상남도",
-  "terminalNm": "미조"
- },
- {
-  "terminalId": "NAI5244301",
-  "cityName": "경상남도",
-  "terminalNm": "시문"
  },
  {
   "terminalId": "NAI5244502",
@@ -4215,34 +5205,14 @@
   "terminalNm": "은사"
  },
  {
-  "terminalId": "NAI5250002",
-  "cityName": "경상남도",
-  "terminalNm": "마곡"
- },
- {
   "terminalId": "NAI5250004",
   "cityName": "경상남도",
   "terminalNm": "초량"
  },
  {
-  "terminalId": "NAI5250005",
-  "cityName": "경상남도",
-  "terminalNm": "곤명"
- },
- {
-  "terminalId": "NAI5250103",
-  "cityName": "경상남도",
-  "terminalNm": "완사"
- },
- {
   "terminalId": "NAI5250301",
   "cityName": "경상남도",
   "terminalNm": "용산"
- },
- {
-  "terminalId": "NAI5250302",
-  "cityName": "경상남도",
-  "terminalNm": "조장"
  },
  {
   "terminalId": "NAI5250403",
@@ -4255,34 +5225,14 @@
   "terminalNm": "흥사"
  },
  {
-  "terminalId": "NAI5250701",
-  "cityName": "경상남도",
-  "terminalNm": "검정"
- },
- {
   "terminalId": "NAI5250901",
   "cityName": "경상남도",
   "terminalNm": "축동"
  },
  {
-  "terminalId": "NAI5250902",
-  "cityName": "경상남도",
-  "terminalNm": "구호"
- },
- {
-  "terminalId": "NAI5251003",
-  "cityName": "경상남도",
-  "terminalNm": "중탑"
- },
- {
   "terminalId": "NAI5251301",
   "cityName": "경상남도",
   "terminalNm": "추동(사천시)"
- },
- {
-  "terminalId": "NAI5251801",
-  "cityName": "경상남도",
-  "terminalNm": "사천"
  },
  {
   "terminalId": "NAI5251810",
@@ -4295,11 +5245,6 @@
   "terminalNm": "사주리"
  },
  {
-  "terminalId": "NAI5252501",
-  "cityName": "경상남도",
-  "terminalNm": "학촌"
- },
- {
   "terminalId": "NAI5252503",
   "cityName": "경상남도",
   "terminalNm": "객방"
@@ -4310,19 +5255,9 @@
   "terminalNm": "감곡(경남)"
  },
  {
-  "terminalId": "NAI5252510",
-  "cityName": "경상남도",
-  "terminalNm": "하덕, 입석"
- },
- {
   "terminalId": "NAI5253201",
   "cityName": "경상북도",
   "terminalNm": "월성"
- },
- {
-  "terminalId": "NAI5253401",
-  "cityName": "경상남도",
-  "terminalNm": "죽천"
  },
  {
   "terminalId": "NAI5253502",
@@ -4330,19 +5265,9 @@
   "terminalNm": "우주항공청(경전)"
  },
  {
-  "terminalId": "NAI5253602",
-  "cityName": "경상남도",
-  "terminalNm": "병둔"
- },
- {
   "terminalId": "NAI5253604",
   "cityName": "경상남도",
   "terminalNm": "우천"
- },
- {
-  "terminalId": "NAI5253605",
-  "cityName": "경상남도",
-  "terminalNm": "병둔,화전"
  },
  {
   "terminalId": "NAI5253607",
@@ -4350,19 +5275,9 @@
   "terminalNm": "사천사남"
  },
  {
-  "terminalId": "NAI5253608",
-  "cityName": "경상남도",
-  "terminalNm": "능화"
- },
- {
   "terminalId": "NAI5253702",
   "cityName": "경상남도",
   "terminalNm": "신기(사천시)"
- },
- {
-  "terminalId": "NAI5253801",
-  "cityName": "경상남도",
-  "terminalNm": "석계(경남)"
  },
  {
   "terminalId": "NAI5253803",
@@ -4370,19 +5285,9 @@
   "terminalNm": "신복"
  },
  {
-  "terminalId": "NAI5253804",
-  "cityName": "경상남도",
-  "terminalNm": "신복(사천)"
- },
- {
   "terminalId": "NAI5253903",
   "cityName": "경상남도",
   "terminalNm": "사천(바다케이블카)"
- },
- {
-  "terminalId": "NAI5253904",
-  "cityName": "경상남도",
-  "terminalNm": "덕곡"
  },
  {
   "terminalId": "NAI5254101",
@@ -4390,19 +5295,9 @@
   "terminalNm": "금진(경남)"
  },
  {
-  "terminalId": "NAI5254103",
-  "cityName": "경상남도",
-  "terminalNm": "동구"
- },
- {
   "terminalId": "NAI5254105",
   "cityName": "경상남도",
   "terminalNm": "굴포(사천)"
- },
- {
-  "terminalId": "NAI5254201",
-  "cityName": "경상남도",
-  "terminalNm": "조교"
  },
  {
   "terminalId": "NAI5254402",
@@ -4415,19 +5310,9 @@
   "terminalNm": "비토"
  },
  {
-  "terminalId": "NAI5254601",
-  "cityName": "경상남도",
-  "terminalNm": "대포"
- },
- {
   "terminalId": "NAI5254701",
   "cityName": "경상남도",
   "terminalNm": "남양(경남)"
- },
- {
-  "terminalId": "NAI5254702",
-  "cityName": "경상남도",
-  "terminalNm": "벽동"
  },
  {
   "terminalId": "NAI5255901",
@@ -4440,19 +5325,9 @@
   "terminalNm": "중향2구"
  },
  {
-  "terminalId": "NAI5256303",
-  "cityName": "경상남도",
-  "terminalNm": "중향3구"
- },
- {
   "terminalId": "NAI5256801",
   "cityName": "경상남도",
   "terminalNm": "영화"
- },
- {
-  "terminalId": "NAI5256901",
-  "cityName": "경상남도",
-  "terminalNm": "예하"
  },
  {
   "terminalId": "NAI5260002",
@@ -4460,19 +5335,9 @@
   "terminalNm": "안간"
  },
  {
-  "terminalId": "NAI5260201",
-  "cityName": "경상남도",
-  "terminalNm": "장지"
- },
- {
   "terminalId": "NAI5260601",
   "cityName": "경상남도",
   "terminalNm": "단목"
- },
- {
-  "terminalId": "NAI5260701",
-  "cityName": "경상남도",
-  "terminalNm": "북창"
  },
  {
   "terminalId": "NAI5261101",
@@ -4480,19 +5345,9 @@
   "terminalNm": "사봉"
  },
  {
-  "terminalId": "NAI5261501",
-  "cityName": "경상남도",
-  "terminalNm": "길성(진주)"
- },
- {
   "terminalId": "NAI5261503",
   "cityName": "경상남도",
   "terminalNm": "발산"
- },
- {
-  "terminalId": "NAI5261504",
-  "cityName": "경상남도",
-  "terminalNm": "수목원"
  },
  {
   "terminalId": "NAI5261506",
@@ -4500,19 +5355,9 @@
   "terminalNm": "가산"
  },
  {
-  "terminalId": "NAI5261602",
-  "cityName": "경남",
-  "terminalNm": "구리/개암"
- },
- {
   "terminalId": "NAI5262301",
   "cityName": "경상남도",
   "terminalNm": "대사"
- },
- {
-  "terminalId": "NAI5263401",
-  "cityName": "경상남도",
-  "terminalNm": "송백"
  },
  {
   "terminalId": "NAI5263801",
@@ -4525,34 +5370,14 @@
   "terminalNm": "메실"
  },
  {
-  "terminalId": "NAI5263903",
-  "cityName": "경상남도",
-  "terminalNm": "봉강"
- },
- {
-  "terminalId": "NAI5269101",
-  "cityName": "경상남도",
-  "terminalNm": "연초"
- },
- {
   "terminalId": "NAI5271601",
   "cityName": "경상남도",
   "terminalNm": "가야자모"
  },
  {
-  "terminalId": "NAI5272201",
-  "cityName": "경상남도",
-  "terminalNm": "술상"
- },
- {
   "terminalId": "NAI5272503",
   "cityName": "경상남도",
   "terminalNm": "남중(산업대)"
- },
- {
-  "terminalId": "NAI5272504",
-  "cityName": "경상남도",
-  "terminalNm": "경상대(칠암)"
  },
  {
   "terminalId": "NAI5272701",
@@ -4565,24 +5390,9 @@
   "terminalNm": "하촌"
  },
  {
-  "terminalId": "NAI5275901",
-  "cityName": "경상남도",
-  "terminalNm": "진주"
- },
- {
   "terminalId": "NAI5275903",
   "cityName": "경상남도",
   "terminalNm": "진주(경전)"
- },
- {
-  "terminalId": "NAI5275907",
-  "cityName": "경상남도",
-  "terminalNm": "진주"
- },
- {
-  "terminalId": "NAI5275910",
-  "cityName": "경상남도",
-  "terminalNm": "진주(경원)"
  },
  {
   "terminalId": "NAI5277502",
@@ -4590,19 +5400,9 @@
   "terminalNm": "진주(도동)"
  },
  {
-  "terminalId": "NAI5277901",
-  "cityName": "경상남도",
-  "terminalNm": "불티"
- },
- {
   "terminalId": "NAI5282201",
   "cityName": "경상남도",
   "terminalNm": "거창"
- },
- {
-  "terminalId": "NAI5282202",
-  "cityName": "경상남도",
-  "terminalNm": "개양(진주)"
  },
  {
   "terminalId": "NAI5282204",
@@ -4610,39 +5410,14 @@
   "terminalNm": "진주(개양)"
  },
  {
-  "terminalId": "NAI5282209",
-  "cityName": "경상남도",
-  "terminalNm": "거창(완행)"
- },
- {
   "terminalId": "NAI5282801",
   "cityName": "경상남도",
   "terminalNm": "경상대"
  },
  {
-  "terminalId": "NAI5283101",
-  "cityName": "경상남도",
-  "terminalNm": "진주혁신도시"
- },
- {
   "terminalId": "NAI5283401",
   "cityName": "경상남도",
   "terminalNm": "문산"
- },
- {
-  "terminalId": "NAI5284301",
-  "cityName": "경상남도",
-  "terminalNm": "금곡"
- },
- {
-  "terminalId": "NAI5284701",
-  "cityName": "경상남도",
-  "terminalNm": "예하(진주시)"
- },
- {
-  "terminalId": "NAI5284804",
-  "cityName": "경상남도",
-  "terminalNm": "나동"
  },
  {
   "terminalId": "NAI5290001",
@@ -4655,11 +5430,6 @@
   "terminalNm": "영산(고성군)"
  },
  {
-  "terminalId": "NAI5290201",
-  "cityName": "경상남도",
-  "terminalNm": "개천"
- },
- {
   "terminalId": "NAI5290401",
   "cityName": "경상남도",
   "terminalNm": "봉치"
@@ -4670,24 +5440,9 @@
   "terminalNm": "영부"
  },
  {
-  "terminalId": "NAI5290801",
-  "cityName": "경상남도",
-  "terminalNm": "낙동(고성군)"
- },
- {
   "terminalId": "NAI5291201",
   "cityName": "경상남도",
   "terminalNm": "마암(개천)"
- },
- {
-  "terminalId": "NAI5291401",
-  "cityName": "경상남도",
-  "terminalNm": "원진"
- },
- {
-  "terminalId": "NAI5291503",
-  "cityName": "경상남도",
-  "terminalNm": "거제"
  },
  {
   "terminalId": "NAI5291505",
@@ -4695,24 +5450,9 @@
   "terminalNm": "동촌(경남)"
  },
  {
-  "terminalId": "NAI5291506",
-  "cityName": "경상남도",
-  "terminalNm": "산북"
- },
- {
   "terminalId": "NAI5291508",
   "cityName": "경상남도",
   "terminalNm": "좌련"
- },
- {
-  "terminalId": "NAI5291509",
-  "cityName": "경상남도",
-  "terminalNm": "월곡(경남)"
- },
- {
-  "terminalId": "NAI5291520",
-  "cityName": "경상남도",
-  "terminalNm": "구만(개천)"
  },
  {
   "terminalId": "NAI5291801",
@@ -4720,19 +5460,9 @@
   "terminalNm": "군진"
  },
  {
-  "terminalId": "NAI5291802",
-  "cityName": "경상남도",
-  "terminalNm": "장기"
- },
- {
   "terminalId": "NAI5292512",
   "cityName": "경상남도",
   "terminalNm": "매월"
- },
- {
-  "terminalId": "NAI5292513",
-  "cityName": "경상남도",
-  "terminalNm": "옥동(경남)"
  },
  {
   "terminalId": "NAI5292515",
@@ -4740,24 +5470,9 @@
   "terminalNm": "구만일주"
  },
  {
-  "terminalId": "NAI5292516",
-  "cityName": "경상남도",
-  "terminalNm": "자소"
- },
- {
   "terminalId": "NAI5292518",
   "cityName": "경상남도",
   "terminalNm": "영대(경남)"
- },
- {
-  "terminalId": "NAI5292519",
-  "cityName": "경상남도",
-  "terminalNm": "우산리"
- },
- {
-  "terminalId": "NAI5292701",
-  "cityName": "경상남도",
-  "terminalNm": "법촌"
  },
  {
   "terminalId": "NAI5292902",
@@ -4765,29 +5480,9 @@
   "terminalNm": "양화리(고성)"
  },
  {
-  "terminalId": "NAI5293101",
-  "cityName": "경상남도",
-  "terminalNm": "고성"
- },
- {
-  "terminalId": "NAI5293104",
-  "cityName": "경상남도",
-  "terminalNm": "홀볼"
- },
- {
   "terminalId": "NAI5293106",
   "cityName": "경상남도",
   "terminalNm": "작은막개"
- },
- {
-  "terminalId": "NAI5293107",
-  "cityName": "경상남도",
-  "terminalNm": "큰막개(내신)"
- },
- {
-  "terminalId": "NAI5293110",
-  "cityName": "경상남도",
-  "terminalNm": "장항(경남)"
  },
  {
   "terminalId": "NAI5293112",
@@ -4795,24 +5490,9 @@
   "terminalNm": "외밤/소구학"
  },
  {
-  "terminalId": "NAI5293113",
-  "cityName": "경상남도",
-  "terminalNm": "장좌"
- },
- {
-  "terminalId": "NAI5293116",
-  "cityName": "경상남도",
-  "terminalNm": "큰가룡"
- },
- {
   "terminalId": "NAI5293118",
   "cityName": "경상남도",
   "terminalNm": "거산/숭의원"
- },
- {
-  "terminalId": "NAI5293119",
-  "cityName": "경상남도",
-  "terminalNm": "감서"
  },
  {
   "terminalId": "NAI5293121",
@@ -4820,19 +5500,9 @@
   "terminalNm": "황리"
  },
  {
-  "terminalId": "NAI5293122",
-  "cityName": "경상남도",
-  "terminalNm": "예포"
- },
- {
   "terminalId": "NAI5293124",
   "cityName": "경상남도",
   "terminalNm": "화당"
- },
- {
-  "terminalId": "NAI5293125",
-  "cityName": "경상남도",
-  "terminalNm": "송정일주"
  },
  {
   "terminalId": "NAI5293127",
@@ -4840,19 +5510,9 @@
   "terminalNm": "장전입구"
  },
  {
-  "terminalId": "NAI5293128",
-  "cityName": "경상남도",
-  "terminalNm": "갈천/외갈"
- },
- {
   "terminalId": "NAI5293130",
   "cityName": "경상남도",
   "terminalNm": "종생/어실"
- },
- {
-  "terminalId": "NAI5293131",
-  "cityName": "경상남도",
-  "terminalNm": "연화/신부"
  },
  {
   "terminalId": "NAI5293133",
@@ -4860,19 +5520,9 @@
   "terminalNm": "무량/평동"
  },
  {
-  "terminalId": "NAI5293134",
-  "cityName": "경상남도",
-  "terminalNm": "세동/관동"
- },
- {
   "terminalId": "NAI5293136",
   "cityName": "경상남도",
   "terminalNm": "작동/당산"
- },
- {
-  "terminalId": "NAI5293137",
-  "cityName": "경상남도",
-  "terminalNm": "양산/매월"
  },
  {
   "terminalId": "NAI5293139",
@@ -4880,19 +5530,9 @@
   "terminalNm": "개천/옥천사"
  },
  {
-  "terminalId": "NAI5293140",
-  "cityName": "경상남도",
-  "terminalNm": "영대/옥동"
- },
- {
   "terminalId": "NAI5293142",
   "cityName": "경상남도",
   "terminalNm": "금곡(구만)"
- },
- {
-  "terminalId": "NAI5293143",
-  "cityName": "경상남도",
-  "terminalNm": "진분계"
  },
  {
   "terminalId": "NAI5293145",
@@ -4900,19 +5540,9 @@
   "terminalNm": "성전입구"
  },
  {
-  "terminalId": "NAI5293146",
-  "cityName": "경상남도",
-  "terminalNm": "화산/초선"
- },
- {
   "terminalId": "NAI5293148",
   "cityName": "경상남도",
   "terminalNm": "좌련/신평"
- },
- {
-  "terminalId": "NAI5293149",
-  "cityName": "경상남도",
-  "terminalNm": "봉현"
  },
  {
   "terminalId": "NAI5293151",
@@ -4920,19 +5550,9 @@
   "terminalNm": "영선/장지"
  },
  {
-  "terminalId": "NAI5293152",
-  "cityName": "삼봉/상촌",
-  "terminalNm": "삼봉/상촌"
- },
- {
   "terminalId": "NAI5293154",
   "cityName": "경상남도",
   "terminalNm": "금곡(마암)"
- },
- {
-  "terminalId": "NAI5293155",
-  "cityName": "경상남도",
-  "terminalNm": "개양(경남)"
  },
  {
   "terminalId": "NAI5293160",
@@ -4940,27 +5560,12 @@
   "terminalNm": "동촌/산북"
  },
  {
-  "terminalId": "NAI5293161",
-  "cityName": "경상남도",
-  "terminalNm": "가동/무선"
- },
- {
   "terminalId": "NAI5293163",
   "cityName": "경상남도",
   "terminalNm": "도전"
  },
  {
-  "terminalId": "NAI5293164",
-  "cityName": "경상남도",
-  "terminalNm": "곤기"
- },
- {
   "terminalId": "NAI5293167",
-  "cityName": "경상남도",
-  "terminalNm": "터골"
- },
- {
-  "terminalId": "NAI5293168",
   "cityName": "경상남도",
   "terminalNm": "터골"
  },
@@ -4970,24 +5575,9 @@
   "terminalNm": "상리/중촌"
  },
  {
-  "terminalId": "NAI5293171",
-  "cityName": "경상남도",
-  "terminalNm": "비곡/신촌"
- },
- {
-  "terminalId": "NAI5293174",
-  "cityName": "경상남도",
-  "terminalNm": "이홀/구실"
- },
- {
   "terminalId": "NAI5293176",
   "cityName": "경상남도",
   "terminalNm": "추계/수녀원"
- },
- {
-  "terminalId": "NAI5293177",
-  "cityName": "경상남도",
-  "terminalNm": "봉발1리"
  },
  {
   "terminalId": "NAI5293179",
@@ -4995,19 +5585,9 @@
   "terminalNm": "이화공원"
  },
  {
-  "terminalId": "NAI5293180",
-  "cityName": "경상남도",
-  "terminalNm": "임포/하일"
- },
- {
   "terminalId": "NAI5293182",
   "cityName": "경상남도",
   "terminalNm": "상족암/제전"
- },
- {
-  "terminalId": "NAI5293183",
-  "cityName": "경상남도",
-  "terminalNm": "덕명"
  },
  {
   "terminalId": "NAI5293185",
@@ -5015,19 +5595,9 @@
   "terminalNm": "하일/임포"
  },
  {
-  "terminalId": "NAI5293186",
-  "cityName": "경상남도",
-  "terminalNm": "절골"
- },
- {
   "terminalId": "NAI5293188",
   "cityName": "경상남도",
   "terminalNm": "삼천포(삼산)"
- },
- {
-  "terminalId": "NAI5293189",
-  "cityName": "경상남도",
-  "terminalNm": "포교/덕산"
  },
  {
   "terminalId": "NAI5293191",
@@ -5035,34 +5605,9 @@
   "terminalNm": "고봉"
  },
  {
-  "terminalId": "NAI5293194",
-  "cityName": "경상남도",
-  "terminalNm": "중촌/상리"
- },
- {
-  "terminalId": "NAI5293200",
-  "cityName": "경상북도",
-  "terminalNm": "용암"
- },
- {
   "terminalId": "NAI5293202",
   "cityName": "경상남도",
   "terminalNm": "대천"
- },
- {
-  "terminalId": "NAI5293203",
-  "cityName": "경상남도",
-  "terminalNm": "돈막"
- },
- {
-  "terminalId": "NAI5293206",
-  "cityName": "경상남도",
-  "terminalNm": "지동"
- },
- {
-  "terminalId": "NAI5293252",
-  "cityName": "경상남도",
-  "terminalNm": "장산"
  },
  {
   "terminalId": "NAI5293257",
@@ -5070,19 +5615,9 @@
   "terminalNm": "국게"
  },
  {
-  "terminalId": "NAI5293301",
-  "cityName": "경상남도",
-  "terminalNm": "이당"
- },
- {
   "terminalId": "NAI5293401",
   "cityName": "경상남도",
   "terminalNm": "수남사거리"
- },
- {
-  "terminalId": "NAI5293601",
-  "cityName": "경상남도",
-  "terminalNm": "고성읍사무소"
  },
  {
   "terminalId": "NAI5295201",
@@ -5090,19 +5625,9 @@
   "terminalNm": "망림"
  },
  {
-  "terminalId": "NAI5295202",
-  "cityName": "경상남도",
-  "terminalNm": "춘암"
- },
- {
   "terminalId": "NAI5295401",
   "cityName": "경상남도",
   "terminalNm": "장치"
- },
- {
-  "terminalId": "NAI5295402",
-  "cityName": "경상남도",
-  "terminalNm": "마르게"
  },
  {
   "terminalId": "NAI5295404",
@@ -5110,19 +5635,9 @@
   "terminalNm": "상촌(고성)"
  },
  {
-  "terminalId": "NAI5295405",
-  "cityName": "경상남도",
-  "terminalNm": "능골"
- },
- {
   "terminalId": "NAI5295502",
   "cityName": "경상남도",
   "terminalNm": "수양"
- },
- {
-  "terminalId": "NAI5295503",
-  "cityName": "경상남도",
-  "terminalNm": "가룡(경남)"
  },
  {
   "terminalId": "NAI5295602",
@@ -5130,19 +5645,9 @@
   "terminalNm": "금단"
  },
  {
-  "terminalId": "NAI5295603",
-  "cityName": "경상남도",
-  "terminalNm": "임포(경남)"
- },
- {
   "terminalId": "NAI5295605",
   "cityName": "경상남도",
   "terminalNm": "송천"
- },
- {
-  "terminalId": "NAI5295701",
-  "cityName": "경상남도",
-  "terminalNm": "춘암"
  },
  {
   "terminalId": "NAI5295801",
@@ -5150,19 +5655,9 @@
   "terminalNm": "병산"
  },
  {
-  "terminalId": "NAI5295802",
-  "cityName": "경상남도",
-  "terminalNm": "판곡"
- },
- {
   "terminalId": "NAI5295902",
   "cityName": "경상남도",
   "terminalNm": "용호"
- },
- {
-  "terminalId": "NAI5295903",
-  "cityName": "경상남도",
-  "terminalNm": "장시"
  },
  {
   "terminalId": "NAI5296101",
@@ -5170,19 +5665,9 @@
   "terminalNm": "하이"
  },
  {
-  "terminalId": "NAI5296103",
-  "cityName": "경상남도",
-  "terminalNm": "두수"
- },
- {
   "terminalId": "NAI5296301",
   "cityName": "경상남도",
   "terminalNm": "월흥"
- },
- {
-  "terminalId": "NAI5296302",
-  "cityName": "경상남도",
-  "terminalNm": "전땀"
  },
  {
   "terminalId": "NAI5303201",
@@ -5190,19 +5675,9 @@
   "terminalNm": "동부"
  },
  {
-  "terminalId": "NAI5303801",
-  "cityName": "경상남도",
-  "terminalNm": "무전동구터미널"
- },
- {
   "terminalId": "NAI5306601",
   "cityName": "전라남도",
   "terminalNm": "남도미식박람회장"
- },
- {
-  "terminalId": "NAI5320101",
-  "cityName": "경상남도",
-  "terminalNm": "장목"
  },
  {
   "terminalId": "NAI5320705",
@@ -5210,19 +5685,9 @@
   "terminalNm": "한내(직행)"
  },
  {
-  "terminalId": "NAI5320706",
-  "cityName": "경상남도",
-  "terminalNm": "한내(완행)"
- },
- {
   "terminalId": "NAI5325101",
   "cityName": "경상남도",
   "terminalNm": "거제(고현)"
- },
- {
-  "terminalId": "NAI5325102",
-  "cityName": "경상남도",
-  "terminalNm": "거제(고현직행)"
  },
  {
   "terminalId": "NAI5327801",
@@ -5230,19 +5695,9 @@
   "terminalNm": "사곡(거제)"
  },
  {
-  "terminalId": "NAI5331601",
-  "cityName": "경상남도",
-  "terminalNm": "장승포"
- },
- {
   "terminalId": "NAI5333301",
   "cityName": "경상남도",
   "terminalNm": "저구"
- },
- {
-  "terminalId": "NAI5333401",
-  "cityName": "경상남도",
-  "terminalNm": "갈곶"
  },
  {
   "terminalId": "NAI5403701",
@@ -5250,19 +5705,9 @@
   "terminalNm": "군산"
  },
  {
-  "terminalId": "NAI5403702",
-  "cityName": "전라북도",
-  "terminalNm": "비응항"
- },
- {
   "terminalId": "NAI5406001",
   "cityName": "전라북도",
   "terminalNm": "대야"
- },
- {
-  "terminalId": "NAI5407801",
-  "cityName": "전라북도",
-  "terminalNm": "군산시청"
  },
  {
   "terminalId": "NAI5416701",
@@ -5270,29 +5715,9 @@
   "terminalNm": "산북(양촌)"
  },
  {
-  "terminalId": "NAI5416801",
-  "cityName": "전라북도",
-  "terminalNm": "군산공항"
- },
- {
-  "terminalId": "NAI5434501",
-  "cityName": "전라북도",
-  "terminalNm": "원평"
- },
- {
-  "terminalId": "NAI5437901",
-  "cityName": "전라북도",
-  "terminalNm": "김제"
- },
- {
   "terminalId": "NAI5440201",
   "cityName": "전라북도",
   "terminalNm": "김제역"
- },
- {
-  "terminalId": "NAI5452001",
-  "cityName": "전라북도",
-  "terminalNm": "여산"
  },
  {
   "terminalId": "NAI5457201",
@@ -5300,29 +5725,14 @@
   "terminalNm": "금마"
  },
  {
-  "terminalId": "NAI5457602",
-  "cityName": "전라북도",
-  "terminalNm": "익산왕궁공단"
- },
- {
   "terminalId": "NAI5463101",
   "cityName": "전라북도",
   "terminalNm": "1공단사거리"
  },
  {
-  "terminalId": "NAI5466201",
-  "cityName": "전라북도",
-  "terminalNm": "익산역"
- },
- {
   "terminalId": "NAI5467402",
   "cityName": "전라북도",
   "terminalNm": "익산고속"
- },
- {
-  "terminalId": "NAI5480801",
-  "cityName": "전라북도",
-  "terminalNm": "호남제일문"
  },
  {
   "terminalId": "NAI5488101",
@@ -5335,19 +5745,9 @@
   "terminalNm": "모래내"
  },
  {
-  "terminalId": "NAI5493301",
-  "cityName": "전라북도",
-  "terminalNm": "전주시외터미널"
- },
- {
   "terminalId": "NAI5493303",
   "cityName": "전라북도",
   "terminalNm": "전주"
- },
- {
-  "terminalId": "NAI5493308",
-  "cityName": "전라북도",
-  "terminalNm": "전주(직통)"
  },
  {
   "terminalId": "NAI5496801",
@@ -5355,22 +5755,7 @@
   "terminalNm": "효자동"
  },
  {
-  "terminalId": "NAI5504001",
-  "cityName": "전라북도",
-  "terminalNm": "남노송동"
- },
- {
-  "terminalId": "NAI5504701",
-  "cityName": "전라북도",
-  "terminalNm": "완산동"
- },
- {
   "terminalId": "NAI5506501",
-  "cityName": "전라북도",
-  "terminalNm": "전북도교육청"
- },
- {
-  "terminalId": "NAI5506502",
   "cityName": "전라북도",
   "terminalNm": "전북도교육청"
  },
@@ -5378,11 +5763,6 @@
   "terminalId": "NAI5508001",
   "cityName": "전라북도",
   "terminalNm": "효자현대@(전주)"
- },
- {
-  "terminalId": "NAI5508002",
-  "cityName": "전라북도",
-  "terminalNm": "효자·서부"
  },
  {
   "terminalId": "NAI5508501",
@@ -5395,11 +5775,6 @@
   "terminalNm": "평화동"
  },
  {
-  "terminalId": "NAI5524101",
-  "cityName": "경상남도",
-  "terminalNm": "진자"
- },
- {
   "terminalId": "NAI5530002",
   "cityName": "전라북도",
   "terminalNm": "대둔산"
@@ -5410,29 +5785,9 @@
   "terminalNm": "원산"
  },
  {
-  "terminalId": "NAI5531001",
-  "cityName": "전라북도",
-  "terminalNm": "고산"
- },
- {
-  "terminalId": "NAI5532101",
-  "cityName": "전라북도",
-  "terminalNm": "둔산공원"
- },
- {
-  "terminalId": "NAI5532501",
-  "cityName": "전라북도",
-  "terminalNm": "중리"
- },
- {
   "terminalId": "NAI5533201",
   "cityName": "전라북도",
   "terminalNm": "삼례3공단"
- },
- {
-  "terminalId": "NAI5533401",
-  "cityName": "전라북도",
-  "terminalNm": "삼봉지구"
  },
  {
   "terminalId": "NAI5534201",
@@ -5440,19 +5795,9 @@
   "terminalNm": "삼례"
  },
  {
-  "terminalId": "NAI5535901",
-  "cityName": "전라북도",
-  "terminalNm": "장신대"
- },
- {
   "terminalId": "NAI5536501",
   "cityName": "전라북도",
   "terminalNm": "전북(완주)혁신도시"
- },
- {
-  "terminalId": "NAI5536502",
-  "cityName": "전라북도",
-  "terminalNm": "전북혁신도시(전주완산)"
  },
  {
   "terminalId": "NAI5536504",
@@ -5460,19 +5805,9 @@
   "terminalNm": "완주혁신도시"
  },
  {
-  "terminalId": "NAI5536505",
-  "cityName": "전라북도",
-  "terminalNm": "소양"
- },
- {
   "terminalId": "NAI5540001",
   "cityName": "전라북도",
   "terminalNm": "대불"
- },
- {
-  "terminalId": "NAI5540101",
-  "cityName": "전라북도",
-  "terminalNm": "용덕(전북)"
  },
  {
   "terminalId": "NAI5540202",
@@ -5480,19 +5815,9 @@
   "terminalNm": "운일암"
  },
  {
-  "terminalId": "NAI5540203",
-  "cityName": "전라북도",
-  "terminalNm": "괴정"
- },
- {
   "terminalId": "NAI5540501",
   "cityName": "전라북도",
   "terminalNm": "송풍"
- },
- {
-  "terminalId": "NAI5540701",
-  "cityName": "전라북도",
-  "terminalNm": "안천"
  },
  {
   "terminalId": "NAI5540703",
@@ -5500,19 +5825,9 @@
   "terminalNm": "백화재"
  },
  {
-  "terminalId": "NAI5540704",
-  "cityName": "전라북도",
-  "terminalNm": "안천(완)"
- },
- {
   "terminalId": "NAI5541101",
   "cityName": "전라북도",
   "terminalNm": "금지"
- },
- {
-  "terminalId": "NAI5541701",
-  "cityName": "전라북도",
-  "terminalNm": "대곡(진안)"
  },
  {
   "terminalId": "NAI5541802",
@@ -5520,19 +5835,9 @@
   "terminalNm": "언건"
  },
  {
-  "terminalId": "NAI5541901",
-  "cityName": "전라북도",
-  "terminalNm": "종평"
- },
- {
   "terminalId": "NAI5542001",
   "cityName": "전라북도",
   "terminalNm": "가막리"
- },
- {
-  "terminalId": "NAI5542901",
-  "cityName": "전라북도",
-  "terminalNm": "우화"
  },
  {
   "terminalId": "NAI5543202",
@@ -5545,19 +5850,9 @@
   "terminalNm": "오천리"
  },
  {
-  "terminalId": "NAI5544501",
-  "cityName": "전라북도",
-  "terminalNm": "대들"
- },
- {
   "terminalId": "NAI5544503",
   "cityName": "전라북도",
   "terminalNm": "하향"
- },
- {
-  "terminalId": "NAI5544601",
-  "cityName": "전라북도",
-  "terminalNm": "동향"
  },
  {
   "terminalId": "NAI5544603",
@@ -5565,19 +5860,9 @@
   "terminalNm": "중신동"
  },
  {
-  "terminalId": "NAI5544604",
-  "cityName": "전라북도",
-  "terminalNm": "하신동"
- },
- {
   "terminalId": "NAI5544606",
   "cityName": "전라북도",
   "terminalNm": "동향(학선)"
- },
- {
-  "terminalId": "NAI5544701",
-  "cityName": "전라북도",
-  "terminalNm": "호천"
  },
  {
   "terminalId": "NAI5544703",
@@ -5585,19 +5870,9 @@
   "terminalNm": "고무정"
  },
  {
-  "terminalId": "NAI5545101",
-  "cityName": "전라북도",
-  "terminalNm": "마령"
- },
- {
   "terminalId": "NAI5545901",
   "cityName": "전라북도",
   "terminalNm": "외궁"
- },
- {
-  "terminalId": "NAI5546002",
-  "cityName": "전라북도",
-  "terminalNm": "구신"
  },
  {
   "terminalId": "NAI5550002",
@@ -5605,19 +5880,9 @@
   "terminalNm": "하평당"
  },
  {
-  "terminalId": "NAI5550003",
-  "cityName": "전라북도",
-  "terminalNm": "상평당"
- },
- {
   "terminalId": "NAI5550101",
   "cityName": "전라북도",
   "terminalNm": "대티"
- },
- {
-  "terminalId": "NAI5550201",
-  "cityName": "전라북도",
-  "terminalNm": "상굴암"
  },
  {
   "terminalId": "NAI5550203",
@@ -5625,19 +5890,9 @@
   "terminalNm": "밤소"
  },
  {
-  "terminalId": "NAI5550301",
-  "cityName": "전라북도",
-  "terminalNm": "유평"
- },
- {
   "terminalId": "NAI5550401",
   "cityName": "전라북도",
   "terminalNm": "장안리"
- },
- {
-  "terminalId": "NAI5550402",
-  "cityName": "전라북도",
-  "terminalNm": "고창리"
  },
  {
   "terminalId": "NAI5550404",
@@ -5645,19 +5900,9 @@
   "terminalNm": "상대곡"
  },
  {
-  "terminalId": "NAI5550501",
-  "cityName": "전라북도",
-  "terminalNm": "차산"
- },
- {
   "terminalId": "NAI5550602",
   "cityName": "전라북도",
   "terminalNm": "내도리"
- },
- {
-  "terminalId": "NAI5550603",
-  "cityName": "전라북도",
-  "terminalNm": "굴천리"
  },
  {
   "terminalId": "NAI5550605",
@@ -5665,19 +5910,9 @@
   "terminalNm": "전도"
  },
  {
-  "terminalId": "NAI5550701",
-  "cityName": "전라북도",
-  "terminalNm": "한전(무주)"
- },
- {
   "terminalId": "NAI5551201",
   "cityName": "전라북도",
   "terminalNm": "가옥(무주)"
- },
- {
-  "terminalId": "NAI5551202",
-  "cityName": "전라북도",
-  "terminalNm": "가림"
  },
  {
   "terminalId": "NAI5551204",
@@ -5685,19 +5920,9 @@
   "terminalNm": "세동"
  },
  {
-  "terminalId": "NAI5551501",
-  "cityName": "전라북도",
-  "terminalNm": "무주"
- },
- {
   "terminalId": "NAI5552301",
   "cityName": "전라북도",
   "terminalNm": "오산리"
- },
- {
-  "terminalId": "NAI5552302",
-  "cityName": "전라북도",
-  "terminalNm": "오산"
  },
  {
   "terminalId": "NAI5552502",
@@ -5705,19 +5930,9 @@
   "terminalNm": "상장백"
  },
  {
-  "terminalId": "NAI5552602",
-  "cityName": "전라북도",
-  "terminalNm": "방이리"
- },
- {
   "terminalId": "NAI5552604",
   "cityName": "전라북도",
   "terminalNm": "이동다리"
- },
- {
-  "terminalId": "NAI5552605",
-  "cityName": "전라북도",
-  "terminalNm": "고방리"
  },
  {
   "terminalId": "NAI5552702",
@@ -5725,19 +5940,9 @@
   "terminalNm": "길왕"
  },
  {
-  "terminalId": "NAI5552703",
-  "cityName": "전라북도",
-  "terminalNm": "서창(무주)"
- },
- {
   "terminalId": "NAI5552705",
   "cityName": "전라북도",
   "terminalNm": "길왕,대들"
- },
- {
-  "terminalId": "NAI5552801",
-  "cityName": "전라북도",
-  "terminalNm": "초리"
  },
  {
   "terminalId": "NAI5553001",
@@ -5745,19 +5950,9 @@
   "terminalNm": "상조"
  },
  {
-  "terminalId": "NAI5553002",
-  "cityName": "전라북도",
-  "terminalNm": "하조"
- },
- {
   "terminalId": "NAI5553004",
   "cityName": "전라북도",
   "terminalNm": "괴목(무주)"
- },
- {
-  "terminalId": "NAI5553101",
-  "cityName": "전라북도",
-  "terminalNm": "새내"
  },
  {
   "terminalId": "NAI5553103",
@@ -5765,19 +5960,9 @@
   "terminalNm": "마산재"
  },
  {
-  "terminalId": "NAI5553201",
-  "cityName": "전라북도",
-  "terminalNm": "여원리"
- },
- {
   "terminalId": "NAI5553203",
   "cityName": "전라북도",
   "terminalNm": "신현"
- },
- {
-  "terminalId": "NAI5553301",
-  "cityName": "전라북도",
-  "terminalNm": "삼유리"
  },
  {
   "terminalId": "NAI5553304",
@@ -5785,19 +5970,9 @@
   "terminalNm": "성유리"
  },
  {
-  "terminalId": "NAI5553305",
-  "cityName": "전라북도",
-  "terminalNm": "상유리"
- },
- {
   "terminalId": "NAI5553502",
   "cityName": "전라북도",
   "terminalNm": "이목"
- },
- {
-  "terminalId": "NAI5553504",
-  "cityName": "전라북도",
-  "terminalNm": "안성(완)"
  },
  {
   "terminalId": "NAI5553601",
@@ -5805,19 +5980,9 @@
   "terminalNm": "사전"
  },
  {
-  "terminalId": "NAI5553701",
-  "cityName": "전라북도",
-  "terminalNm": "도촌"
- },
- {
   "terminalId": "NAI5553901",
   "cityName": "전라북도",
   "terminalNm": "통안"
- },
- {
-  "terminalId": "NAI5554201",
-  "cityName": "전라북도",
-  "terminalNm": "죽장(장수)"
  },
  {
   "terminalId": "NAI5554301",
@@ -5825,19 +5990,9 @@
   "terminalNm": "공진"
  },
  {
-  "terminalId": "NAI5554302",
-  "cityName": "전라북도",
-  "terminalNm": "마암(무주)"
- },
- {
   "terminalId": "NAI5554501",
   "cityName": "전라북도",
   "terminalNm": "하길산"
- },
- {
-  "terminalId": "NAI5554502",
-  "cityName": "전라북도",
-  "terminalNm": "상길산"
  },
  {
   "terminalId": "NAI5554602",
@@ -5845,19 +6000,9 @@
   "terminalNm": "진평"
  },
  {
-  "terminalId": "NAI5554901",
-  "cityName": "전라북도",
-  "terminalNm": "설천(무주)"
- },
- {
   "terminalId": "NAI5555201",
   "cityName": "전라북도",
   "terminalNm": "장덕"
- },
- {
-  "terminalId": "NAI5555301",
-  "cityName": "전라북도",
-  "terminalNm": "설천"
  },
  {
   "terminalId": "NAI5555303",
@@ -5865,19 +6010,9 @@
   "terminalNm": "이남"
  },
  {
-  "terminalId": "NAI5555304",
-  "cityName": "전라북도",
-  "terminalNm": "나림"
- },
- {
   "terminalId": "NAI5555401",
   "cityName": "전라북도",
   "terminalNm": "월현"
- },
- {
-  "terminalId": "NAI5555501",
-  "cityName": "전라북도",
-  "terminalNm": "구천동리조트"
  },
  {
   "terminalId": "NAI5555503",
@@ -5885,19 +6020,9 @@
   "terminalNm": "대평"
  },
  {
-  "terminalId": "NAI5555701",
-  "cityName": "전라북도",
-  "terminalNm": "구천동"
- },
- {
   "terminalId": "NAI5555801",
   "cityName": "전라북도",
   "terminalNm": "묘암"
- },
- {
-  "terminalId": "NAI5555802",
-  "cityName": "전라북도",
-  "terminalNm": "사동입구"
  },
  {
   "terminalId": "NAI5556002",
@@ -5905,19 +6030,9 @@
   "terminalNm": "마덕"
  },
  {
-  "terminalId": "NAI5556003",
-  "cityName": "전라북도",
-  "terminalNm": "계부"
- },
- {
   "terminalId": "NAI5556005",
   "cityName": "전라북도",
   "terminalNm": "금척(완)"
- },
- {
-  "terminalId": "NAI5556201",
-  "cityName": "전라북도",
-  "terminalNm": "속동"
  },
  {
   "terminalId": "NAI5556203",
@@ -5925,19 +6040,9 @@
   "terminalNm": "상오정"
  },
  {
-  "terminalId": "NAI5556204",
-  "cityName": "전라북도",
-  "terminalNm": "도유리"
- },
- {
   "terminalId": "NAI5556207",
   "cityName": "전라북도",
   "terminalNm": "안실"
- },
- {
-  "terminalId": "NAI5556208",
-  "cityName": "전라북도",
-  "terminalNm": "한치"
  },
  {
   "terminalId": "NAI5560002",
@@ -5945,19 +6050,9 @@
   "terminalNm": "외림"
  },
  {
-  "terminalId": "NAI5560003",
-  "cityName": "전라북도",
-  "terminalNm": "원촌(장수)"
- },
- {
   "terminalId": "NAI5560005",
   "cityName": "전라북도",
   "terminalNm": "백암(장수)"
- },
- {
-  "terminalId": "NAI5560006",
-  "cityName": "전라북도",
-  "terminalNm": "을곡"
  },
  {
   "terminalId": "NAI5560102",
@@ -5970,19 +6065,9 @@
   "terminalNm": "쌍암리"
  },
  {
-  "terminalId": "NAI5560502",
-  "cityName": "전라북도",
-  "terminalNm": "신흥(장수)"
- },
- {
   "terminalId": "NAI5560504",
   "cityName": "전라북도",
   "terminalNm": "연평리"
- },
- {
-  "terminalId": "NAI5560505",
-  "cityName": "전라북도",
-  "terminalNm": "부연"
  },
  {
   "terminalId": "NAI5560701",
@@ -5990,19 +6075,9 @@
   "terminalNm": "천천"
  },
  {
-  "terminalId": "NAI5561001",
-  "cityName": "전라북도",
-  "terminalNm": "절골(장수)"
- },
- {
   "terminalId": "NAI5561401",
   "cityName": "전라북도",
   "terminalNm": "장계"
- },
- {
-  "terminalId": "NAI5561402",
-  "cityName": "전라북도",
-  "terminalNm": "장계(완)"
  },
  {
   "terminalId": "NAI5562301",
@@ -6010,19 +6085,9 @@
   "terminalNm": "계남"
  },
  {
-  "terminalId": "NAI5562302",
-  "cityName": "전라북도",
-  "terminalNm": "계남(완)"
- },
- {
   "terminalId": "NAI5562601",
   "cityName": "전라북도",
   "terminalNm": "산촌"
- },
- {
-  "terminalId": "NAI5563101",
-  "cityName": "전라북도",
-  "terminalNm": "싸리재"
  },
  {
   "terminalId": "NAI5563201",
@@ -6030,24 +6095,9 @@
   "terminalNm": "장수"
  },
  {
-  "terminalId": "NAI5563202",
-  "cityName": "전라북도",
-  "terminalNm": "장수(완)"
- },
- {
   "terminalId": "NAI5570001",
   "cityName": "전라북도",
   "terminalNm": "덕과"
- },
- {
-  "terminalId": "NAI5571401",
-  "cityName": "전라북도",
-  "terminalNm": "장평(전북)"
- },
- {
-  "terminalId": "NAI5571501",
-  "cityName": "전라북도",
-  "terminalNm": "인월"
  },
  {
   "terminalId": "NAI5571601",
@@ -6055,19 +6105,9 @@
   "terminalNm": "운봉"
  },
  {
-  "terminalId": "NAI5571602",
-  "cityName": "전라북도",
-  "terminalNm": "운봉(남원)"
- },
- {
   "terminalId": "NAI5574201",
   "cityName": "전라북도",
   "terminalNm": "남원서부"
- },
- {
-  "terminalId": "NAI5574301",
-  "cityName": "전라북도",
-  "terminalNm": "남원역"
  },
  {
   "terminalId": "NAI5576002",
@@ -6080,19 +6120,9 @@
   "terminalNm": "평촌(남원시)"
  },
  {
-  "terminalId": "NAI5578702",
-  "cityName": "전북특별자치도",
-  "terminalNm": "입암(남원시)"
- },
- {
   "terminalId": "NAI5578902",
   "cityName": "전북특별자치도",
   "terminalNm": "방동"
- },
- {
-  "terminalId": "NAI5578903",
-  "cityName": "전북특별자치도",
-  "terminalNm": "대강(순창군)"
  },
  {
   "terminalId": "NAI5579701",
@@ -6100,19 +6130,9 @@
   "terminalNm": "남원남부"
  },
  {
-  "terminalId": "NAI5580201",
-  "cityName": "전라북도",
-  "terminalNm": "둘레길"
- },
- {
   "terminalId": "NAI5580402",
   "cityName": "전라북도",
   "terminalNm": "뱀사골"
- },
- {
-  "terminalId": "NAI5580403",
-  "cityName": "전라북도",
-  "terminalNm": "일성콘도"
  },
  {
   "terminalId": "NAI5580405",
@@ -6120,19 +6140,9 @@
   "terminalNm": "매동"
  },
  {
-  "terminalId": "NAI5580406",
-  "cityName": "전라북도",
-  "terminalNm": "백일실상사"
- },
- {
   "terminalId": "NAI5580408",
   "cityName": "전라북도",
   "terminalNm": "백장"
- },
- {
-  "terminalId": "NAI5580501",
-  "cityName": "전라북도",
-  "terminalNm": "달궁"
  },
  {
   "terminalId": "NAI5580505",
@@ -6140,24 +6150,9 @@
   "terminalNm": "덕동"
  },
  {
-  "terminalId": "NAI5590601",
-  "cityName": "전라북도",
-  "terminalNm": "구운암교"
- },
- {
-  "terminalId": "NAI5591001",
-  "cityName": "전라북도",
-  "terminalNm": "관촌"
- },
- {
   "terminalId": "NAI5593101",
   "cityName": "전북특별자치도",
   "terminalNm": "사치"
- },
- {
-  "terminalId": "NAI5593401",
-  "cityName": "전라북도",
-  "terminalNm": "청웅"
  },
  {
   "terminalId": "NAI5593801",
@@ -6165,19 +6160,9 @@
   "terminalNm": "이목(임실)"
  },
  {
-  "terminalId": "NAI5593802",
-  "cityName": "전북특별자치도",
-  "terminalNm": "부흥(전북)"
- },
- {
   "terminalId": "NAI5593805",
   "cityName": "전북특별자치도",
   "terminalNm": "호국원(임실)"
- },
- {
-  "terminalId": "NAI5593806",
-  "cityName": "전북특별자치도",
-  "terminalNm": "신기(임실)"
  },
  {
   "terminalId": "NAI5593902",
@@ -6190,19 +6175,9 @@
   "terminalNm": "일중"
  },
  {
-  "terminalId": "NAI5594303",
-  "cityName": "전북특별자치도",
-  "terminalNm": "물우"
- },
- {
   "terminalId": "NAI5594401",
   "cityName": "전북특별자치도",
   "terminalNm": "송정(임실군)"
- },
- {
-  "terminalId": "NAI5594501",
-  "cityName": "전북특별자치도",
-  "terminalNm": "어은"
  },
  {
   "terminalId": "NAI5594601",
@@ -6210,19 +6185,9 @@
   "terminalNm": "삼계"
  },
  {
-  "terminalId": "NAI5594602",
-  "cityName": "전북특별자치도",
-  "terminalNm": "괘평"
- },
- {
   "terminalId": "NAI5594701",
   "cityName": "전북특별자치도",
   "terminalNm": "유사"
- },
- {
-  "terminalId": "NAI5594702",
-  "cityName": "전북특별자치도",
-  "terminalNm": "후천"
  },
  {
   "terminalId": "NAI5595601",
@@ -6230,19 +6195,9 @@
   "terminalNm": "신기리"
  },
  {
-  "terminalId": "NAI5600001",
-  "cityName": "전라북도",
-  "terminalNm": "반월"
- },
- {
   "terminalId": "NAI5600102",
   "cityName": "전라북도",
   "terminalNm": "추령"
- },
- {
-  "terminalId": "NAI5600103",
-  "cityName": "전라북도",
-  "terminalNm": "서마"
  },
  {
   "terminalId": "NAI5600105",
@@ -6250,34 +6205,14 @@
   "terminalNm": "반월(순창군)"
  },
  {
-  "terminalId": "NAI5600201",
-  "cityName": "전라북도",
-  "terminalNm": "답동"
- },
- {
   "terminalId": "NAI5600203",
   "cityName": "전라북도",
   "terminalNm": "구산"
  },
  {
-  "terminalId": "NAI5600204",
-  "cityName": "전라북도",
-  "terminalNm": "신기"
- },
- {
-  "terminalId": "NAI5600208",
-  "cityName": "전북특별자치도",
-  "terminalNm": "농공(순창군)"
- },
- {
   "terminalId": "NAI5600302",
   "cityName": "전라북도",
   "terminalNm": "송정"
- },
- {
-  "terminalId": "NAI5600501",
-  "cityName": "전라북도",
-  "terminalNm": "복흥"
  },
  {
   "terminalId": "NAI5600801",
@@ -6290,19 +6225,9 @@
   "terminalNm": "양신"
  },
  {
-  "terminalId": "NAI5600805",
-  "cityName": "전북특별자치도",
-  "terminalNm": "전암"
- },
- {
   "terminalId": "NAI5600901",
   "cityName": "전북특별자치도",
   "terminalNm": "시산(순창군)"
- },
- {
-  "terminalId": "NAI5600902",
-  "cityName": "전북특별자치도",
-  "terminalNm": "둔전(순창군)"
  },
  {
   "terminalId": "NAI5601101",
@@ -6310,19 +6235,9 @@
   "terminalNm": "치천"
  },
  {
-  "terminalId": "NAI5601102",
-  "cityName": "전북특별자치도",
-  "terminalNm": "금천(순창군)"
- },
- {
   "terminalId": "NAI5601104",
   "cityName": "전북특별자치도",
   "terminalNm": "황계"
- },
- {
-  "terminalId": "NAI5601105",
-  "cityName": "전북특별자치도",
-  "terminalNm": "금창"
  },
  {
   "terminalId": "NAI5601107",
@@ -6330,29 +6245,9 @@
   "terminalNm": "죽림(순창군)"
  },
  {
-  "terminalId": "NAI5601108",
-  "cityName": "전북특별자치도",
-  "terminalNm": "안정(순창군)"
- },
- {
   "terminalId": "NAI5601203",
   "cityName": "전북특별자치도",
   "terminalNm": "방화(순창군)"
- },
- {
-  "terminalId": "NAI5601204",
-  "cityName": "전북특별자치도",
-  "terminalNm": "속리"
- },
- {
-  "terminalId": "NAI5601305",
-  "cityName": "전북특별자치도",
-  "terminalNm": "장암(순창군)"
- },
- {
-  "terminalId": "NAI5601308",
-  "cityName": "전북특별자치도",
-  "terminalNm": "상리입구"
  },
  {
   "terminalId": "NAI5601310",
@@ -6360,19 +6255,9 @@
   "terminalNm": "자양(순창군)"
  },
  {
-  "terminalId": "NAI5601311",
-  "cityName": "전북특별자치도",
-  "terminalNm": "구곡(순창군)"
- },
- {
   "terminalId": "NAI5601402",
   "cityName": "전북특별자치도",
   "terminalNm": "마흥"
- },
- {
-  "terminalId": "NAI5601403",
-  "cityName": "전북특별자치도",
-  "terminalNm": "봉곡(순창군)"
  },
  {
   "terminalId": "NAI5601405",
@@ -6380,19 +6265,9 @@
   "terminalNm": "율리(순창군)"
  },
  {
-  "terminalId": "NAI5601406",
-  "cityName": "전북특별자치도",
-  "terminalNm": "통안(순창군)"
- },
- {
   "terminalId": "NAI5601602",
   "cityName": "전북특별자치도",
   "terminalNm": "세룡"
- },
- {
-  "terminalId": "NAI5601603",
-  "cityName": "전북특별자치도",
-  "terminalNm": "심초"
  },
  {
   "terminalId": "NAI5601801",
@@ -6400,19 +6275,9 @@
   "terminalNm": "호계(순창군)"
  },
  {
-  "terminalId": "NAI5601901",
-  "cityName": "전북특별자치도",
-  "terminalNm": "노동(순창군)"
- },
- {
   "terminalId": "NAI5602002",
   "cityName": "전라북도",
   "terminalNm": "강천사"
- },
- {
-  "terminalId": "NAI5602003",
-  "cityName": "전라북도",
-  "terminalNm": "막은댐"
  },
  {
   "terminalId": "NAI5602102",
@@ -6420,19 +6285,9 @@
   "terminalNm": "장안(순창군)"
  },
  {
-  "terminalId": "NAI5602103",
-  "cityName": "전북특별자치도",
-  "terminalNm": "덕천(순창군)"
- },
- {
   "terminalId": "NAI5602201",
   "cityName": "전라북도",
   "terminalNm": "적성"
- },
- {
-  "terminalId": "NAI5602202",
-  "cityName": "전북특별자치도",
-  "terminalNm": "대산(순창군)"
  },
  {
   "terminalId": "NAI5602204",
@@ -6440,19 +6295,9 @@
   "terminalNm": "시목(순창군)"
  },
  {
-  "terminalId": "NAI5602205",
-  "cityName": "전북특별자치도",
-  "terminalNm": "농소(순창군)"
- },
- {
   "terminalId": "NAI5602302",
   "cityName": "전북특별자치도",
   "terminalNm": "임동(순창군)"
- },
- {
-  "terminalId": "NAI5602303",
-  "cityName": "전북특별자치도",
-  "terminalNm": "율지(순창군)"
  },
  {
   "terminalId": "NAI5602401",
@@ -6460,29 +6305,14 @@
   "terminalNm": "유촌"
  },
  {
-  "terminalId": "NAI5602402",
-  "cityName": "전북특별자치도",
-  "terminalNm": "책암"
- },
- {
   "terminalId": "NAI5602501",
   "cityName": "전북특별자치도",
   "terminalNm": "유등(순창군)"
  },
  {
-  "terminalId": "NAI5602502",
-  "cityName": "전북특별자치도",
-  "terminalNm": "오교"
- },
- {
   "terminalId": "NAI5602603",
   "cityName": "전북특별자치도",
   "terminalNm": "귀미(순창군)"
- },
- {
-  "terminalId": "NAI5602604",
-  "cityName": "전북특별자치도",
-  "terminalNm": "추동(순창군)"
  },
  {
   "terminalId": "NAI5602701",
@@ -7740,6 +7570,11 @@
   "terminalNm": "품평리"
  },
  {
+  "terminalId": "NAI5816503",
+  "cityName": "전라남도",
+  "terminalNm": "오류리"
+ },
+ {
   "terminalId": "NAI5816504",
   "cityName": "전라남도",
   "terminalNm": "율계"
@@ -7750,6 +7585,11 @@
   "terminalNm": "매정"
  },
  {
+  "terminalId": "NAI5816506",
+  "cityName": "전라남도",
+  "terminalNm": "상매정"
+ },
+ {
   "terminalId": "NAI5816507",
   "cityName": "전라남도",
   "terminalNm": "쌍봉"
@@ -7758,6 +7598,11 @@
   "terminalId": "NAI5816508",
   "cityName": "전라남도",
   "terminalNm": "쌍봉사"
+ },
+ {
+  "terminalId": "NAI5816509",
+  "cityName": "전라남도",
+  "terminalNm": "남덕"
  },
  {
   "terminalId": "NAI5816510",
@@ -7775,6 +7620,11 @@
   "terminalNm": "다시"
  },
  {
+  "terminalId": "NAI5820303",
+  "cityName": "전라남도",
+  "terminalNm": "백동"
+ },
+ {
   "terminalId": "NAI5820901",
   "cityName": "전라남도",
   "terminalNm": "금동(전남)"
@@ -7783,6 +7633,11 @@
   "terminalId": "NAI5821701",
   "cityName": "전라남도",
   "terminalNm": "나주혁신도시"
+ },
+ {
+  "terminalId": "NAI5822801",
+  "cityName": "전라남도",
+  "terminalNm": "녹원"
  },
  {
   "terminalId": "NAI5825501",
@@ -7815,9 +7670,19 @@
   "terminalNm": "옥동(나주)"
  },
  {
+  "terminalId": "NAI5829701",
+  "cityName": "전라남도",
+  "terminalNm": "왕곡입구"
+ },
+ {
   "terminalId": "NAI5830301",
   "cityName": "전라남도",
   "terminalNm": "반남"
+ },
+ {
+  "terminalId": "NAI5830302",
+  "cityName": "전라남도",
+  "terminalNm": "월현"
  },
  {
   "terminalId": "NAI5831501",
@@ -7828,6 +7693,11 @@
   "terminalId": "NAI5831601",
   "cityName": "전라남도",
   "terminalNm": "군계"
+ },
+ {
+  "terminalId": "NAI5832001",
+  "cityName": "전라남도",
+  "terminalNm": "척동도동"
  },
  {
   "terminalId": "NAI5840001",
@@ -7850,6 +7720,11 @@
   "terminalNm": "광주(학동)"
  },
  {
+  "terminalId": "NAI5840006",
+  "cityName": "광주광역시",
+  "terminalNm": "광주학동"
+ },
+ {
   "terminalId": "NAI5840008",
   "cityName": "광주광역시",
   "terminalNm": "첨단지구(광주)"
@@ -7865,14 +7740,29 @@
   "terminalNm": "신북(전남)"
  },
  {
+  "terminalId": "NAI5840102",
+  "cityName": "전라남도",
+  "terminalNm": "오장성"
+ },
+ {
   "terminalId": "NAI5840103",
   "cityName": "전라남도",
   "terminalNm": "생강"
  },
  {
+  "terminalId": "NAI5840204",
+  "cityName": "전라남도",
+  "terminalNm": "행정"
+ },
+ {
   "terminalId": "NAI5840401",
   "cityName": "전라남도",
   "terminalNm": "안노"
+ },
+ {
+  "terminalId": "NAI5840402",
+  "cityName": "전라남도",
+  "terminalNm": "석산"
  },
  {
   "terminalId": "NAI5840501",
@@ -7885,6 +7775,11 @@
   "terminalNm": "도일"
  },
  {
+  "terminalId": "NAI5840602",
+  "cityName": "전라남도",
+  "terminalNm": "동산"
+ },
+ {
   "terminalId": "NAI5840603",
   "cityName": "전라남도",
   "terminalNm": "봉황"
@@ -7893,6 +7788,11 @@
   "terminalId": "NAI5840604",
   "cityName": "전라남도",
   "terminalNm": "입석"
+ },
+ {
+  "terminalId": "NAI5840801",
+  "cityName": "전라남도",
+  "terminalNm": "덕진(전남)"
  },
  {
   "terminalId": "NAI5841002",
@@ -7905,6 +7805,11 @@
   "terminalNm": "영암"
  },
  {
+  "terminalId": "NAI5841102",
+  "cityName": "전라남도",
+  "terminalNm": "영암군내"
+ },
+ {
   "terminalId": "NAI5841103",
   "cityName": "전라남도",
   "terminalNm": "영암군구간"
@@ -7913,6 +7818,11 @@
   "terminalId": "NAI5841301",
   "cityName": "전라남도",
   "terminalNm": "송평"
+ },
+ {
+  "terminalId": "NAI5841302",
+  "cityName": "전라남도",
+  "terminalNm": "평장"
  },
  {
   "terminalId": "NAI5841303",
@@ -7925,6 +7835,11 @@
   "terminalNm": "기찬랜드"
  },
  {
+  "terminalId": "NAI5842003",
+  "cityName": "전라남도",
+  "terminalNm": "녹암군부대"
+ },
+ {
   "terminalId": "NAI5842202",
   "cityName": "전라남도",
   "terminalNm": "장암"
@@ -7935,9 +7850,19 @@
   "terminalNm": "한대리"
  },
  {
+  "terminalId": "NAI5842302",
+  "cityName": "전라남도",
+  "terminalNm": "한대리2"
+ },
+ {
   "terminalId": "NAI5842701",
   "cityName": "전라남도",
   "terminalNm": "시종"
+ },
+ {
+  "terminalId": "NAI5842702",
+  "cityName": "전라남도",
+  "terminalNm": "종남"
  },
  {
   "terminalId": "NAI5842705",
@@ -7950,9 +7875,24 @@
   "terminalNm": "옥련"
  },
  {
+  "terminalId": "NAI5842707",
+  "cityName": "전라남도",
+  "terminalNm": "송산(전남)"
+ },
+ {
   "terminalId": "NAI5842802",
   "cityName": "전라남도",
   "terminalNm": "신학1"
+ },
+ {
+  "terminalId": "NAI5842804",
+  "cityName": "전라남도",
+  "terminalNm": "신학3"
+ },
+ {
+  "terminalId": "NAI5843101",
+  "cityName": "전라남도",
+  "terminalNm": "장작골"
  },
  {
   "terminalId": "NAI5843201",
@@ -7975,6 +7915,11 @@
   "terminalNm": "구림(영암)"
  },
  {
+  "terminalId": "NAI5843404",
+  "cityName": "전라남도",
+  "terminalNm": "평리"
+ },
+ {
   "terminalId": "NAI5843406",
   "cityName": "전라남도",
   "terminalNm": "주암"
@@ -7983,6 +7928,11 @@
   "terminalId": "NAI5843407",
   "cityName": "전라남도",
   "terminalNm": "양산(전남)"
+ },
+ {
+  "terminalId": "NAI5843409",
+  "cityName": "전라남도",
+  "terminalNm": "월곡"
  },
  {
   "terminalId": "NAI5843410",
@@ -8010,6 +7960,11 @@
   "terminalNm": "금강"
  },
  {
+  "terminalId": "NAI5843503",
+  "cityName": "전라남도",
+  "terminalNm": "황촌마을"
+ },
+ {
   "terminalId": "NAI5843601",
   "cityName": "전라남도",
   "terminalNm": "성재리"
@@ -8018,6 +7973,11 @@
   "terminalId": "NAI5843602",
   "cityName": "전라남도",
   "terminalNm": "무송동"
+ },
+ {
+  "terminalId": "NAI5843603",
+  "cityName": "전라남도",
+  "terminalNm": "남하"
  },
  {
   "terminalId": "NAI5843701",
@@ -8030,6 +7990,11 @@
   "terminalNm": "장천"
  },
  {
+  "terminalId": "NAI5843705",
+  "cityName": "전라남도",
+  "terminalNm": "영풍리"
+ },
+ {
   "terminalId": "NAI5843706",
   "cityName": "전라남도",
   "terminalNm": "신풍(전남)"
@@ -8038,6 +8003,11 @@
   "terminalId": "NAI5843707",
   "cityName": "전라남도",
   "terminalNm": "청용"
+ },
+ {
+  "terminalId": "NAI5843708",
+  "cityName": "전라남도",
+  "terminalNm": "신풍1반"
  },
  {
   "terminalId": "NAI5843709",
@@ -8050,6 +8020,11 @@
   "terminalNm": "신덕"
  },
  {
+  "terminalId": "NAI5843806",
+  "cityName": "전라남도",
+  "terminalNm": "대월리(학산면)"
+ },
+ {
   "terminalId": "NAI5843807",
   "cityName": "전라남도",
   "terminalNm": "신덕.황죽"
@@ -8058,6 +8033,11 @@
   "terminalId": "NAI5843901",
   "cityName": "전라남도",
   "terminalNm": "독천"
+ },
+ {
+  "terminalId": "NAI5843902",
+  "cityName": "전라남도",
+  "terminalNm": "학산(전남)"
  },
  {
   "terminalId": "NAI5843903",
@@ -8070,6 +8050,11 @@
   "terminalNm": "계천"
  },
  {
+  "terminalId": "NAI5844002",
+  "cityName": "전라남도",
+  "terminalNm": "화소"
+ },
+ {
   "terminalId": "NAI5844003",
   "cityName": "전라남도",
   "terminalNm": "지소(전남)"
@@ -8078,6 +8063,11 @@
   "terminalId": "NAI5844004",
   "cityName": "전라남도",
   "terminalNm": "천애"
+ },
+ {
+  "terminalId": "NAI5844201",
+  "cityName": "전라남도",
+  "terminalNm": "묵동(전남)"
  },
  {
   "terminalId": "NAI5844202",
@@ -8090,6 +8080,11 @@
   "terminalNm": "상사(전남)"
  },
  {
+  "terminalId": "NAI5844302",
+  "cityName": "전라남도",
+  "terminalNm": "초안"
+ },
+ {
   "terminalId": "NAI5844303",
   "cityName": "전라남도",
   "terminalNm": "대초지"
@@ -8098,6 +8093,11 @@
   "terminalId": "NAI5844501",
   "cityName": "전라남도",
   "terminalNm": "기동"
+ },
+ {
+  "terminalId": "NAI5844601",
+  "cityName": "전라남도",
+  "terminalNm": "매자리"
  },
  {
   "terminalId": "NAI5844603",
@@ -8110,6 +8110,11 @@
   "terminalNm": "대촌"
  },
  {
+  "terminalId": "NAI5844701",
+  "cityName": "전라남도",
+  "terminalNm": "대불대"
+ },
+ {
   "terminalId": "NAI5844702",
   "cityName": "전라남도",
   "terminalNm": "영산호"
@@ -8118,6 +8123,11 @@
   "terminalId": "NAI5844703",
   "cityName": "전라남도",
   "terminalNm": "영산"
+ },
+ {
+  "terminalId": "NAI5844901",
+  "cityName": "전라남도",
+  "terminalNm": "군부대"
  },
  {
   "terminalId": "NAI5844902",
@@ -8130,6 +8140,11 @@
   "terminalNm": "교육원"
  },
  {
+  "terminalId": "NAI5844904",
+  "cityName": "전라남도",
+  "terminalNm": "아산(영암)"
+ },
+ {
   "terminalId": "NAI5844905",
   "cityName": "전라남도",
   "terminalNm": "선창(영암)"
@@ -8140,9 +8155,19 @@
   "terminalNm": "신촌2"
  },
  {
+  "terminalId": "NAI5845001",
+  "cityName": "전라남도",
+  "terminalNm": "산음(영암)"
+ },
+ {
   "terminalId": "NAI5845005",
   "cityName": "전라남도",
   "terminalNm": "용당(영암)"
+ },
+ {
+  "terminalId": "NAI5846101",
+  "cityName": "전라남도",
+  "terminalNm": "중촌(전남)"
  },
  {
   "terminalId": "NAI5846102",
@@ -8155,6 +8180,11 @@
   "terminalNm": "검길"
  },
  {
+  "terminalId": "NAI5846104",
+  "cityName": "전라남도",
+  "terminalNm": "난대(영암)"
+ },
+ {
   "terminalId": "NAI5846105",
   "cityName": "전라남도",
   "terminalNm": "당두(영암)"
@@ -8165,9 +8195,19 @@
   "terminalNm": "엄포"
  },
  {
+  "terminalId": "NAI5846302",
+  "cityName": "전라남도",
+  "terminalNm": "가내항"
+ },
+ {
   "terminalId": "NAI5846401",
   "cityName": "전라남도",
   "terminalNm": "금호아파트"
+ },
+ {
+  "terminalId": "NAI5846601",
+  "cityName": "전라남도",
+  "terminalNm": "망산"
  },
  {
   "terminalId": "NAI5846701",
@@ -8185,9 +8225,19 @@
   "terminalNm": "양월"
  },
  {
+  "terminalId": "NAI5850901",
+  "cityName": "전라남도",
+  "terminalNm": "현경"
+ },
+ {
   "terminalId": "NAI5850902",
   "cityName": "전라남도",
   "terminalNm": "현경(완)"
+ },
+ {
+  "terminalId": "NAI5851101",
+  "cityName": "전라남도",
+  "terminalNm": "송정리"
  },
  {
   "terminalId": "NAI5851102",
@@ -8200,6 +8250,11 @@
   "terminalNm": "무안"
  },
  {
+  "terminalId": "NAI5853301",
+  "cityName": "전라남도",
+  "terminalNm": "무안공항"
+ },
+ {
   "terminalId": "NAI5853401",
   "cityName": "전라남도",
   "terminalNm": "망운"
@@ -8208,6 +8263,11 @@
   "terminalId": "NAI5853402",
   "cityName": "전라남도",
   "terminalNm": "망운.천이문"
+ },
+ {
+  "terminalId": "NAI5853701",
+  "cityName": "전라남도",
+  "terminalNm": "운남"
  },
  {
   "terminalId": "NAI5854801",
@@ -8220,6 +8280,11 @@
   "terminalNm": "청계"
  },
  {
+  "terminalId": "NAI5855401",
+  "cityName": "전라남도",
+  "terminalNm": "목포대"
+ },
+ {
   "terminalId": "NAI5856201",
   "cityName": "전라남도",
   "terminalNm": "도청앞"
@@ -8228,6 +8293,11 @@
   "terminalId": "NAI5856401",
   "cityName": "전라남도",
   "terminalNm": "남악도청"
+ },
+ {
+  "terminalId": "NAI5856403",
+  "cityName": "전라남도",
+  "terminalNm": "남악교육청"
  },
  {
   "terminalId": "NAI5856701",
@@ -8245,6 +8315,11 @@
   "terminalNm": "우시장"
  },
  {
+  "terminalId": "NAI5864201",
+  "cityName": "전라남도",
+  "terminalNm": "목포"
+ },
+ {
   "terminalId": "NAI5864202",
   "cityName": "전라남도",
   "terminalNm": "군내목포"
@@ -8253,6 +8328,11 @@
   "terminalId": "NAI5866301",
   "cityName": "전라남도",
   "terminalNm": "암동"
+ },
+ {
+  "terminalId": "NAI5867101",
+  "cityName": "전라남도",
+  "terminalNm": "남악법원"
  },
  {
   "terminalId": "NAI5867501",
@@ -8265,6 +8345,11 @@
   "terminalNm": "상동"
  },
  {
+  "terminalId": "NAI5872401",
+  "cityName": "전라남도",
+  "terminalNm": "남교"
+ },
+ {
   "terminalId": "NAI5873001",
   "cityName": "전라남도",
   "terminalNm": "목포역"
@@ -8273,6 +8358,11 @@
   "terminalId": "NAI5875401",
   "cityName": "전라남도",
   "terminalNm": "유동"
+ },
+ {
+  "terminalId": "NAI5880201",
+  "cityName": "전라남도",
+  "terminalNm": "임자(진리)"
  },
  {
   "terminalId": "NAI5880301",
@@ -8285,6 +8375,11 @@
   "terminalNm": "증동리"
  },
  {
+  "terminalId": "NAI5880702",
+  "cityName": "전라남도",
+  "terminalNm": "증도짱둥어다리"
+ },
+ {
   "terminalId": "NAI5880703",
   "cityName": "전라남도",
   "terminalNm": "장고리"
@@ -8293,6 +8388,11 @@
   "terminalId": "NAI5880704",
   "cityName": "전라남도",
   "terminalNm": "증도대교입구"
+ },
+ {
+  "terminalId": "NAI5880705",
+  "cityName": "전라남도",
+  "terminalNm": "우전해수욕장"
  },
  {
   "terminalId": "NAI5880706",
@@ -8310,9 +8410,24 @@
   "terminalNm": "우전리(엘도라도)"
  },
  {
+  "terminalId": "NAI5880802",
+  "cityName": "전라남도",
+  "terminalNm": "우전리욕장"
+ },
+ {
+  "terminalId": "NAI5881201",
+  "cityName": "전라남도",
+  "terminalNm": "점암"
+ },
+ {
   "terminalId": "NAI5881301",
   "cityName": "전라남도",
   "terminalNm": "지도"
+ },
+ {
+  "terminalId": "NAI5881501",
+  "cityName": "전라남도",
+  "terminalNm": "자동리"
  },
  {
   "terminalId": "NAI5882201",
@@ -8325,6 +8440,11 @@
   "terminalNm": "압해중앙면"
  },
  {
+  "terminalId": "NAI5882602",
+  "cityName": "전라남도",
+  "terminalNm": "약산"
+ },
+ {
   "terminalId": "NAI5882701",
   "cityName": "전라남도",
   "terminalNm": "신안군청"
@@ -8333,6 +8453,11 @@
   "terminalId": "NAI5883601",
   "cityName": "전라남도",
   "terminalNm": "암태"
+ },
+ {
+  "terminalId": "NAI5890001",
+  "cityName": "전라남도",
+  "terminalNm": "녹진"
  },
  {
   "terminalId": "NAI5890002",
@@ -8345,9 +8470,19 @@
   "terminalNm": "죽전"
  },
  {
+  "terminalId": "NAI5890004",
+  "cityName": "전라남도",
+  "terminalNm": "나리"
+ },
+ {
   "terminalId": "NAI5890005",
   "cityName": "전라남도",
   "terminalNm": "만금"
+ },
+ {
+  "terminalId": "NAI5890201",
+  "cityName": "전라남도",
+  "terminalNm": "둔전"
  },
  {
   "terminalId": "NAI5890203",
@@ -8365,6 +8500,11 @@
   "terminalNm": "내동"
  },
  {
+  "terminalId": "NAI5890604",
+  "cityName": "전라남도",
+  "terminalNm": "벽파"
+ },
+ {
   "terminalId": "NAI5890605",
   "cityName": "전라남도",
   "terminalNm": "마산"
@@ -8375,9 +8515,19 @@
   "terminalNm": "고군연동"
  },
  {
+  "terminalId": "NAI5890607",
+  "cityName": "전라남도",
+  "terminalNm": "지산오류"
+ },
+ {
   "terminalId": "NAI5890701",
   "cityName": "전라남도",
   "terminalNm": "지막"
+ },
+ {
+  "terminalId": "NAI5890703",
+  "cityName": "전라남도",
+  "terminalNm": "벌포"
  },
  {
   "terminalId": "NAI5890704",
@@ -8390,14 +8540,34 @@
   "terminalNm": "원포"
  },
  {
+  "terminalId": "NAI5890706",
+  "cityName": "전라남도",
+  "terminalNm": "군포"
+ },
+ {
   "terminalId": "NAI5890902",
   "cityName": "전라남도",
   "terminalNm": "군내신동"
  },
  {
+  "terminalId": "NAI5890903",
+  "cityName": "전라남도",
+  "terminalNm": "임회신동"
+ },
+ {
   "terminalId": "NAI5890904",
   "cityName": "전라남도",
   "terminalNm": "신동"
+ },
+ {
+  "terminalId": "NAI5891002",
+  "cityName": "전라남도",
+  "terminalNm": "모사"
+ },
+ {
+  "terminalId": "NAI5891102",
+  "cityName": "전라남도",
+  "terminalNm": "가계"
  },
  {
   "terminalId": "NAI5892201",
@@ -8410,6 +8580,11 @@
   "terminalNm": "동구"
  },
  {
+  "terminalId": "NAI5892801",
+  "cityName": "전라남도",
+  "terminalNm": "지도"
+ },
+ {
   "terminalId": "NAI5892802",
   "cityName": "전라남도",
   "terminalNm": "왕원달"
@@ -8418,6 +8593,11 @@
   "terminalId": "NAI5892803",
   "cityName": "전라남도",
   "terminalNm": "원달"
+ },
+ {
+  "terminalId": "NAI5893401",
+  "cityName": "전남",
+  "terminalNm": "남도전통미술관"
  },
  {
   "terminalId": "NAI5893501",
@@ -9818,185 +9998,5 @@
   "terminalId": "NAI5921601",
   "cityName": "전라남도",
   "terminalNm": "부흥"
- },
- {
-  "terminalId": "NAI5921602",
-  "cityName": "전라남도",
-  "terminalNm": "야흥"
- },
- {
-  "terminalId": "NAI5921603",
-  "cityName": "전라남도",
-  "terminalNm": "상남"
- },
- {
-  "terminalId": "NAI5921604",
-  "cityName": "전라남도",
-  "terminalNm": "하남"
- },
- {
-  "terminalId": "NAI5921605",
-  "cityName": "전라남도",
-  "terminalNm": "토동"
- },
- {
-  "terminalId": "NAI5921606",
-  "cityName": "전라남도",
-  "terminalNm": "이마"
- },
- {
-  "terminalId": "NAI5921607",
-  "cityName": "전라남도",
-  "terminalNm": "작천부흥"
- },
- {
-  "terminalId": "NAI5921701",
-  "cityName": "전라남도",
-  "terminalNm": "중당"
- },
- {
-  "terminalId": "NAI5921702",
-  "cityName": "전라남도",
-  "terminalNm": "박산"
- },
- {
-  "terminalId": "NAI5921703",
-  "cityName": "전라남도",
-  "terminalNm": "하당"
- },
- {
-  "terminalId": "NAI5921704",
-  "cityName": "전라남도",
-  "terminalNm": "교동"
- },
- {
-  "terminalId": "NAI5921705",
-  "cityName": "전라남도",
-  "terminalNm": "죽현"
- },
- {
-  "terminalId": "NAI5921706",
-  "cityName": "전라남도",
-  "terminalNm": "박산마을"
- },
- {
-  "terminalId": "NAI5921707",
-  "cityName": "전라남도",
-  "terminalNm": "교동마을"
- },
- {
-  "terminalId": "NAI5921803",
-  "cityName": "전라남도",
-  "terminalNm": "화방.달영"
- },
- {
-  "terminalId": "NAI5921805",
-  "cityName": "전라남도",
-  "terminalNm": "교성"
- },
- {
-  "terminalId": "NAI5921901",
-  "cityName": "전라남도",
-  "terminalNm": "미륵"
- },
- {
-  "terminalId": "NAI5921902",
-  "cityName": "전라남도",
-  "terminalNm": "풍동(전남)"
- },
- {
-  "terminalId": "NAI5921903",
-  "cityName": "전라남도",
-  "terminalNm": "장흥군계"
- },
- {
-  "terminalId": "NAI5922402",
-  "cityName": "전라남도",
-  "terminalNm": "갈전"
- },
- {
-  "terminalId": "NAI5922403",
-  "cityName": "전라남도",
-  "terminalNm": "백금"
- },
- {
-  "terminalId": "NAI5922404",
-  "cityName": "전라남도",
-  "terminalNm": "석문"
- },
- {
-  "terminalId": "NAI5922405",
-  "cityName": "전라남도",
-  "terminalNm": "금곡적천"
- },
- {
-  "terminalId": "NAI5922406",
-  "cityName": "전라남도",
-  "terminalNm": "오산(강진)"
- },
- {
-  "terminalId": "NAI5922407",
-  "cityName": "전라남도",
-  "terminalNm": "군동.신기"
- },
- {
-  "terminalId": "NAI5923401",
-  "cityName": "전라남도",
-  "terminalNm": "강진"
- },
- {
-  "terminalId": "NAI5923402",
-  "cityName": "전라남도",
-  "terminalNm": "강진군내"
- },
- {
-  "terminalId": "NAI5923403",
-  "cityName": "전라남도",
-  "terminalNm": "강진2"
- },
- {
-  "terminalId": "NAI5923501",
-  "cityName": "전라남도",
-  "terminalNm": "신안(전남)"
- },
- {
-  "terminalId": "NAI5924001",
-  "cityName": "전라남도",
-  "terminalNm": "목리"
- },
- {
-  "terminalId": "NAI5924101",
-  "cityName": "전라남도",
-  "terminalNm": "남포"
- },
- {
-  "terminalId": "NAI5924201",
-  "cityName": "전라남도",
-  "terminalNm": "덕남(전남)"
- },
- {
-  "terminalId": "NAI5924301",
-  "cityName": "전라남도",
-  "terminalNm": "박매"
- },
- {
-  "terminalId": "NAI5924302",
-  "cityName": "전라남도",
-  "terminalNm": "도영동"
- },
- {
-  "terminalId": "NAI5924303",
-  "cityName": "전라남도",
-  "terminalNm": "계신"
- },
- {
-  "terminalId": "NAI5924304",
-  "cityName": "전라남도",
-  "terminalNm": "덕원목장"
- },
- {
-  "terminalId": "NAI5924501",
-  "cityName": "전라남도",
-  "terminalNm": "서산(전남)"
  }
 ]
