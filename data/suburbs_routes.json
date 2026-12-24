@@ -6,154 +6,154 @@
   "arrTerminalNm": "인천",
   "trips": [
    {
-    "depTime": 20261224072000,
-    "arrTime": 20261224083000,
+    "depTime": 20261225072000,
+    "arrTime": 20261225083000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224082000,
-    "arrTime": 20261224093000,
+    "depTime": 20261225082000,
+    "arrTime": 20261225093000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224091000,
-    "arrTime": 20261224102000,
+    "depTime": 20261225091000,
+    "arrTime": 20261225102000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224094000,
-    "arrTime": 20261224105000,
+    "depTime": 20261225094000,
+    "arrTime": 20261225105000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224101000,
-    "arrTime": 20261224112000,
+    "depTime": 20261225101000,
+    "arrTime": 20261225112000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224104000,
-    "arrTime": 20261224115000,
+    "depTime": 20261225104000,
+    "arrTime": 20261225115000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224112000,
-    "arrTime": 20261224123000,
+    "depTime": 20261225112000,
+    "arrTime": 20261225123000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224120000,
-    "arrTime": 20261224131000,
+    "depTime": 20261225120000,
+    "arrTime": 20261225131000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224124000,
-    "arrTime": 20261224135000,
+    "depTime": 20261225124000,
+    "arrTime": 20261225135000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224133000,
-    "arrTime": 20261224144000,
+    "depTime": 20261225133000,
+    "arrTime": 20261225144000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224143000,
-    "arrTime": 20261224154000,
+    "depTime": 20261225143000,
+    "arrTime": 20261225154000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224151000,
-    "arrTime": 20261224162000,
+    "depTime": 20261225151000,
+    "arrTime": 20261225162000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224154000,
-    "arrTime": 20261224165000,
+    "depTime": 20261225154000,
+    "arrTime": 20261225165000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224161000,
-    "arrTime": 20261224172000,
+    "depTime": 20261225161000,
+    "arrTime": 20261225172000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224164000,
-    "arrTime": 20261224175000,
+    "depTime": 20261225164000,
+    "arrTime": 20261225175000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224173000,
-    "arrTime": 20261224184000,
+    "depTime": 20261225173000,
+    "arrTime": 20261225184000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224180000,
-    "arrTime": 20261224191000,
+    "depTime": 20261225180000,
+    "arrTime": 20261225191000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224185000,
-    "arrTime": 20261224200000,
+    "depTime": 20261225185000,
+    "arrTime": 20261225200000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224194000,
-    "arrTime": 20261224205000,
+    "depTime": 20261225194000,
+    "arrTime": 20261225205000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224202000,
-    "arrTime": 20261224213000,
+    "depTime": 20261225202000,
+    "arrTime": 20261225213000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    },
    {
-    "depTime": 20261224210000,
-    "arrTime": 20261224221000,
+    "depTime": 20261225210000,
+    "arrTime": 20261225221000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201603183067352"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0511601",
@@ -600,259 +600,266 @@
   "arrTerminalNm": "청주",
   "trips": [
    {
-    "depTime": 20261224065000,
-    "arrTime": 20261224082000,
+    "depTime": 20261225065000,
+    "arrTime": 20261225082000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224075000,
-    "arrTime": 20261224092000,
+    "depTime": 20261225075000,
+    "arrTime": 20261225092000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224083000,
-    "arrTime": 20261224100000,
+    "depTime": 20261225083000,
+    "arrTime": 20261225100000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224085000,
-    "arrTime": 20261224102000,
+    "depTime": 20261225085000,
+    "arrTime": 20261225102000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224095500,
-    "arrTime": 20261224112500,
+    "depTime": 20261225091000,
+    "arrTime": 20261225104000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224103000,
-    "arrTime": 20261224120000,
+    "depTime": 20261225095500,
+    "arrTime": 20261225112500,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224105000,
-    "arrTime": 20261224122000,
+    "depTime": 20261225103000,
+    "arrTime": 20261225120000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224111000,
-    "arrTime": 20261224124000,
+    "depTime": 20261225105000,
+    "arrTime": 20261225122000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224113000,
-    "arrTime": 20261224130000,
+    "depTime": 20261225111000,
+    "arrTime": 20261225124000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224114000,
-    "arrTime": 20261224131000,
+    "depTime": 20261225113000,
+    "arrTime": 20261225130000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224121000,
-    "arrTime": 20261224134000,
+    "depTime": 20261225121000,
+    "arrTime": 20261225134000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224122000,
-    "arrTime": 20261224135000,
+    "depTime": 20261225123500,
+    "arrTime": 20261225140500,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224123500,
-    "arrTime": 20261224140500,
+    "depTime": 20261225130000,
+    "arrTime": 20261225143000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224130000,
-    "arrTime": 20261224143000,
+    "depTime": 20261225132500,
+    "arrTime": 20261225145500,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224132500,
-    "arrTime": 20261224145500,
+    "depTime": 20261225135000,
+    "arrTime": 20261225152000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224135000,
-    "arrTime": 20261224152000,
+    "depTime": 20261225141000,
+    "arrTime": 20261225154000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224145000,
-    "arrTime": 20261224162000,
+    "depTime": 20261225145000,
+    "arrTime": 20261225162000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224151000,
-    "arrTime": 20261224164000,
+    "depTime": 20261225151000,
+    "arrTime": 20261225164000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224153000,
-    "arrTime": 20261224170000,
+    "depTime": 20261225153000,
+    "arrTime": 20261225170000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224155000,
-    "arrTime": 20261224172000,
+    "depTime": 20261225155000,
+    "arrTime": 20261225172000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224161000,
-    "arrTime": 20261224174000,
+    "depTime": 20261225161000,
+    "arrTime": 20261225174000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224163000,
-    "arrTime": 20261224180000,
+    "depTime": 20261225162000,
+    "arrTime": 20261225175000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224171000,
-    "arrTime": 20261224184000,
+    "depTime": 20261225163000,
+    "arrTime": 20261225180000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224173000,
-    "arrTime": 20261224190000,
+    "depTime": 20261225171000,
+    "arrTime": 20261225184000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224175000,
-    "arrTime": 20261224192000,
+    "depTime": 20261225173000,
+    "arrTime": 20261225190000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224181000,
-    "arrTime": 20261224194000,
+    "depTime": 20261225175000,
+    "arrTime": 20261225192000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224183000,
-    "arrTime": 20261224200000,
+    "depTime": 20261225181000,
+    "arrTime": 20261225194000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224185000,
-    "arrTime": 20261224202000,
+    "depTime": 20261225183000,
+    "arrTime": 20261225200000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224191000,
-    "arrTime": 20261224204000,
+    "depTime": 20261225185000,
+    "arrTime": 20261225202000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224195000,
-    "arrTime": 20261224212000,
+    "depTime": 20261225191000,
+    "arrTime": 20261225204000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224201000,
-    "arrTime": 20261224214000,
+    "depTime": 20261225195000,
+    "arrTime": 20261225212000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224204000,
-    "arrTime": 20261224221000,
+    "depTime": 20261225201000,
+    "arrTime": 20261225214000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224210000,
-    "arrTime": 20261224223000,
+    "depTime": 20261225204000,
+    "arrTime": 20261225221000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224212000,
-    "arrTime": 20261224225000,
+    "depTime": 20261225210000,
+    "arrTime": 20261225223000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224214000,
-    "arrTime": 20261224231000,
+    "depTime": 20261225212000,
+    "arrTime": 20261225225000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201603100046815"
    },
    {
-    "depTime": 20261224221000,
-    "arrTime": 20261224234000,
+    "depTime": 20261225214000,
+    "arrTime": 20261225231000,
+    "charge": 14000,
+    "grade": "우등",
+    "routeId": "NAIRT201603100046815"
+   },
+   {
+    "depTime": 20261225221000,
+    "arrTime": 20261225234000,
     "charge": 16800,
     "grade": "심야우등",
     "routeId": "NAIRT201603100046815"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0511601",
@@ -861,84 +868,84 @@
   "arrTerminalNm": "청주대정류소",
   "trips": [
    {
-    "depTime": 20261224062000,
-    "arrTime": 20261224082000,
+    "depTime": 20261225062000,
+    "arrTime": 20261225082000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    },
    {
-    "depTime": 20261224090000,
-    "arrTime": 20261224110000,
+    "depTime": 20261225090000,
+    "arrTime": 20261225110000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    },
    {
-    "depTime": 20261224102000,
-    "arrTime": 20261224122000,
+    "depTime": 20261225102000,
+    "arrTime": 20261225122000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    },
    {
-    "depTime": 20261224122000,
-    "arrTime": 20261224142000,
+    "depTime": 20261225122000,
+    "arrTime": 20261225142000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    },
    {
-    "depTime": 20261224131000,
-    "arrTime": 20261224151000,
+    "depTime": 20261225131000,
+    "arrTime": 20261225151000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    },
    {
-    "depTime": 20261224142000,
-    "arrTime": 20261224162000,
+    "depTime": 20261225142000,
+    "arrTime": 20261225162000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    },
    {
-    "depTime": 20261224154000,
-    "arrTime": 20261224174000,
+    "depTime": 20261225154000,
+    "arrTime": 20261225174000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    },
    {
-    "depTime": 20261224182000,
-    "arrTime": 20261224202000,
+    "depTime": 20261225182000,
+    "arrTime": 20261225202000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    },
    {
-    "depTime": 20261224190000,
-    "arrTime": 20261224210000,
+    "depTime": 20261225190000,
+    "arrTime": 20261225210000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    },
    {
-    "depTime": 20261224194000,
-    "arrTime": 20261224214000,
+    "depTime": 20261225194000,
+    "arrTime": 20261225214000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    },
    {
-    "depTime": 20261224203000,
-    "arrTime": 20261224223000,
+    "depTime": 20261225203000,
+    "arrTime": 20261225223000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT202008288091297"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0511601",
@@ -947,238 +954,238 @@
   "arrTerminalNm": "천안",
   "trips": [
    {
-    "depTime": 20261224063000,
-    "arrTime": 20261224075000,
+    "depTime": 20261225063000,
+    "arrTime": 20261225075000,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224071500,
-    "arrTime": 20261224083500,
+    "depTime": 20261225071500,
+    "arrTime": 20261225083500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224075500,
-    "arrTime": 20261224091500,
+    "depTime": 20261225075500,
+    "arrTime": 20261225091500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224081500,
-    "arrTime": 20261224093500,
+    "depTime": 20261225081500,
+    "arrTime": 20261225093500,
     "charge": 8200,
     "grade": "일반",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224083500,
-    "arrTime": 20261224095500,
+    "depTime": 20261225083500,
+    "arrTime": 20261225095500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224091500,
-    "arrTime": 20261224103500,
+    "depTime": 20261225091500,
+    "arrTime": 20261225103500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224093500,
-    "arrTime": 20261224105500,
+    "depTime": 20261225093500,
+    "arrTime": 20261225105500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224095500,
-    "arrTime": 20261224111500,
+    "depTime": 20261225095500,
+    "arrTime": 20261225111500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224103500,
-    "arrTime": 20261224115500,
+    "depTime": 20261225103500,
+    "arrTime": 20261225115500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224105500,
-    "arrTime": 20261224121500,
+    "depTime": 20261225105500,
+    "arrTime": 20261225121500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224113500,
-    "arrTime": 20261224125500,
+    "depTime": 20261225113500,
+    "arrTime": 20261225125500,
     "charge": 8200,
     "grade": "일반",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224115000,
-    "arrTime": 20261224131000,
+    "depTime": 20261225115000,
+    "arrTime": 20261225131000,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224122000,
-    "arrTime": 20261224134000,
+    "depTime": 20261225122000,
+    "arrTime": 20261225134000,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224125500,
-    "arrTime": 20261224141500,
+    "depTime": 20261225125500,
+    "arrTime": 20261225141500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224131500,
-    "arrTime": 20261224143500,
+    "depTime": 20261225131500,
+    "arrTime": 20261225143500,
     "charge": 8200,
     "grade": "일반",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224135500,
-    "arrTime": 20261224151500,
+    "depTime": 20261225135500,
+    "arrTime": 20261225151500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224141500,
-    "arrTime": 20261224153500,
+    "depTime": 20261225141500,
+    "arrTime": 20261225153500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224145500,
-    "arrTime": 20261224161500,
+    "depTime": 20261225145500,
+    "arrTime": 20261225161500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224151500,
-    "arrTime": 20261224163500,
+    "depTime": 20261225151500,
+    "arrTime": 20261225163500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224155500,
-    "arrTime": 20261224171500,
+    "depTime": 20261225155500,
+    "arrTime": 20261225171500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224161500,
-    "arrTime": 20261224173500,
+    "depTime": 20261225161500,
+    "arrTime": 20261225173500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224165500,
-    "arrTime": 20261224181500,
+    "depTime": 20261225165500,
+    "arrTime": 20261225181500,
     "charge": 8200,
     "grade": "일반",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224171500,
-    "arrTime": 20261224183500,
+    "depTime": 20261225171500,
+    "arrTime": 20261225183500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224175500,
-    "arrTime": 20261224191500,
+    "depTime": 20261225175500,
+    "arrTime": 20261225191500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224183500,
-    "arrTime": 20261224195500,
+    "depTime": 20261225183500,
+    "arrTime": 20261225195500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224185000,
-    "arrTime": 20261224201000,
+    "depTime": 20261225185000,
+    "arrTime": 20261225201000,
     "charge": 8200,
     "grade": "일반",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224192000,
-    "arrTime": 20261224204000,
+    "depTime": 20261225192000,
+    "arrTime": 20261225204000,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224193500,
-    "arrTime": 20261224205500,
+    "depTime": 20261225193500,
+    "arrTime": 20261225205500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224201500,
-    "arrTime": 20261224213500,
+    "depTime": 20261225201500,
+    "arrTime": 20261225213500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224203500,
-    "arrTime": 20261224215500,
+    "depTime": 20261225203500,
+    "arrTime": 20261225215500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224211500,
-    "arrTime": 20261224223500,
+    "depTime": 20261225211500,
+    "arrTime": 20261225223500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224213500,
-    "arrTime": 20261224225500,
+    "depTime": 20261225213500,
+    "arrTime": 20261225225500,
     "charge": 10700,
     "grade": "우등",
     "routeId": "NAIRT201809108087740"
    },
    {
-    "depTime": 20261224220000,
-    "arrTime": 20261224232000,
+    "depTime": 20261225220000,
+    "arrTime": 20261225232000,
     "charge": 9800,
     "grade": "심야일반",
     "routeId": "NAIRT201809108087740"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0511601",
@@ -1187,49 +1194,49 @@
   "arrTerminalNm": "포항",
   "trips": [
    {
-    "depTime": 20261224070000,
-    "arrTime": 20261224113000,
+    "depTime": 20261225070000,
+    "arrTime": 20261225113000,
     "charge": 42400,
     "grade": "우등",
     "routeId": "NAIRT201902198088976"
    },
    {
-    "depTime": 20261224093000,
-    "arrTime": 20261224140000,
+    "depTime": 20261225093000,
+    "arrTime": 20261225140000,
     "charge": 42400,
     "grade": "우등",
     "routeId": "NAIRT201902198088976"
    },
    {
-    "depTime": 20261224114000,
-    "arrTime": 20261224161000,
+    "depTime": 20261225114000,
+    "arrTime": 20261225161000,
     "charge": 42400,
     "grade": "우등",
     "routeId": "NAIRT201902198088976"
    },
    {
-    "depTime": 20261224141000,
-    "arrTime": 20261224184000,
+    "depTime": 20261225141000,
+    "arrTime": 20261225184000,
     "charge": 42400,
     "grade": "우등",
     "routeId": "NAIRT201603150047322"
    },
    {
-    "depTime": 20261224153000,
-    "arrTime": 20261224200000,
+    "depTime": 20261225153000,
+    "arrTime": 20261225200000,
     "charge": 42400,
     "grade": "우등",
     "routeId": "NAIRT201603150047322"
    },
    {
-    "depTime": 20261224181000,
-    "arrTime": 20261224224000,
+    "depTime": 20261225181000,
+    "arrTime": 20261225224000,
     "charge": 42400,
     "grade": "우등",
     "routeId": "NAIRT201603150047322"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0511601",
@@ -1238,70 +1245,70 @@
   "arrTerminalNm": "구미",
   "trips": [
    {
-    "depTime": 20261224063000,
-    "arrTime": 20261224092000,
+    "depTime": 20261225063000,
+    "arrTime": 20261225092000,
     "charge": 26400,
     "grade": "우등",
     "routeId": "NAIRT201603150047328"
    },
    {
-    "depTime": 20261224073000,
-    "arrTime": 20261224102000,
+    "depTime": 20261225073000,
+    "arrTime": 20261225102000,
     "charge": 26400,
     "grade": "우등",
     "routeId": "NAIRT201603150047328"
    },
    {
-    "depTime": 20261224093000,
-    "arrTime": 20261224122000,
+    "depTime": 20261225093000,
+    "arrTime": 20261225122000,
     "charge": 26400,
     "grade": "우등",
     "routeId": "NAIRT201603150047328"
    },
    {
-    "depTime": 20261224111000,
-    "arrTime": 20261224140000,
+    "depTime": 20261225111000,
+    "arrTime": 20261225140000,
     "charge": 26400,
     "grade": "우등",
     "routeId": "NAIRT201603150047328"
    },
    {
-    "depTime": 20261224121000,
-    "arrTime": 20261224150000,
+    "depTime": 20261225121000,
+    "arrTime": 20261225150000,
     "charge": 26400,
     "grade": "우등",
     "routeId": "NAIRT201603150047328"
    },
    {
-    "depTime": 20261224142000,
-    "arrTime": 20261224171000,
+    "depTime": 20261225142000,
+    "arrTime": 20261225171000,
     "charge": 26400,
     "grade": "우등",
     "routeId": "NAIRT201603150047328"
    },
    {
-    "depTime": 20261224155000,
-    "arrTime": 20261224184000,
+    "depTime": 20261225155000,
+    "arrTime": 20261225184000,
     "charge": 26400,
     "grade": "우등",
     "routeId": "NAIRT201603150047328"
    },
    {
-    "depTime": 20261224165000,
-    "arrTime": 20261224194000,
+    "depTime": 20261225165000,
+    "arrTime": 20261225194000,
     "charge": 26400,
     "grade": "우등",
     "routeId": "NAIRT201603150047328"
    },
    {
-    "depTime": 20261224190000,
-    "arrTime": 20261224215000,
+    "depTime": 20261225190000,
+    "arrTime": 20261225215000,
     "charge": 26400,
     "grade": "우등",
     "routeId": "NAIRT201603150047328"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0511601",
@@ -1310,49 +1317,49 @@
   "arrTerminalNm": "울산",
   "trips": [
    {
-    "depTime": 20261224064000,
-    "arrTime": 20261224110000,
+    "depTime": 20261225064000,
+    "arrTime": 20261225110000,
     "charge": 40500,
     "grade": "우등",
     "routeId": "NAIRT202003268090973"
    },
    {
-    "depTime": 20261224095000,
-    "arrTime": 20261224141000,
+    "depTime": 20261225095000,
+    "arrTime": 20261225141000,
     "charge": 40500,
     "grade": "우등",
     "routeId": "NAIRT202003268090973"
    },
    {
-    "depTime": 20261224125000,
-    "arrTime": 20261224171000,
+    "depTime": 20261225125000,
+    "arrTime": 20261225171000,
     "charge": 40500,
     "grade": "우등",
     "routeId": "NAIRT202003268090973"
    },
    {
-    "depTime": 20261224153000,
-    "arrTime": 20261224195000,
+    "depTime": 20261225153000,
+    "arrTime": 20261225195000,
     "charge": 40500,
     "grade": "우등",
     "routeId": "NAIRT202003268090973"
    },
    {
-    "depTime": 20261224183000,
-    "arrTime": 20261224225000,
+    "depTime": 20261225183000,
+    "arrTime": 20261225225000,
     "charge": 40500,
     "grade": "우등",
     "routeId": "NAIRT202003268090973"
    },
    {
-    "depTime": 20261224235000,
-    "arrTime": 20261225041000,
+    "depTime": 20261225235000,
+    "arrTime": 20261226041000,
     "charge": 48600,
     "grade": "심야우등",
     "routeId": "NAIRT202003268090973"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0511601",
@@ -1361,77 +1368,70 @@
   "arrTerminalNm": "부산해운대(수도권)",
   "trips": [
    {
-    "depTime": 20261224070000,
-    "arrTime": 20261224115000,
+    "depTime": 20261225070000,
+    "arrTime": 20261225115000,
     "charge": 45000,
     "grade": "우등",
     "routeId": "NAIRT202003318091022"
    },
    {
-    "depTime": 20261224083000,
-    "arrTime": 20261224132000,
+    "depTime": 20261225083000,
+    "arrTime": 20261225132000,
     "charge": 45000,
     "grade": "우등",
     "routeId": "NAIRT202003318091022"
    },
    {
-    "depTime": 20261224100000,
-    "arrTime": 20261224145000,
+    "depTime": 20261225100000,
+    "arrTime": 20261225145000,
     "charge": 45000,
     "grade": "우등",
     "routeId": "NAIRT202003318091022"
    },
    {
-    "depTime": 20261224120000,
-    "arrTime": 20261224165000,
+    "depTime": 20261225120000,
+    "arrTime": 20261225165000,
     "charge": 45000,
     "grade": "우등",
     "routeId": "NAIRT202003318091022"
    },
    {
-    "depTime": 20261224140000,
-    "arrTime": 20261224185000,
+    "depTime": 20261225140000,
+    "arrTime": 20261225185000,
     "charge": 45000,
     "grade": "우등",
     "routeId": "NAIRT202003318091022"
    },
    {
-    "depTime": 20261224160000,
-    "arrTime": 20261224205000,
-    "charge": 52700,
-    "grade": "프리미엄",
+    "depTime": 20261225160000,
+    "arrTime": 20261225205000,
+    "charge": 58500,
+    "grade": "주말프리",
     "routeId": "NAIRT202003318091022"
    },
    {
-    "depTime": 20261224182000,
-    "arrTime": 20261224231000,
+    "depTime": 20261225182000,
+    "arrTime": 20261225231000,
     "charge": 45000,
     "grade": "우등",
     "routeId": "NAIRT202003318091022"
    },
    {
-    "depTime": 20261224193000,
-    "arrTime": 20261225002000,
-    "charge": 45000,
-    "grade": "우등",
-    "routeId": "NAIRT202003318091022"
-   },
-   {
-    "depTime": 20261224233000,
-    "arrTime": 20261225042000,
+    "depTime": 20261225233000,
+    "arrTime": 20261226042000,
     "charge": 54000,
     "grade": "심야우등",
     "routeId": "NAIRT202003318091022"
    },
    {
-    "depTime": 20261224235900,
-    "arrTime": 20261225044900,
-    "charge": 58000,
-    "grade": "심야프리",
+    "depTime": 20261225235900,
+    "arrTime": 20261226044900,
+    "charge": 64400,
+    "grade": "주말심프",
     "routeId": "NAIRT202003318091022"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0511601",
@@ -1440,21 +1440,21 @@
   "arrTerminalNm": "여수",
   "trips": [
    {
-    "depTime": 20261224134000,
-    "arrTime": 20261224183000,
+    "depTime": 20261225134000,
+    "arrTime": 20261225183000,
     "charge": 44900,
     "grade": "우등",
     "routeId": "NAIRT202509228095459"
    },
    {
-    "depTime": 20261224152000,
-    "arrTime": 20261224202000,
+    "depTime": 20261225152000,
+    "arrTime": 20261225202000,
     "charge": 44900,
     "grade": "우등",
     "routeId": "NAIRT201603150047211"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0671801",
@@ -1577,168 +1577,168 @@
   "arrTerminalNm": "청주대정류소",
   "trips": [
    {
-    "depTime": 20261222062000,
-    "arrTime": 20261222081000,
+    "depTime": 20261225062000,
+    "arrTime": 20261225081000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222072000,
-    "arrTime": 20261222091000,
+    "depTime": 20261225072000,
+    "arrTime": 20261225091000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222084000,
-    "arrTime": 20261222103000,
+    "depTime": 20261225084000,
+    "arrTime": 20261225103000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222094000,
-    "arrTime": 20261222113000,
+    "depTime": 20261225094000,
+    "arrTime": 20261225113000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010043879"
    },
    {
-    "depTime": 20261222102000,
-    "arrTime": 20261222121000,
+    "depTime": 20261225102000,
+    "arrTime": 20261225121000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222110000,
-    "arrTime": 20261222125000,
+    "depTime": 20261225110000,
+    "arrTime": 20261225125000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222113000,
-    "arrTime": 20261222132000,
+    "depTime": 20261225113000,
+    "arrTime": 20261225132000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222120000,
-    "arrTime": 20261222135000,
+    "depTime": 20261225120000,
+    "arrTime": 20261225135000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222124000,
-    "arrTime": 20261222143000,
+    "depTime": 20261225124000,
+    "arrTime": 20261225143000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010043879"
    },
    {
-    "depTime": 20261222132000,
-    "arrTime": 20261222151000,
+    "depTime": 20261225132000,
+    "arrTime": 20261225151000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222142000,
-    "arrTime": 20261222161000,
+    "depTime": 20261225142000,
+    "arrTime": 20261225161000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222153000,
-    "arrTime": 20261222172000,
+    "depTime": 20261225153000,
+    "arrTime": 20261225172000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222161000,
-    "arrTime": 20261222180000,
+    "depTime": 20261225161000,
+    "arrTime": 20261225180000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010043879"
    },
    {
-    "depTime": 20261222164000,
-    "arrTime": 20261222183000,
+    "depTime": 20261225164000,
+    "arrTime": 20261225183000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222172000,
-    "arrTime": 20261222191000,
+    "depTime": 20261225172000,
+    "arrTime": 20261225191000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222180000,
-    "arrTime": 20261222195000,
+    "depTime": 20261225180000,
+    "arrTime": 20261225195000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222184000,
-    "arrTime": 20261222203000,
+    "depTime": 20261225184000,
+    "arrTime": 20261225203000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222192000,
-    "arrTime": 20261222211000,
+    "depTime": 20261225192000,
+    "arrTime": 20261225211000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222200000,
-    "arrTime": 20261222215000,
+    "depTime": 20261225200000,
+    "arrTime": 20261225215000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222203000,
-    "arrTime": 20261222222000,
+    "depTime": 20261225203000,
+    "arrTime": 20261225222000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222210000,
-    "arrTime": 20261222225000,
+    "depTime": 20261225210000,
+    "arrTime": 20261225225000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222215000,
-    "arrTime": 20261222234000,
+    "depTime": 20261225215000,
+    "arrTime": 20261225234000,
     "charge": 14000,
     "grade": "우등",
     "routeId": "NAIRT201602010044803"
    },
    {
-    "depTime": 20261222222000,
-    "arrTime": 20261223001000,
+    "depTime": 20261225222000,
+    "arrTime": 20261226001000,
     "charge": 16800,
     "grade": "심야우등",
     "routeId": "NAIRT201602010044803"
    }
   ],
-  "fetchedAt": "2026-12-22"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0671801",
@@ -1747,28 +1747,28 @@
   "arrTerminalNm": "세종시",
   "trips": [
    {
-    "depTime": 20261224120000,
-    "arrTime": 20261224133000,
+    "depTime": 20261225120000,
+    "arrTime": 20261225133000,
     "charge": 14200,
     "grade": "우등",
     "routeId": "NAIRT201602270046424"
    },
    {
-    "depTime": 20261224185000,
-    "arrTime": 20261224202000,
+    "depTime": 20261225185000,
+    "arrTime": 20261225202000,
     "charge": 14200,
     "grade": "우등",
     "routeId": "NAIRT202107308091837"
    },
    {
-    "depTime": 20261224193000,
-    "arrTime": 20261224210000,
+    "depTime": 20261225193000,
+    "arrTime": 20261225210000,
     "charge": 14200,
     "grade": "우등",
     "routeId": "NAIRT201602270046424"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0671801",
@@ -1777,64 +1777,72 @@
   "arrTerminalNm": "부산서부(사상)",
   "trips": [
    {
-    "depTime": 20261224075000,
-    "arrTime": 20261224123000,
+    "depTime": 20261225075000,
+    "arrTime": 20261225123000,
     "charge": 30000,
     "grade": "우등",
     "routeId": "NAIRT201907068090254"
    },
    {
-    "depTime": 20261224113000,
-    "arrTime": 20261224161000,
+    "depTime": 20261225113000,
+    "arrTime": 20261225161000,
     "charge": 30000,
     "grade": "우등",
     "routeId": "NAIRT201907068090254"
    },
    {
-    "depTime": 20261224140000,
-    "arrTime": 20261224184000,
+    "depTime": 20261225140000,
+    "arrTime": 20261225184000,
     "charge": 30000,
     "grade": "우등",
     "routeId": "NAIRT201907068090254"
    },
    {
-    "depTime": 20261224160000,
-    "arrTime": 20261224203000,
+    "depTime": 20261225160000,
+    "arrTime": 20261225203000,
     "charge": 30000,
     "grade": "우등",
     "routeId": "NAIRT201603100047005"
    },
    {
-    "depTime": 20261224182000,
-    "arrTime": 20261224225000,
+    "depTime": 20261225182000,
+    "arrTime": 20261225225000,
     "charge": 30000,
     "grade": "우등",
     "routeId": "NAIRT201603100047005"
    },
    {
-    "depTime": 20261224194000,
-    "arrTime": 20261225001000,
-    "charge": 30000,
-    "grade": "우등",
-    "routeId": "NAIRT201603100047005"
-   },
-   {
-    "depTime": 20261224200000,
-    "arrTime": 20261225004000,
+    "depTime": 20261225200000,
+    "arrTime": 20261226004000,
     "charge": 30000,
     "grade": "우등",
     "routeId": "NAIRT201907068090254"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0671801",
   "depTerminalNm": "서울남부",
   "arrTerminalId": "NAI4808801",
   "arrTerminalNm": "부산해운대(수도권)",
-  "trips": [],
-  "fetchedAt": "2026-12-23"
+  "trips": [
+   {
+    "depTime": 20261225083000,
+    "arrTime": 20261225132000,
+    "charge": 44200,
+    "grade": "우등",
+    "routeId": "NAIRT201806208085727"
+   },
+   {
+    "depTime": 20261225180000,
+    "arrTime": 20261225225000,
+    "charge": 44200,
+    "grade": "우등",
+    "routeId": "NAIRT201806208085727"
+   }
+  ],
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0671801",
@@ -1843,196 +1851,196 @@
   "arrTerminalNm": "진주",
   "trips": [
    {
-    "depTime": 20261224060000,
-    "arrTime": 20261224093000,
+    "depTime": 20261225060000,
+    "arrTime": 20261225093000,
     "charge": 27700,
     "grade": "일반",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224070000,
-    "arrTime": 20261224103000,
-    "charge": 44000,
-    "grade": "프리미엄",
+    "depTime": 20261225070000,
+    "arrTime": 20261225103000,
+    "charge": 46900,
+    "grade": "주말프리",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224074000,
-    "arrTime": 20261224111000,
+    "depTime": 20261225074000,
+    "arrTime": 20261225111000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224082000,
-    "arrTime": 20261224115000,
+    "depTime": 20261225082000,
+    "arrTime": 20261225115000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080822"
    },
    {
-    "depTime": 20261224090000,
-    "arrTime": 20261224123000,
-    "charge": 44000,
-    "grade": "프리미엄",
+    "depTime": 20261225090000,
+    "arrTime": 20261225123000,
+    "charge": 46900,
+    "grade": "주말프리",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224094000,
-    "arrTime": 20261224131000,
+    "depTime": 20261225094000,
+    "arrTime": 20261225131000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080818"
    },
    {
-    "depTime": 20261224102000,
-    "arrTime": 20261224135000,
-    "charge": 44000,
-    "grade": "프리미엄",
+    "depTime": 20261225102000,
+    "arrTime": 20261225135000,
+    "charge": 46900,
+    "grade": "주말프리",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224110000,
-    "arrTime": 20261224145000,
+    "depTime": 20261225110000,
+    "arrTime": 20261225145000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080821"
    },
    {
-    "depTime": 20261224114000,
-    "arrTime": 20261224151000,
-    "charge": 44000,
-    "grade": "프리미엄",
+    "depTime": 20261225114000,
+    "arrTime": 20261225151000,
+    "charge": 46900,
+    "grade": "주말프리",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224122000,
-    "arrTime": 20261224155000,
+    "depTime": 20261225122000,
+    "arrTime": 20261225155000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080822"
    },
    {
-    "depTime": 20261224130000,
-    "arrTime": 20261224163000,
-    "charge": 44000,
-    "grade": "프리미엄",
+    "depTime": 20261225130000,
+    "arrTime": 20261225163000,
+    "charge": 46900,
+    "grade": "주말프리",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224134000,
-    "arrTime": 20261224171000,
+    "depTime": 20261225134000,
+    "arrTime": 20261225171000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224142000,
-    "arrTime": 20261224175000,
+    "depTime": 20261225142000,
+    "arrTime": 20261225175000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224150000,
-    "arrTime": 20261224183000,
-    "charge": 44000,
-    "grade": "프리미엄",
+    "depTime": 20261225150000,
+    "arrTime": 20261225183000,
+    "charge": 46900,
+    "grade": "주말프리",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224153000,
-    "arrTime": 20261224190000,
+    "depTime": 20261225153000,
+    "arrTime": 20261225190000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080818"
    },
    {
-    "depTime": 20261224160000,
-    "arrTime": 20261224193000,
-    "charge": 44000,
-    "grade": "프리미엄",
+    "depTime": 20261225160000,
+    "arrTime": 20261225193000,
+    "charge": 46900,
+    "grade": "주말프리",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224163000,
-    "arrTime": 20261224200000,
+    "depTime": 20261225163000,
+    "arrTime": 20261225200000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080822"
    },
    {
-    "depTime": 20261224170000,
-    "arrTime": 20261224203000,
+    "depTime": 20261225170000,
+    "arrTime": 20261225203000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224173000,
-    "arrTime": 20261224210000,
-    "charge": 44000,
-    "grade": "프리미엄",
+    "depTime": 20261225173000,
+    "arrTime": 20261225210000,
+    "charge": 46900,
+    "grade": "주말프리",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224180000,
-    "arrTime": 20261224213000,
+    "depTime": 20261225180000,
+    "arrTime": 20261225213000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224183000,
-    "arrTime": 20261224220000,
+    "depTime": 20261225183000,
+    "arrTime": 20261225220000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080822"
    },
    {
-    "depTime": 20261224190000,
-    "arrTime": 20261224223000,
-    "charge": 44000,
-    "grade": "프리미엄",
+    "depTime": 20261225190000,
+    "arrTime": 20261225223000,
+    "charge": 46900,
+    "grade": "주말프리",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224193000,
-    "arrTime": 20261224232000,
+    "depTime": 20261225193000,
+    "arrTime": 20261225232000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080821"
    },
    {
-    "depTime": 20261224200000,
-    "arrTime": 20261224233000,
+    "depTime": 20261225200000,
+    "arrTime": 20261225233000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224203000,
-    "arrTime": 20261225000000,
-    "charge": 44000,
-    "grade": "프리미엄",
+    "depTime": 20261225203000,
+    "arrTime": 20261226000000,
+    "charge": 46900,
+    "grade": "주말프리",
     "routeId": "NAIRT201801308080817"
    },
    {
-    "depTime": 20261224211000,
-    "arrTime": 20261225004000,
+    "depTime": 20261225211000,
+    "arrTime": 20261226004000,
     "charge": 36100,
     "grade": "우등",
     "routeId": "NAIRT201801308080822"
    },
    {
-    "depTime": 20261224221000,
-    "arrTime": 20261225014000,
-    "charge": 52800,
-    "grade": "심야프리",
+    "depTime": 20261225221000,
+    "arrTime": 20261226014000,
+    "charge": 56300,
+    "grade": "주말심프",
     "routeId": "NAIRT201801308080817"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI0671801",
@@ -2143,21 +2151,21 @@
   "arrTerminalNm": "포항",
   "trips": [
    {
-    "depTime": 20261224101000,
-    "arrTime": 20261224145000,
+    "depTime": 20261225101000,
+    "arrTime": 20261225145000,
     "charge": 41200,
     "grade": "우등",
     "routeId": "NAIRT201904198089663"
    },
    {
-    "depTime": 20261224162000,
-    "arrTime": 20261224210000,
+    "depTime": 20261225162000,
+    "arrTime": 20261225210000,
     "charge": 41200,
     "grade": "우등",
     "routeId": "NAIRT201904198089663"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI1640501",
@@ -2166,14 +2174,14 @@
   "arrTerminalNm": "전주시외터미널",
   "trips": [
    {
-    "depTime": 20261221133000,
-    "arrTime": 20261221163000,
+    "depTime": 20261225133000,
+    "arrTime": 20261225163000,
     "charge": 22200,
     "grade": "우등",
     "routeId": "NAIRT201605233073520"
    }
   ],
-  "fetchedAt": "2026-12-20"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI2224201",
@@ -2182,154 +2190,154 @@
   "arrTerminalNm": "동서울",
   "trips": [
    {
-    "depTime": 20261224054000,
-    "arrTime": 20261224070500,
+    "depTime": 20261225054000,
+    "arrTime": 20261225070500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224061000,
-    "arrTime": 20261224073500,
+    "depTime": 20261225061000,
+    "arrTime": 20261225073500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224063500,
-    "arrTime": 20261224080000,
+    "depTime": 20261225063500,
+    "arrTime": 20261225080000,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224071000,
-    "arrTime": 20261224083500,
+    "depTime": 20261225071000,
+    "arrTime": 20261225083500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224074000,
-    "arrTime": 20261224090500,
+    "depTime": 20261225074000,
+    "arrTime": 20261225090500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224081000,
-    "arrTime": 20261224093500,
+    "depTime": 20261225081000,
+    "arrTime": 20261225093500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224085000,
-    "arrTime": 20261224101500,
+    "depTime": 20261225085000,
+    "arrTime": 20261225101500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224093000,
-    "arrTime": 20261224105500,
+    "depTime": 20261225093000,
+    "arrTime": 20261225105500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224103000,
-    "arrTime": 20261224115500,
+    "depTime": 20261225103000,
+    "arrTime": 20261225115500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224111000,
-    "arrTime": 20261224123500,
+    "depTime": 20261225111000,
+    "arrTime": 20261225123500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224120000,
-    "arrTime": 20261224132500,
+    "depTime": 20261225120000,
+    "arrTime": 20261225132500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224124000,
-    "arrTime": 20261224140500,
+    "depTime": 20261225124000,
+    "arrTime": 20261225140500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224131000,
-    "arrTime": 20261224143500,
+    "depTime": 20261225131000,
+    "arrTime": 20261225143500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224134000,
-    "arrTime": 20261224150500,
+    "depTime": 20261225134000,
+    "arrTime": 20261225150500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224144000,
-    "arrTime": 20261224160500,
+    "depTime": 20261225144000,
+    "arrTime": 20261225160500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224151000,
-    "arrTime": 20261224163500,
+    "depTime": 20261225151000,
+    "arrTime": 20261225163500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224155000,
-    "arrTime": 20261224171500,
+    "depTime": 20261225155000,
+    "arrTime": 20261225171500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224163000,
-    "arrTime": 20261224175500,
+    "depTime": 20261225163000,
+    "arrTime": 20261225175500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224173000,
-    "arrTime": 20261224185500,
+    "depTime": 20261225173000,
+    "arrTime": 20261225185500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224182000,
-    "arrTime": 20261224194500,
+    "depTime": 20261225182000,
+    "arrTime": 20261225194500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    },
    {
-    "depTime": 20261224190000,
-    "arrTime": 20261224202500,
+    "depTime": 20261225190000,
+    "arrTime": 20261225202500,
     "charge": 6200,
     "grade": "일반",
     "routeId": "NAIRT201811218088413"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI2224201",
@@ -2368,70 +2376,70 @@
   "arrTerminalNm": "강릉",
   "trips": [
    {
-    "depTime": 20261224063000,
-    "arrTime": 20261224100000,
+    "depTime": 20261225063000,
+    "arrTime": 20261225100000,
     "charge": 30500,
     "grade": "우등",
     "routeId": "NAIRT201811208088399"
    },
    {
-    "depTime": 20261224081000,
-    "arrTime": 20261224114000,
+    "depTime": 20261225081000,
+    "arrTime": 20261225114000,
     "charge": 30500,
     "grade": "우등",
     "routeId": "NAIRT201811208088399"
    },
    {
-    "depTime": 20261224093000,
-    "arrTime": 20261224130000,
+    "depTime": 20261225093000,
+    "arrTime": 20261225130000,
     "charge": 30500,
     "grade": "우등",
     "routeId": "NAIRT201811208088399"
    },
    {
-    "depTime": 20261224112000,
-    "arrTime": 20261224145000,
+    "depTime": 20261225112000,
+    "arrTime": 20261225145000,
     "charge": 30500,
     "grade": "우등",
     "routeId": "NAIRT201811208088399"
    },
    {
-    "depTime": 20261224124000,
-    "arrTime": 20261224161000,
+    "depTime": 20261225124000,
+    "arrTime": 20261225161000,
     "charge": 30500,
     "grade": "우등",
     "routeId": "NAIRT201811208088399"
    },
    {
-    "depTime": 20261224140000,
-    "arrTime": 20261224173000,
+    "depTime": 20261225140000,
+    "arrTime": 20261225173000,
     "charge": 30500,
     "grade": "우등",
     "routeId": "NAIRT201811208088399"
    },
    {
-    "depTime": 20261224154000,
-    "arrTime": 20261224191000,
+    "depTime": 20261225154000,
+    "arrTime": 20261225191000,
     "charge": 30500,
     "grade": "우등",
     "routeId": "NAIRT201811208088399"
    },
    {
-    "depTime": 20261224172000,
-    "arrTime": 20261224205000,
+    "depTime": 20261225172000,
+    "arrTime": 20261225205000,
     "charge": 30500,
     "grade": "우등",
     "routeId": "NAIRT201811208088399"
    },
    {
-    "depTime": 20261224185000,
-    "arrTime": 20261224222000,
+    "depTime": 20261225185000,
+    "arrTime": 20261225222000,
     "charge": 30500,
     "grade": "우등",
     "routeId": "NAIRT201811208088399"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-24"
  },
  {
   "depTerminalId": "NAI2224201",
