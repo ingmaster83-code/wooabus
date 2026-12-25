@@ -197,84 +197,84 @@
   "arrTerminalNm": "용산",
   "trips": [
    {
-    "depTime": "20261225062200",
-    "arrTime": "20261225062700",
+    "depTime": "20261226062200",
+    "arrTime": "20261226062700",
     "charge": "7500",
     "grade": "KTX",
     "trainNo": "00405"
    },
    {
-    "depTime": "20261225064400",
-    "arrTime": "20261225064900",
+    "depTime": "20261226064400",
+    "arrTime": "20261226064900",
     "charge": "7500",
     "grade": "KTX",
     "trainNo": "00505"
    },
    {
-    "depTime": "20261225070500",
-    "arrTime": "20261225071000",
-    "charge": "7500",
-    "grade": "KTX-산천",
-    "trainNo": "00453"
-   },
-   {
-    "depTime": "20261225070500",
-    "arrTime": "20261225071000",
+    "depTime": "20261226070500",
+    "arrTime": "20261226071000",
     "charge": "7500",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00541"
    },
    {
-    "depTime": "20261225073900",
-    "arrTime": "20261225074400",
+    "depTime": "20261226070500",
+    "arrTime": "20261226071000",
+    "charge": "7500",
+    "grade": "KTX-산천",
+    "trainNo": "00453"
+   },
+   {
+    "depTime": "20261226073900",
+    "arrTime": "20261226074400",
     "charge": "7500",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00409"
    },
    {
-    "depTime": "20261225073900",
-    "arrTime": "20261225074400",
+    "depTime": "20261226073900",
+    "arrTime": "20261226074400",
     "charge": "7500",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00561"
    },
    {
-    "depTime": "20261225121900",
-    "arrTime": "20261225122600",
+    "depTime": "20261226121900",
+    "arrTime": "20261226122600",
     "charge": "7500",
     "grade": "KTX",
     "trainNo": "00513"
    },
    {
-    "depTime": "20261225162900",
-    "arrTime": "20261225163400",
+    "depTime": "20261226162900",
+    "arrTime": "20261226163400",
     "charge": "7500",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00521"
    },
    {
-    "depTime": "20261225162900",
-    "arrTime": "20261225163400",
+    "depTime": "20261226162900",
+    "arrTime": "20261226163400",
     "charge": "7500",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00431"
    },
    {
-    "depTime": "20261225183600",
-    "arrTime": "20261225184300",
+    "depTime": "20261226183600",
+    "arrTime": "20261226184300",
     "charge": "7500",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00525"
    },
    {
-    "depTime": "20261225192900",
-    "arrTime": "20261225193500",
+    "depTime": "20261226192900",
+    "arrTime": "20261226193500",
     "charge": "7500",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00437"
    }
   ],
-  "fetchedAt": "2026-12-24"
+  "fetchedAt": "2026-12-25"
  },
  {
   "depTerminalId": "NAT010000",
@@ -283,252 +283,266 @@
   "arrTerminalNm": "영등포",
   "trips": [
    {
-    "depTime": "20261225055400",
-    "arrTime": "20261225060400",
+    "depTime": "20261226055400",
+    "arrTime": "20261226060400",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01001"
    },
    {
-    "depTime": "20261225061200",
-    "arrTime": "20261225062100",
+    "depTime": "20261226061200",
+    "arrTime": "20261226062100",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01003"
    },
    {
-    "depTime": "20261225063700",
-    "arrTime": "20261225064600",
+    "depTime": "20261226063700",
+    "arrTime": "20261226064600",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01151"
    },
    {
-    "depTime": "20261225064800",
-    "arrTime": "20261225065800",
+    "depTime": "20261226064800",
+    "arrTime": "20261226065800",
     "charge": "7500",
     "grade": "KTX",
     "trainNo": "00171"
    },
    {
-    "depTime": "20261225070200",
-    "arrTime": "20261225071100",
+    "depTime": "20261226070200",
+    "arrTime": "20261226071100",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01005"
    },
    {
-    "depTime": "20261225071500",
-    "arrTime": "20261225072600",
+    "depTime": "20261226071200",
+    "arrTime": "20261226072200",
+    "charge": "0",
+    "grade": "무궁화호",
+    "trainNo": "04755"
+   },
+   {
+    "depTime": "20261226071500",
+    "arrTime": "20261226072600",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01153"
    },
    {
-    "depTime": "20261225075400",
-    "arrTime": "20261225080400",
+    "depTime": "20261226075400",
+    "arrTime": "20261226080400",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01155"
    },
    {
-    "depTime": "20261225080400",
-    "arrTime": "20261225081400",
+    "depTime": "20261226080400",
+    "arrTime": "20261226081400",
     "charge": "4800",
     "grade": "새마을호",
     "trainNo": "02521"
    },
    {
-    "depTime": "20261225081200",
-    "arrTime": "20261225082100",
+    "depTime": "20261226081200",
+    "arrTime": "20261226082100",
     "charge": "7500",
     "grade": "KTX",
     "trainNo": "00121"
    },
    {
-    "depTime": "20261225084900",
-    "arrTime": "20261225085800",
+    "depTime": "20261226084900",
+    "arrTime": "20261226085800",
     "charge": "4800",
     "grade": "ITX-마음",
     "trainNo": "01007"
    },
    {
-    "depTime": "20261225101200",
-    "arrTime": "20261225102100",
+    "depTime": "20261226101200",
+    "arrTime": "20261226102100",
     "charge": "7500",
     "grade": "KTX",
     "trainNo": "00123"
    },
    {
-    "depTime": "20261225102300",
-    "arrTime": "20261225103200",
+    "depTime": "20261226102300",
+    "arrTime": "20261226103200",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01009"
    },
    {
-    "depTime": "20261225104800",
-    "arrTime": "20261225105700",
+    "depTime": "20261226104800",
+    "arrTime": "20261226105700",
     "charge": "4800",
     "grade": "ITX-마음",
     "trainNo": "01011"
    },
    {
-    "depTime": "20261225112000",
-    "arrTime": "20261225112900",
+    "depTime": "20261226112000",
+    "arrTime": "20261226112900",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01101"
    },
    {
-    "depTime": "20261225120200",
-    "arrTime": "20261225121100",
+    "depTime": "20261226113100",
+    "arrTime": "20261226114000",
+    "charge": "7500",
+    "grade": "KTX",
+    "trainNo": "00173"
+   },
+   {
+    "depTime": "20261226120200",
+    "arrTime": "20261226121100",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01013"
    },
    {
-    "depTime": "20261225122200",
-    "arrTime": "20261225123100",
+    "depTime": "20261226122200",
+    "arrTime": "20261226123100",
     "charge": "4800",
     "grade": "ITX-마음",
     "trainNo": "01015"
    },
    {
-    "depTime": "20261225130200",
-    "arrTime": "20261225131200",
+    "depTime": "20261226130200",
+    "arrTime": "20261226131200",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01157"
    },
    {
-    "depTime": "20261225135300",
-    "arrTime": "20261225140200",
+    "depTime": "20261226135300",
+    "arrTime": "20261226140200",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01017"
    },
    {
-    "depTime": "20261225140200",
-    "arrTime": "20261225141200",
+    "depTime": "20261226140200",
+    "arrTime": "20261226141200",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01159"
    },
    {
-    "depTime": "20261225144900",
-    "arrTime": "20261225145800",
+    "depTime": "20261226144900",
+    "arrTime": "20261226145800",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01161"
    },
    {
-    "depTime": "20261225151900",
-    "arrTime": "20261225152900",
+    "depTime": "20261226151900",
+    "arrTime": "20261226152900",
     "charge": "7500",
     "grade": "KTX",
     "trainNo": "00175"
    },
    {
-    "depTime": "20261225153900",
-    "arrTime": "20261225154800",
+    "depTime": "20261226153900",
+    "arrTime": "20261226154800",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01019"
    },
    {
-    "depTime": "20261225160200",
-    "arrTime": "20261225161200",
+    "depTime": "20261226160200",
+    "arrTime": "20261226161200",
     "charge": "7500",
     "grade": "KTX",
     "trainNo": "00125"
    },
    {
-    "depTime": "20261225165000",
-    "arrTime": "20261225165900",
+    "depTime": "20261226165000",
+    "arrTime": "20261226165900",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01021"
    },
    {
-    "depTime": "20261225165500",
-    "arrTime": "20261225170400",
+    "depTime": "20261226165500",
+    "arrTime": "20261226170400",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01023"
    },
    {
-    "depTime": "20261225170200",
-    "arrTime": "20261225171100",
+    "depTime": "20261226170200",
+    "arrTime": "20261226171100",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01171"
    },
    {
-    "depTime": "20261225172900",
-    "arrTime": "20261225173900",
+    "depTime": "20261226172900",
+    "arrTime": "20261226173900",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01163"
    },
    {
-    "depTime": "20261225175400",
-    "arrTime": "20261225180400",
+    "depTime": "20261226175400",
+    "arrTime": "20261226180400",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01181"
    },
    {
-    "depTime": "20261225185300",
-    "arrTime": "20261225190300",
+    "depTime": "20261226185300",
+    "arrTime": "20261226190300",
     "charge": "7500",
     "grade": "KTX",
     "trainNo": "00127"
    },
    {
-    "depTime": "20261225192500",
-    "arrTime": "20261225193400",
+    "depTime": "20261226192500",
+    "arrTime": "20261226193400",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01111"
    },
    {
-    "depTime": "20261225193100",
-    "arrTime": "20261225194100",
+    "depTime": "20261226193100",
+    "arrTime": "20261226194100",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01121"
    },
    {
-    "depTime": "20261225194800",
-    "arrTime": "20261225195700",
+    "depTime": "20261226194800",
+    "arrTime": "20261226195700",
     "charge": "7500",
     "grade": "KTX",
     "trainNo": "00177"
    },
    {
-    "depTime": "20261225200900",
-    "arrTime": "20261225201900",
+    "depTime": "20261226200900",
+    "arrTime": "20261226201900",
     "charge": "4800",
     "grade": "ITX-새마을",
     "trainNo": "01025"
    },
    {
-    "depTime": "20261225201800",
-    "arrTime": "20261225202700",
+    "depTime": "20261226201800",
+    "arrTime": "20261226202700",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01175"
    },
    {
-    "depTime": "20261225222400",
-    "arrTime": "20261225223400",
+    "depTime": "20261226222400",
+    "arrTime": "20261226223400",
     "charge": "2600",
     "grade": "무궁화호",
     "trainNo": "01177"
    }
   ],
-  "fetchedAt": "2026-12-24"
+  "fetchedAt": "2026-12-25"
  },
  {
   "depTerminalId": "NAT010000",
@@ -537,616 +551,630 @@
   "arrTerminalNm": "부산",
   "trips": [
    {
-    "depTime": "20261225051300",
-    "arrTime": "20261225075000",
+    "depTime": "20261226051300",
+    "arrTime": "20261226075000",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00001"
    },
    {
-    "depTime": "20261225052700",
-    "arrTime": "20261225081600",
+    "depTime": "20261226052700",
+    "arrTime": "20261226081600",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00003"
    },
    {
-    "depTime": "20261225055400",
-    "arrTime": "20261225110900",
+    "depTime": "20261226055400",
+    "arrTime": "20261226110900",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01001"
    },
    {
-    "depTime": "20261225055800",
-    "arrTime": "20261225084300",
+    "depTime": "20261226055800",
+    "arrTime": "20261226084300",
     "charge": "54000",
     "grade": "KTX",
     "trainNo": "00005"
    },
    {
-    "depTime": "20261225060300",
-    "arrTime": "20261225085100",
+    "depTime": "20261226060300",
+    "arrTime": "20261226085100",
     "charge": "54400",
     "grade": "KTX-산천",
     "trainNo": "00141"
    },
    {
-    "depTime": "20261225061200",
-    "arrTime": "20261225112800",
+    "depTime": "20261226061200",
+    "arrTime": "20261226112800",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01003"
    },
    {
-    "depTime": "20261225063300",
-    "arrTime": "20261225092200",
+    "depTime": "20261226063300",
+    "arrTime": "20261226092200",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00009"
    },
    {
-    "depTime": "20261225063700",
-    "arrTime": "20261225125300",
+    "depTime": "20261226063700",
+    "arrTime": "20261226125300",
     "charge": "28600",
     "grade": "무궁화호",
     "trainNo": "01151"
    },
    {
-    "depTime": "20261225064800",
-    "arrTime": "20261225101500",
+    "depTime": "20261226064800",
+    "arrTime": "20261226101500",
     "charge": "48000",
     "grade": "KTX",
     "trainNo": "00171"
    },
    {
-    "depTime": "20261225065700",
-    "arrTime": "20261225093900",
+    "depTime": "20261226065700",
+    "arrTime": "20261226093900",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00011"
    },
    {
-    "depTime": "20261225070200",
-    "arrTime": "20261225114700",
+    "depTime": "20261226070200",
+    "arrTime": "20261226114700",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01005"
    },
    {
-    "depTime": "20261225071500",
-    "arrTime": "20261225130400",
+    "depTime": "20261226071500",
+    "arrTime": "20261226130400",
     "charge": "28600",
     "grade": "무궁화호",
     "trainNo": "01153"
    },
    {
-    "depTime": "20261225072700",
-    "arrTime": "20261225100300",
+    "depTime": "20261226072700",
+    "arrTime": "20261226100300",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00013"
    },
    {
-    "depTime": "20261225075000",
-    "arrTime": "20261225102600",
+    "depTime": "20261226075000",
+    "arrTime": "20261226102600",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00015"
    },
    {
-    "depTime": "20261225075400",
-    "arrTime": "20261225134300",
+    "depTime": "20261226075400",
+    "arrTime": "20261226134300",
     "charge": "28600",
     "grade": "무궁화호",
     "trainNo": "01155"
    },
    {
-    "depTime": "20261225075800",
-    "arrTime": "20261225104600",
+    "depTime": "20261226075800",
+    "arrTime": "20261226104600",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00017"
    },
    {
-    "depTime": "20261225081200",
-    "arrTime": "20261225113300",
+    "depTime": "20261226081200",
+    "arrTime": "20261226113300",
     "charge": "48000",
     "grade": "KTX",
     "trainNo": "00121"
    },
    {
-    "depTime": "20261225083500",
-    "arrTime": "20261225110400",
+    "depTime": "20261226083500",
+    "arrTime": "20261226110400",
     "charge": "54400",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00019"
    },
    {
-    "depTime": "20261225084900",
-    "arrTime": "20261225133800",
+    "depTime": "20261226084900",
+    "arrTime": "20261226133800",
     "charge": "42600",
     "grade": "ITX-마음",
     "trainNo": "01007"
    },
    {
-    "depTime": "20261225085800",
-    "arrTime": "20261225111600",
+    "depTime": "20261226085800",
+    "arrTime": "20261226111600",
+    "charge": "54400",
+    "grade": "KTX-청룡",
+    "trainNo": "09021"
+   },
+   {
+    "depTime": "20261226085800",
+    "arrTime": "20261226111600",
     "charge": "54400",
     "grade": "KTX-청룡",
     "trainNo": "00021"
    },
    {
-    "depTime": "20261225092800",
-    "arrTime": "20261225123500",
+    "depTime": "20261226092800",
+    "arrTime": "20261226123500",
     "charge": "49300",
     "grade": "KTX",
     "trainNo": "00103"
    },
    {
-    "depTime": "20261225093300",
-    "arrTime": "20261225122400",
+    "depTime": "20261226093300",
+    "arrTime": "20261226122400",
     "charge": "54000",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00023"
    },
    {
-    "depTime": "20261225095800",
-    "arrTime": "20261225124600",
+    "depTime": "20261226095800",
+    "arrTime": "20261226124600",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00025"
    },
    {
-    "depTime": "20261225101200",
-    "arrTime": "20261225133500",
+    "depTime": "20261226101200",
+    "arrTime": "20261226133500",
     "charge": "48000",
     "grade": "KTX",
     "trainNo": "00123"
    },
    {
-    "depTime": "20261225101800",
-    "arrTime": "20261225125700",
+    "depTime": "20261226101800",
+    "arrTime": "20261226125700",
     "charge": "54000",
     "grade": "KTX",
     "trainNo": "00143"
    },
    {
-    "depTime": "20261225102300",
-    "arrTime": "20261225152100",
+    "depTime": "20261226102300",
+    "arrTime": "20261226152100",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01009"
    },
    {
-    "depTime": "20261225102800",
-    "arrTime": "20261225131400",
+    "depTime": "20261226102800",
+    "arrTime": "20261226131400",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00027"
    },
    {
-    "depTime": "20261225104800",
-    "arrTime": "20261225153100",
+    "depTime": "20261226104800",
+    "arrTime": "20261226153100",
     "charge": "42600",
     "grade": "ITX-마음",
     "trainNo": "01011"
    },
    {
-    "depTime": "20261225105800",
-    "arrTime": "20261225134200",
+    "depTime": "20261226105800",
+    "arrTime": "20261226134200",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00029"
    },
    {
-    "depTime": "20261225112000",
-    "arrTime": "20261225161100",
+    "depTime": "20261226112000",
+    "arrTime": "20261226161100",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01101"
    },
    {
-    "depTime": "20261225115800",
-    "arrTime": "20261225144200",
+    "depTime": "20261226113100",
+    "arrTime": "20261226145000",
+    "charge": "48000",
+    "grade": "KTX",
+    "trainNo": "00173"
+   },
+   {
+    "depTime": "20261226115800",
+    "arrTime": "20261226144200",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00031"
    },
    {
-    "depTime": "20261225120200",
-    "arrTime": "20261225165400",
+    "depTime": "20261226120200",
+    "arrTime": "20261226165400",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01013"
    },
    {
-    "depTime": "20261225121600",
-    "arrTime": "20261225145800",
+    "depTime": "20261226121600",
+    "arrTime": "20261226145800",
     "charge": "54400",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00033"
    },
    {
-    "depTime": "20261225122200",
-    "arrTime": "20261225172700",
+    "depTime": "20261226122200",
+    "arrTime": "20261226172700",
     "charge": "42600",
     "grade": "ITX-마음",
     "trainNo": "01015"
    },
    {
-    "depTime": "20261225125800",
-    "arrTime": "20261225154700",
+    "depTime": "20261226125800",
+    "arrTime": "20261226154700",
     "charge": "54400",
     "grade": "KTX-산천",
     "trainNo": "00035"
    },
    {
-    "depTime": "20261225130200",
-    "arrTime": "20261225185700",
+    "depTime": "20261226130200",
+    "arrTime": "20261226185700",
     "charge": "28600",
     "grade": "무궁화호",
     "trainNo": "01157"
    },
    {
-    "depTime": "20261225131300",
-    "arrTime": "20261225163300",
+    "depTime": "20261226131300",
+    "arrTime": "20261226163300",
     "charge": "48900",
     "grade": "KTX",
     "trainNo": "00105"
    },
    {
-    "depTime": "20261225131800",
-    "arrTime": "20261225155900",
+    "depTime": "20261226131800",
+    "arrTime": "20261226155900",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00037"
    },
    {
-    "depTime": "20261225134900",
-    "arrTime": "20261225162500",
+    "depTime": "20261226134900",
+    "arrTime": "20261226162500",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00039"
    },
    {
-    "depTime": "20261225135300",
-    "arrTime": "20261225184500",
+    "depTime": "20261226135300",
+    "arrTime": "20261226184500",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01017"
    },
    {
-    "depTime": "20261225135800",
-    "arrTime": "20261225163500",
+    "depTime": "20261226135800",
+    "arrTime": "20261226163500",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00041"
    },
    {
-    "depTime": "20261225140200",
-    "arrTime": "20261225195000",
+    "depTime": "20261226140200",
+    "arrTime": "20261226195000",
     "charge": "28600",
     "grade": "무궁화호",
     "trainNo": "01159"
    },
    {
-    "depTime": "20261225141500",
-    "arrTime": "20261225164500",
+    "depTime": "20261226141500",
+    "arrTime": "20261226164500",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00145"
    },
    {
-    "depTime": "20261225141900",
-    "arrTime": "20261225165000",
+    "depTime": "20261226141900",
+    "arrTime": "20261226165000",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00043"
    },
    {
-    "depTime": "20261225142800",
-    "arrTime": "20261225171200",
+    "depTime": "20261226142800",
+    "arrTime": "20261226171200",
     "charge": "54400",
     "grade": "KTX-산천",
     "trainNo": "00045"
    },
    {
-    "depTime": "20261225144200",
-    "arrTime": "20261225172300",
+    "depTime": "20261226144200",
+    "arrTime": "20261226172300",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00147"
    },
    {
-    "depTime": "20261225144900",
-    "arrTime": "20261225200900",
+    "depTime": "20261226144900",
+    "arrTime": "20261226200900",
     "charge": "28600",
     "grade": "무궁화호",
     "trainNo": "01161"
    },
    {
-    "depTime": "20261225145800",
-    "arrTime": "20261225174700",
+    "depTime": "20261226145800",
+    "arrTime": "20261226174700",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00047"
    },
    {
-    "depTime": "20261225151900",
-    "arrTime": "20261225183800",
+    "depTime": "20261226151900",
+    "arrTime": "20261226183800",
     "charge": "48000",
     "grade": "KTX",
     "trainNo": "00175"
    },
    {
-    "depTime": "20261225152300",
-    "arrTime": "20261225175300",
+    "depTime": "20261226152300",
+    "arrTime": "20261226175300",
     "charge": "54400",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00149"
    },
    {
-    "depTime": "20261225153900",
-    "arrTime": "20261225203200",
+    "depTime": "20261226153900",
+    "arrTime": "20261226203200",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01019"
    },
    {
-    "depTime": "20261225154500",
-    "arrTime": "20261225180300",
+    "depTime": "20261226154500",
+    "arrTime": "20261226180300",
     "charge": "54400",
     "grade": "KTX-청룡",
     "trainNo": "09151"
    },
    {
-    "depTime": "20261225154500",
-    "arrTime": "20261225180300",
+    "depTime": "20261226154500",
+    "arrTime": "20261226180300",
     "charge": "54400",
     "grade": "KTX-청룡",
     "trainNo": "00151"
    },
    {
-    "depTime": "20261225155000",
-    "arrTime": "20261225182000",
+    "depTime": "20261226155000",
+    "arrTime": "20261226182000",
     "charge": "54400",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00051"
    },
    {
-    "depTime": "20261225160200",
-    "arrTime": "20261225192300",
+    "depTime": "20261226160200",
+    "arrTime": "20261226192300",
     "charge": "48000",
     "grade": "KTX",
     "trainNo": "00125"
    },
    {
-    "depTime": "20261225163300",
-    "arrTime": "20261225190500",
+    "depTime": "20261226163300",
+    "arrTime": "20261226190500",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00053"
    },
    {
-    "depTime": "20261225164700",
-    "arrTime": "20261225191800",
+    "depTime": "20261226164700",
+    "arrTime": "20261226191800",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00055"
    },
    {
-    "depTime": "20261225165000",
-    "arrTime": "20261225212400",
+    "depTime": "20261226165000",
+    "arrTime": "20261226212400",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01021"
    },
    {
-    "depTime": "20261225165500",
-    "arrTime": "20261225221100",
+    "depTime": "20261226165500",
+    "arrTime": "20261226221100",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01023"
    },
    {
-    "depTime": "20261225165900",
-    "arrTime": "20261225194700",
+    "depTime": "20261226165900",
+    "arrTime": "20261226194700",
     "charge": "54400",
     "grade": "KTX-산천",
     "trainNo": "00161"
    },
    {
-    "depTime": "20261225171300",
-    "arrTime": "20261225201500",
+    "depTime": "20261226171300",
+    "arrTime": "20261226201500",
     "charge": "49300",
     "grade": "KTX",
     "trainNo": "00107"
    },
    {
-    "depTime": "20261225172300",
-    "arrTime": "20261225201100",
+    "depTime": "20261226172300",
+    "arrTime": "20261226201100",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00059"
    },
    {
-    "depTime": "20261225172900",
-    "arrTime": "20261225231300",
+    "depTime": "20261226172900",
+    "arrTime": "20261226231300",
     "charge": "28600",
     "grade": "무궁화호",
     "trainNo": "01163"
    },
    {
-    "depTime": "20261225175800",
-    "arrTime": "20261225203500",
+    "depTime": "20261226175800",
+    "arrTime": "20261226203500",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00061"
    },
    {
-    "depTime": "20261225181300",
-    "arrTime": "20261225205500",
+    "depTime": "20261226181300",
+    "arrTime": "20261226205500",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00063"
    },
    {
-    "depTime": "20261225182400",
-    "arrTime": "20261225211400",
+    "depTime": "20261226182400",
+    "arrTime": "20261226211400",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00065"
    },
    {
-    "depTime": "20261225184100",
-    "arrTime": "20261225220600",
+    "depTime": "20261226184100",
+    "arrTime": "20261226220600",
     "charge": "48900",
     "grade": "KTX",
     "trainNo": "00109"
    },
    {
-    "depTime": "20261225185300",
-    "arrTime": "20261225221400",
+    "depTime": "20261226185300",
+    "arrTime": "20261226221400",
     "charge": "48000",
     "grade": "KTX",
     "trainNo": "00127"
    },
    {
-    "depTime": "20261225185800",
-    "arrTime": "20261225213800",
+    "depTime": "20261226185800",
+    "arrTime": "20261226213800",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00153"
    },
    {
-    "depTime": "20261225192000",
-    "arrTime": "20261225215600",
+    "depTime": "20261226192000",
+    "arrTime": "20261226215600",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00067"
    },
    {
-    "depTime": "20261225193500",
-    "arrTime": "20261225221000",
-    "charge": "54400",
-    "grade": "KTX-산천",
-    "trainNo": "09069"
-   },
-   {
-    "depTime": "20261225193500",
-    "arrTime": "20261225221000",
+    "depTime": "20261226193500",
+    "arrTime": "20261226221000",
     "charge": "54400",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00069"
    },
    {
-    "depTime": "20261225194400",
-    "arrTime": "20261225225000",
+    "depTime": "20261226193500",
+    "arrTime": "20261226221000",
+    "charge": "54400",
+    "grade": "KTX-산천",
+    "trainNo": "09069"
+   },
+   {
+    "depTime": "20261226194400",
+    "arrTime": "20261226225000",
     "charge": "49300",
     "grade": "KTX",
     "trainNo": "00181"
    },
    {
-    "depTime": "20261225194800",
-    "arrTime": "20261225230900",
+    "depTime": "20261226194800",
+    "arrTime": "20261226230900",
     "charge": "48000",
     "grade": "KTX",
     "trainNo": "00177"
    },
    {
-    "depTime": "20261225195400",
-    "arrTime": "20261225222900",
+    "depTime": "20261226195400",
+    "arrTime": "20261226222900",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00155"
    },
    {
-    "depTime": "20261225195800",
-    "arrTime": "20261225223800",
+    "depTime": "20261226195800",
+    "arrTime": "20261226223800",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00071"
    },
    {
-    "depTime": "20261225200900",
-    "arrTime": "20261226005700",
+    "depTime": "20261226200900",
+    "arrTime": "20261227005700",
     "charge": "42600",
     "grade": "ITX-새마을",
     "trainNo": "01025"
    },
    {
-    "depTime": "20261225201300",
-    "arrTime": "20261225224200",
+    "depTime": "20261226201300",
+    "arrTime": "20261226224200",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00157"
    },
    {
-    "depTime": "20261225202800",
-    "arrTime": "20261225230100",
+    "depTime": "20261226202800",
+    "arrTime": "20261226230100",
     "charge": "54000",
     "grade": "KTX",
     "trainNo": "00073"
    },
    {
-    "depTime": "20261225204900",
-    "arrTime": "20261226000300",
+    "depTime": "20261226204900",
+    "arrTime": "20261227000300",
     "charge": "48900",
     "grade": "KTX",
     "trainNo": "00183"
    },
    {
-    "depTime": "20261225205800",
-    "arrTime": "20261225234600",
+    "depTime": "20261226205800",
+    "arrTime": "20261226234600",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00075"
    },
    {
-    "depTime": "20261225212800",
-    "arrTime": "20261226000500",
+    "depTime": "20261226212800",
+    "arrTime": "20261227000500",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00077"
    },
    {
-    "depTime": "20261225213300",
-    "arrTime": "20261226001300",
+    "depTime": "20261226213300",
+    "arrTime": "20261227001300",
     "charge": "54400",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00079"
    },
    {
-    "depTime": "20261225213800",
-    "arrTime": "20261226004800",
+    "depTime": "20261226213800",
+    "arrTime": "20261227004800",
     "charge": "48900",
     "grade": "KTX",
     "trainNo": "00113"
    },
    {
-    "depTime": "20261225215800",
-    "arrTime": "20261226004300",
+    "depTime": "20261226215800",
+    "arrTime": "20261227004300",
     "charge": "54000",
     "grade": "KTX",
     "trainNo": "00081"
    },
    {
-    "depTime": "20261225222800",
-    "arrTime": "20261226010400",
+    "depTime": "20261226222800",
+    "arrTime": "20261227010400",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00083"
    },
    {
-    "depTime": "20261225224900",
-    "arrTime": "20261226011200",
+    "depTime": "20261226224900",
+    "arrTime": "20261227011200",
     "charge": "54400",
     "grade": "KTX",
     "trainNo": "00159"
    }
   ],
-  "fetchedAt": "2026-12-24"
+  "fetchedAt": "2026-12-25"
  },
  {
   "depTerminalId": "NAT010000",
@@ -1155,784 +1183,896 @@
   "arrTerminalNm": "동대구",
   "trips": [
    {
-    "depTime": "20261224050300",
-    "arrTime": "20261224064600",
+    "depTime": "20261226050300",
+    "arrTime": "20261226064600",
     "charge": "39000",
     "grade": "KTX-산천",
     "trainNo": "00201"
    },
    {
-    "depTime": "20261224050300",
-    "arrTime": "20261224064600",
+    "depTime": "20261226050300",
+    "arrTime": "20261226064600",
     "charge": "39000",
     "grade": "KTX-산천",
     "trainNo": "00251"
    },
    {
-    "depTime": "20261224051300",
-    "arrTime": "20261224065600",
+    "depTime": "20261226051300",
+    "arrTime": "20261226065600",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00001"
    },
    {
-    "depTime": "20261224052700",
-    "arrTime": "20261224072200",
+    "depTime": "20261226052700",
+    "arrTime": "20261226072200",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00003"
    },
    {
-    "depTime": "20261224053800",
-    "arrTime": "20261224073100",
+    "depTime": "20261226053800",
+    "arrTime": "20261226073100",
     "charge": "39000",
     "grade": "KTX-산천",
     "trainNo": "00253"
    },
    {
-    "depTime": "20261224053800",
-    "arrTime": "20261224073100",
+    "depTime": "20261226053800",
+    "arrTime": "20261226073100",
     "charge": "39000",
     "grade": "KTX-산천",
     "trainNo": "00203"
    },
    {
-    "depTime": "20261224055400",
-    "arrTime": "20261224094000",
+    "depTime": "20261226055400",
+    "arrTime": "20261226094000",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01001"
    },
    {
-    "depTime": "20261224055800",
-    "arrTime": "20261224075400",
+    "depTime": "20261226055800",
+    "arrTime": "20261226075400",
     "charge": "38600",
     "grade": "KTX",
     "trainNo": "00005"
    },
    {
-    "depTime": "20261224060300",
-    "arrTime": "20261224080200",
+    "depTime": "20261226060300",
+    "arrTime": "20261226080200",
     "charge": "39000",
-    "grade": "KTX",
-    "trainNo": "00007"
+    "grade": "KTX-산천(A-type)",
+    "trainNo": "00231"
    },
    {
-    "depTime": "20261224061200",
-    "arrTime": "20261224101300",
+    "depTime": "20261226060300",
+    "arrTime": "20261226080200",
+    "charge": "39000",
+    "grade": "KTX-산천",
+    "trainNo": "00141"
+   },
+   {
+    "depTime": "20261226061200",
+    "arrTime": "20261226101300",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01003"
    },
    {
-    "depTime": "20261224063300",
-    "arrTime": "20261224082700",
+    "depTime": "20261226063300",
+    "arrTime": "20261226082700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00009"
    },
    {
-    "depTime": "20261224063700",
-    "arrTime": "20261224110500",
+    "depTime": "20261226063700",
+    "arrTime": "20261226110500",
     "charge": "21100",
     "grade": "무궁화호",
     "trainNo": "01151"
    },
    {
-    "depTime": "20261224064300",
-    "arrTime": "20261224083200",
+    "depTime": "20261226064300",
+    "arrTime": "20261226083200",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00255"
    },
    {
-    "depTime": "20261224065700",
-    "arrTime": "20261224085100",
+    "depTime": "20261226064800",
+    "arrTime": "20261226092700",
+    "charge": "32600",
+    "grade": "KTX",
+    "trainNo": "00171"
+   },
+   {
+    "depTime": "20261226065700",
+    "arrTime": "20261226085100",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00011"
    },
    {
-    "depTime": "20261224070200",
-    "arrTime": "20261224103300",
+    "depTime": "20261226070200",
+    "arrTime": "20261226103300",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01005"
    },
    {
-    "depTime": "20261224071500",
-    "arrTime": "20261224112400",
+    "depTime": "20261226071500",
+    "arrTime": "20261226112400",
     "charge": "21100",
     "grade": "무궁화호",
     "trainNo": "01153"
    },
    {
-    "depTime": "20261224072700",
-    "arrTime": "20261224092000",
+    "depTime": "20261226072700",
+    "arrTime": "20261226092000",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00013"
    },
    {
-    "depTime": "20261224075000",
-    "arrTime": "20261224093100",
+    "depTime": "20261226075000",
+    "arrTime": "20261226093100",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00015"
    },
    {
-    "depTime": "20261224075400",
-    "arrTime": "20261224120900",
+    "depTime": "20261226075400",
+    "arrTime": "20261226120900",
     "charge": "21100",
     "grade": "무궁화호",
     "trainNo": "01155"
    },
    {
-    "depTime": "20261224075800",
-    "arrTime": "20261224095200",
+    "depTime": "20261226075800",
+    "arrTime": "20261226095200",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00017"
    },
    {
-    "depTime": "20261224080800",
-    "arrTime": "20261224100200",
+    "depTime": "20261226080800",
+    "arrTime": "20261226100200",
     "charge": "39000",
-    "grade": "KTX-산천(A-type)",
-    "trainNo": "00101"
+    "grade": "KTX-산천",
+    "trainNo": "00233"
    },
    {
-    "depTime": "20261224080800",
-    "arrTime": "20261224100200",
+    "depTime": "20261226080800",
+    "arrTime": "20261226100200",
     "charge": "39000",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00257"
    },
    {
-    "depTime": "20261224081200",
-    "arrTime": "20261224103900",
+    "depTime": "20261226081200",
+    "arrTime": "20261226103900",
     "charge": "32600",
     "grade": "KTX",
     "trainNo": "00121"
    },
    {
-    "depTime": "20261224082300",
-    "arrTime": "20261224101900",
+    "depTime": "20261226082300",
+    "arrTime": "20261226101900",
     "charge": "38600",
     "grade": "KTX",
     "trainNo": "00205"
    },
    {
-    "depTime": "20261224083500",
-    "arrTime": "20261224101800",
-    "charge": "39000",
-    "grade": "KTX-산천(A-type)",
-    "trainNo": "00019"
-   },
-   {
-    "depTime": "20261224083500",
-    "arrTime": "20261224101800",
+    "depTime": "20261226083500",
+    "arrTime": "20261226101800",
     "charge": "39000",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00259"
    },
    {
-    "depTime": "20261224084900",
-    "arrTime": "20261224122300",
+    "depTime": "20261226083500",
+    "arrTime": "20261226101800",
+    "charge": "39000",
+    "grade": "KTX-산천(A-type)",
+    "trainNo": "00019"
+   },
+   {
+    "depTime": "20261226084900",
+    "arrTime": "20261226122300",
     "charge": "31400",
     "grade": "ITX-마음",
     "trainNo": "01007"
    },
    {
-    "depTime": "20261224085800",
-    "arrTime": "20261224103400",
+    "depTime": "20261226085800",
+    "arrTime": "20261226103400",
+    "charge": "39000",
+    "grade": "KTX-청룡",
+    "trainNo": "09021"
+   },
+   {
+    "depTime": "20261226085800",
+    "arrTime": "20261226103400",
     "charge": "39000",
     "grade": "KTX-청룡",
     "trainNo": "00021"
    },
    {
-    "depTime": "20261224090400",
-    "arrTime": "20261224105800",
+    "depTime": "20261226090400",
+    "arrTime": "20261226105800",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00207"
    },
    {
-    "depTime": "20261224092300",
-    "arrTime": "20261224111100",
+    "depTime": "20261226092300",
+    "arrTime": "20261226111100",
     "charge": "39000",
-    "grade": "KTX-산천",
-    "trainNo": "00261"
+    "grade": "KTX-산천(A-type)",
+    "trainNo": "00291"
    },
    {
-    "depTime": "20261224092800",
-    "arrTime": "20261224111700",
+    "depTime": "20261226092800",
+    "arrTime": "20261226111700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00103"
    },
    {
-    "depTime": "20261224093300",
-    "arrTime": "20261224113000",
+    "depTime": "20261226093300",
+    "arrTime": "20261226113000",
     "charge": "38600",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00023"
    },
    {
-    "depTime": "20261224093300",
-    "arrTime": "20261224113000",
+    "depTime": "20261226093300",
+    "arrTime": "20261226113000",
     "charge": "38600",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00209"
    },
    {
-    "depTime": "20261224095800",
-    "arrTime": "20261224115200",
+    "depTime": "20261226095800",
+    "arrTime": "20261226115200",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00025"
    },
    {
-    "depTime": "20261224100700",
-    "arrTime": "20261224120100",
+    "depTime": "20261226100700",
+    "arrTime": "20261226120100",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00211"
    },
    {
-    "depTime": "20261224101200",
-    "arrTime": "20261224124100",
+    "depTime": "20261226101200",
+    "arrTime": "20261226124100",
     "charge": "32600",
     "grade": "KTX",
     "trainNo": "00123"
    },
    {
-    "depTime": "20261224101800",
-    "arrTime": "20261224121400",
+    "depTime": "20261226101800",
+    "arrTime": "20261226121400",
     "charge": "38600",
     "grade": "KTX",
-    "trainNo": "04003"
+    "trainNo": "00143"
    },
    {
-    "depTime": "20261224102300",
-    "arrTime": "20261224140500",
+    "depTime": "20261226102300",
+    "arrTime": "20261226140500",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01009"
    },
    {
-    "depTime": "20261224102800",
-    "arrTime": "20261224122600",
+    "depTime": "20261226102800",
+    "arrTime": "20261226122600",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00027"
    },
    {
-    "depTime": "20261224104300",
-    "arrTime": "20261224123600",
-    "charge": "39000",
-    "grade": "KTX-산천(A-type)",
-    "trainNo": "00213"
-   },
-   {
-    "depTime": "20261224104300",
-    "arrTime": "20261224123600",
+    "depTime": "20261226104300",
+    "arrTime": "20261226123600",
     "charge": "39000",
     "grade": "KTX-산천",
     "trainNo": "00263"
    },
    {
-    "depTime": "20261224104800",
-    "arrTime": "20261224142100",
+    "depTime": "20261226104300",
+    "arrTime": "20261226123600",
+    "charge": "39000",
+    "grade": "KTX-산천(A-type)",
+    "trainNo": "00213"
+   },
+   {
+    "depTime": "20261226104800",
+    "arrTime": "20261226142100",
     "charge": "31400",
     "grade": "ITX-마음",
     "trainNo": "01011"
    },
    {
-    "depTime": "20261224105800",
-    "arrTime": "20261224124700",
+    "depTime": "20261226105800",
+    "arrTime": "20261226124700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00029"
    },
    {
-    "depTime": "20261224115800",
-    "arrTime": "20261224134700",
+    "depTime": "20261226112000",
+    "arrTime": "20261226145100",
+    "charge": "31400",
+    "grade": "ITX-새마을",
+    "trainNo": "01101"
+   },
+   {
+    "depTime": "20261226113100",
+    "arrTime": "20261226140300",
+    "charge": "32600",
+    "grade": "KTX",
+    "trainNo": "00173"
+   },
+   {
+    "depTime": "20261226115800",
+    "arrTime": "20261226134700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00031"
    },
    {
-    "depTime": "20261224120200",
-    "arrTime": "20261224153700",
+    "depTime": "20261226120200",
+    "arrTime": "20261226153700",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01013"
    },
    {
-    "depTime": "20261224121100",
-    "arrTime": "20261224155200",
-    "charge": "31400",
-    "grade": "ITX-새마을",
-    "trainNo": "04211"
-   },
-   {
-    "depTime": "20261224121600",
-    "arrTime": "20261224141000",
+    "depTime": "20261226121600",
+    "arrTime": "20261226141000",
     "charge": "39000",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00033"
    },
    {
-    "depTime": "20261224121600",
-    "arrTime": "20261224141000",
+    "depTime": "20261226121600",
+    "arrTime": "20261226141000",
     "charge": "39000",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00215"
    },
    {
-    "depTime": "20261224122200",
-    "arrTime": "20261224160500",
+    "depTime": "20261226122200",
+    "arrTime": "20261226160500",
     "charge": "31400",
     "grade": "ITX-마음",
     "trainNo": "01015"
    },
    {
-    "depTime": "20261224123900",
-    "arrTime": "20261224142200",
+    "depTime": "20261226123900",
+    "arrTime": "20261226142200",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00265"
    },
    {
-    "depTime": "20261224125800",
-    "arrTime": "20261224145300",
-    "charge": "39000",
-    "grade": "KTX-산천",
-    "trainNo": "00035"
-   },
-   {
-    "depTime": "20261224125800",
-    "arrTime": "20261224145300",
+    "depTime": "20261226125800",
+    "arrTime": "20261226145300",
     "charge": "39000",
     "grade": "KTX-산천",
     "trainNo": "00267"
    },
    {
-    "depTime": "20261224130200",
-    "arrTime": "20261224171700",
+    "depTime": "20261226125800",
+    "arrTime": "20261226145300",
+    "charge": "39000",
+    "grade": "KTX-산천",
+    "trainNo": "00035"
+   },
+   {
+    "depTime": "20261226130200",
+    "arrTime": "20261226171700",
     "charge": "21100",
     "grade": "무궁화호",
     "trainNo": "01157"
    },
    {
-    "depTime": "20261224131300",
-    "arrTime": "20261224151500",
+    "depTime": "20261226131300",
+    "arrTime": "20261226151500",
     "charge": "38600",
     "grade": "KTX",
     "trainNo": "00105"
    },
    {
-    "depTime": "20261224131800",
-    "arrTime": "20261224151100",
+    "depTime": "20261226131800",
+    "arrTime": "20261226151100",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00037"
    },
    {
-    "depTime": "20261224133800",
-    "arrTime": "20261224152900",
+    "depTime": "20261226133800",
+    "arrTime": "20261226152900",
     "charge": "38600",
     "grade": "KTX",
     "trainNo": "00217"
    },
    {
-    "depTime": "20261224134900",
-    "arrTime": "20261224153700",
+    "depTime": "20261226134900",
+    "arrTime": "20261226153700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00039"
    },
    {
-    "depTime": "20261224135300",
-    "arrTime": "20261224172900",
+    "depTime": "20261226135300",
+    "arrTime": "20261226172900",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01017"
    },
    {
-    "depTime": "20261224135800",
-    "arrTime": "20261224154700",
+    "depTime": "20261226135800",
+    "arrTime": "20261226154700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00041"
    },
    {
-    "depTime": "20261224140200",
-    "arrTime": "20261224180400",
+    "depTime": "20261226140200",
+    "arrTime": "20261226180400",
     "charge": "21100",
     "grade": "무궁화호",
     "trainNo": "01159"
    },
    {
-    "depTime": "20261224141900",
-    "arrTime": "20261224160700",
+    "depTime": "20261226141500",
+    "arrTime": "20261226160200",
+    "charge": "39000",
+    "grade": "KTX",
+    "trainNo": "00145"
+   },
+   {
+    "depTime": "20261226141900",
+    "arrTime": "20261226160700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00043"
    },
    {
-    "depTime": "20261224142800",
-    "arrTime": "20261224161600",
-    "charge": "39000",
-    "grade": "KTX-산천(B-type)",
-    "trainNo": "09045"
-   },
-   {
-    "depTime": "20261224142800",
-    "arrTime": "20261224161600",
+    "depTime": "20261226142800",
+    "arrTime": "20261226161600",
     "charge": "39000",
     "grade": "KTX-산천",
     "trainNo": "00045"
    },
    {
-    "depTime": "20261224143300",
-    "arrTime": "20261224163000",
+    "depTime": "20261226142800",
+    "arrTime": "20261226161600",
+    "charge": "39000",
+    "grade": "KTX-산천",
+    "trainNo": "00235"
+   },
+   {
+    "depTime": "20261226143300",
+    "arrTime": "20261226163000",
     "charge": "38600",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00269"
    },
    {
-    "depTime": "20261224144900",
-    "arrTime": "20261224184000",
+    "depTime": "20261226144200",
+    "arrTime": "20261226163500",
+    "charge": "39000",
+    "grade": "KTX",
+    "trainNo": "00147"
+   },
+   {
+    "depTime": "20261226144900",
+    "arrTime": "20261226184000",
     "charge": "21100",
     "grade": "무궁화호",
     "trainNo": "01161"
    },
    {
-    "depTime": "20261224145800",
-    "arrTime": "20261224165800",
+    "depTime": "20261226145800",
+    "arrTime": "20261226165800",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00047"
    },
    {
-    "depTime": "20261224152300",
-    "arrTime": "20261224170500",
+    "depTime": "20261226151900",
+    "arrTime": "20261226174900",
+    "charge": "32600",
+    "grade": "KTX",
+    "trainNo": "00175"
+   },
+   {
+    "depTime": "20261226152300",
+    "arrTime": "20261226170500",
+    "charge": "39000",
+    "grade": "KTX-산천(A-type)",
+    "trainNo": "00149"
+   },
+   {
+    "depTime": "20261226152300",
+    "arrTime": "20261226170500",
     "charge": "39000",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00219"
    },
    {
-    "depTime": "20261224153900",
-    "arrTime": "20261224191700",
+    "depTime": "20261226153900",
+    "arrTime": "20261226191700",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01019"
    },
    {
-    "depTime": "20261224154500",
-    "arrTime": "20261224172100",
+    "depTime": "20261226154500",
+    "arrTime": "20261226172100",
     "charge": "39000",
-    "grade": "KTX",
-    "trainNo": "00049"
+    "grade": "KTX-청룡",
+    "trainNo": "09151"
    },
    {
-    "depTime": "20261224155000",
-    "arrTime": "20261224172800",
+    "depTime": "20261226154500",
+    "arrTime": "20261226172100",
     "charge": "39000",
-    "grade": "KTX-산천(A-type)",
-    "trainNo": "00271"
+    "grade": "KTX-청룡",
+    "trainNo": "00151"
    },
    {
-    "depTime": "20261224155000",
-    "arrTime": "20261224172800",
+    "depTime": "20261226155000",
+    "arrTime": "20261226172800",
     "charge": "39000",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00051"
    },
    {
-    "depTime": "20261224155600",
-    "arrTime": "20261224173700",
+    "depTime": "20261226155000",
+    "arrTime": "20261226172800",
+    "charge": "39000",
+    "grade": "KTX-산천",
+    "trainNo": "00293"
+   },
+   {
+    "depTime": "20261226155600",
+    "arrTime": "20261226173700",
+    "charge": "39000",
+    "grade": "KTX-산천(B-type)",
+    "trainNo": "00237"
+   },
+   {
+    "depTime": "20261226155600",
+    "arrTime": "20261226173700",
     "charge": "39000",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00273"
    },
    {
-    "depTime": "20261224160200",
-    "arrTime": "20261224183500",
+    "depTime": "20261226160200",
+    "arrTime": "20261226183500",
     "charge": "32600",
     "grade": "KTX",
     "trainNo": "00125"
    },
    {
-    "depTime": "20261224161800",
-    "arrTime": "20261224180600",
-    "charge": "39000",
-    "grade": "KTX-산천(A-type)",
-    "trainNo": "00221"
-   },
-   {
-    "depTime": "20261224161800",
-    "arrTime": "20261224180600",
+    "depTime": "20261226161800",
+    "arrTime": "20261226180600",
     "charge": "39000",
     "grade": "KTX-산천",
     "trainNo": "00275"
    },
    {
-    "depTime": "20261224163300",
-    "arrTime": "20261224181100",
+    "depTime": "20261226161800",
+    "arrTime": "20261226180600",
+    "charge": "39000",
+    "grade": "KTX-산천(A-type)",
+    "trainNo": "00221"
+   },
+   {
+    "depTime": "20261226163300",
+    "arrTime": "20261226181100",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00053"
    },
    {
-    "depTime": "20261224164700",
-    "arrTime": "20261224183000",
+    "depTime": "20261226164700",
+    "arrTime": "20261226183000",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00055"
    },
    {
-    "depTime": "20261224165000",
-    "arrTime": "20261224201600",
+    "depTime": "20261226165000",
+    "arrTime": "20261226201600",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01021"
    },
    {
-    "depTime": "20261224165500",
-    "arrTime": "20261224204200",
+    "depTime": "20261226165500",
+    "arrTime": "20261226204200",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01023"
    },
    {
-    "depTime": "20261224165900",
-    "arrTime": "20261224185200",
+    "depTime": "20261226165900",
+    "arrTime": "20261226185200",
     "charge": "39000",
-    "grade": "KTX",
-    "trainNo": "00057"
+    "grade": "KTX-산천",
+    "trainNo": "00161"
    },
    {
-    "depTime": "20261224171300",
-    "arrTime": "20261224185600",
+    "depTime": "20261226171300",
+    "arrTime": "20261226185600",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00107"
    },
    {
-    "depTime": "20261224172300",
-    "arrTime": "20261224191700",
+    "depTime": "20261226172300",
+    "arrTime": "20261226191700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00059"
    },
    {
-    "depTime": "20261224172900",
-    "arrTime": "20261224214500",
+    "depTime": "20261226172900",
+    "arrTime": "20261226214500",
     "charge": "21100",
     "grade": "무궁화호",
     "trainNo": "01163"
    },
    {
-    "depTime": "20261224173300",
-    "arrTime": "20261224192700",
-    "charge": "39000",
-    "grade": "KTX-산천",
-    "trainNo": "00277"
-   },
-   {
-    "depTime": "20261224173300",
-    "arrTime": "20261224192700",
+    "depTime": "20261226173300",
+    "arrTime": "20261226192700",
     "charge": "39000",
     "grade": "KTX-산천",
     "trainNo": "00223"
    },
    {
-    "depTime": "20261224175800",
-    "arrTime": "20261224194700",
+    "depTime": "20261226173300",
+    "arrTime": "20261226192700",
+    "charge": "39000",
+    "grade": "KTX-산천",
+    "trainNo": "00277"
+   },
+   {
+    "depTime": "20261226175800",
+    "arrTime": "20261226194700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00061"
    },
    {
-    "depTime": "20261224180300",
-    "arrTime": "20261224200000",
+    "depTime": "20261226180300",
+    "arrTime": "20261226200000",
     "charge": "38600",
     "grade": "KTX",
     "trainNo": "00225"
    },
    {
-    "depTime": "20261224181300",
-    "arrTime": "20261224200700",
+    "depTime": "20261226181300",
+    "arrTime": "20261226200700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00063"
    },
    {
-    "depTime": "20261224182400",
-    "arrTime": "20261224201900",
+    "depTime": "20261226182400",
+    "arrTime": "20261226201900",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00065"
    },
    {
-    "depTime": "20261224184100",
-    "arrTime": "20261224204700",
+    "depTime": "20261226184100",
+    "arrTime": "20261226204700",
     "charge": "38600",
     "grade": "KTX",
     "trainNo": "00109"
    },
    {
-    "depTime": "20261224185300",
-    "arrTime": "20261224212600",
+    "depTime": "20261226185300",
+    "arrTime": "20261226212600",
     "charge": "32600",
     "grade": "KTX",
     "trainNo": "00127"
    },
    {
-    "depTime": "20261224185800",
-    "arrTime": "20261224205000",
+    "depTime": "20261226185800",
+    "arrTime": "20261226205000",
     "charge": "39000",
     "grade": "KTX",
-    "trainNo": "04005"
+    "trainNo": "00153"
    },
    {
-    "depTime": "20261224192000",
-    "arrTime": "20261224210100",
+    "depTime": "20261226192000",
+    "arrTime": "20261226210100",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00067"
    },
    {
-    "depTime": "20261224192500",
-    "arrTime": "20261224225400",
+    "depTime": "20261226192500",
+    "arrTime": "20261226225400",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01111"
    },
    {
-    "depTime": "20261224193500",
-    "arrTime": "20261224212200",
-    "charge": "39000",
-    "grade": "KTX-산천",
-    "trainNo": "09069"
-   },
-   {
-    "depTime": "20261224193500",
-    "arrTime": "20261224212200",
+    "depTime": "20261226193500",
+    "arrTime": "20261226212200",
     "charge": "39000",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00069"
    },
    {
-    "depTime": "20261224195800",
-    "arrTime": "20261224215000",
+    "depTime": "20261226193500",
+    "arrTime": "20261226212200",
+    "charge": "39000",
+    "grade": "KTX-산천",
+    "trainNo": "09069"
+   },
+   {
+    "depTime": "20261226194400",
+    "arrTime": "20261226213100",
+    "charge": "39000",
+    "grade": "KTX",
+    "trainNo": "00181"
+   },
+   {
+    "depTime": "20261226194800",
+    "arrTime": "20261226222000",
+    "charge": "32600",
+    "grade": "KTX",
+    "trainNo": "00177"
+   },
+   {
+    "depTime": "20261226195400",
+    "arrTime": "20261226214000",
+    "charge": "39000",
+    "grade": "KTX",
+    "trainNo": "00155"
+   },
+   {
+    "depTime": "20261226195800",
+    "arrTime": "20261226215000",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00071"
    },
    {
-    "depTime": "20261224200900",
-    "arrTime": "20261224234700",
+    "depTime": "20261226200900",
+    "arrTime": "20261226234700",
     "charge": "31400",
     "grade": "ITX-새마을",
     "trainNo": "01025"
    },
    {
-    "depTime": "20261224202800",
-    "arrTime": "20261224221200",
+    "depTime": "20261226201300",
+    "arrTime": "20261226220000",
+    "charge": "39000",
+    "grade": "KTX",
+    "trainNo": "00157"
+   },
+   {
+    "depTime": "20261226202800",
+    "arrTime": "20261226221200",
     "charge": "38600",
     "grade": "KTX",
     "trainNo": "00073"
    },
    {
-    "depTime": "20261224203800",
-    "arrTime": "20261224223100",
+    "depTime": "20261226203800",
+    "arrTime": "20261226223100",
     "charge": "39000",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00279"
    },
    {
-    "depTime": "20261224203800",
-    "arrTime": "20261224223100",
+    "depTime": "20261226203800",
+    "arrTime": "20261226223100",
     "charge": "39000",
     "grade": "KTX-산천",
     "trainNo": "00227"
    },
    {
-    "depTime": "20261224204900",
-    "arrTime": "20261224224400",
+    "depTime": "20261226204900",
+    "arrTime": "20261226224400",
     "charge": "38600",
-    "grade": "KTX-산천",
-    "trainNo": "00111"
+    "grade": "KTX",
+    "trainNo": "00183"
    },
    {
-    "depTime": "20261224205800",
-    "arrTime": "20261224225100",
+    "depTime": "20261226205800",
+    "arrTime": "20261226225100",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00075"
    },
    {
-    "depTime": "20261224212800",
-    "arrTime": "20261224231700",
+    "depTime": "20261226212800",
+    "arrTime": "20261226231700",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00077"
    },
    {
-    "depTime": "20261224213300",
-    "arrTime": "20261224232100",
+    "depTime": "20261226213300",
+    "arrTime": "20261226232100",
     "charge": "39000",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00079"
    },
    {
-    "depTime": "20261224213800",
-    "arrTime": "20261224233400",
+    "depTime": "20261226213300",
+    "arrTime": "20261226232100",
+    "charge": "39000",
+    "grade": "KTX-산천(A-type)",
+    "trainNo": "00295"
+   },
+   {
+    "depTime": "20261226213800",
+    "arrTime": "20261226233400",
     "charge": "38600",
     "grade": "KTX",
     "trainNo": "00113"
    },
    {
-    "depTime": "20261224215800",
-    "arrTime": "20261224235400",
+    "depTime": "20261226215800",
+    "arrTime": "20261226235400",
     "charge": "38600",
     "grade": "KTX",
     "trainNo": "00081"
    },
    {
-    "depTime": "20261224220800",
-    "arrTime": "20261224235600",
+    "depTime": "20261226220800",
+    "arrTime": "20261226235600",
     "charge": "39000",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00229"
    },
    {
-    "depTime": "20261224221800",
-    "arrTime": "20261225000600",
+    "depTime": "20261226221800",
+    "arrTime": "20261227000600",
     "charge": "39000",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00281"
    },
    {
-    "depTime": "20261224222800",
-    "arrTime": "20261225001600",
+    "depTime": "20261226222800",
+    "arrTime": "20261227001600",
     "charge": "39000",
     "grade": "KTX",
     "trainNo": "00083"
    },
    {
-    "depTime": "20261224225800",
-    "arrTime": "20261225010500",
+    "depTime": "20261226224900",
+    "arrTime": "20261227003000",
+    "charge": "39000",
+    "grade": "KTX",
+    "trainNo": "00159"
+   },
+   {
+    "depTime": "20261226225800",
+    "arrTime": "20261227010500",
     "charge": "38600",
     "grade": "KTX",
     "trainNo": "00137"
    }
   ],
-  "fetchedAt": "2026-12-23"
+  "fetchedAt": "2026-12-25"
  },
  {
   "depTerminalId": "NAT010000",
@@ -1941,161 +2081,161 @@
   "arrTerminalNm": "대구",
   "trips": [
    {
-    "depTime": "20261225055400",
-    "arrTime": "20261225093400",
+    "depTime": "20261226055400",
+    "arrTime": "20261226093400",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01001"
    },
    {
-    "depTime": "20261225061200",
-    "arrTime": "20261225100700",
+    "depTime": "20261226061200",
+    "arrTime": "20261226100700",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01003"
    },
    {
-    "depTime": "20261225063700",
-    "arrTime": "20261225105800",
+    "depTime": "20261226063700",
+    "arrTime": "20261226105800",
     "charge": "20900",
     "grade": "무궁화호",
     "trainNo": "01151"
    },
    {
-    "depTime": "20261225070200",
-    "arrTime": "20261225102700",
+    "depTime": "20261226070200",
+    "arrTime": "20261226102700",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01005"
    },
    {
-    "depTime": "20261225071500",
-    "arrTime": "20261225111800",
+    "depTime": "20261226071500",
+    "arrTime": "20261226111800",
     "charge": "20900",
     "grade": "무궁화호",
     "trainNo": "01153"
    },
    {
-    "depTime": "20261225075400",
-    "arrTime": "20261225120300",
+    "depTime": "20261226075400",
+    "arrTime": "20261226120300",
     "charge": "20900",
     "grade": "무궁화호",
     "trainNo": "01155"
    },
    {
-    "depTime": "20261225084900",
-    "arrTime": "20261225121700",
+    "depTime": "20261226084900",
+    "arrTime": "20261226121700",
     "charge": "31100",
     "grade": "ITX-마음",
     "trainNo": "01007"
    },
    {
-    "depTime": "20261225102300",
-    "arrTime": "20261225135900",
+    "depTime": "20261226102300",
+    "arrTime": "20261226135900",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01009"
    },
    {
-    "depTime": "20261225104800",
-    "arrTime": "20261225141400",
+    "depTime": "20261226104800",
+    "arrTime": "20261226141400",
     "charge": "31100",
     "grade": "ITX-마음",
     "trainNo": "01011"
    },
    {
-    "depTime": "20261225112000",
-    "arrTime": "20261225144500",
+    "depTime": "20261226112000",
+    "arrTime": "20261226144500",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01101"
    },
    {
-    "depTime": "20261225120200",
-    "arrTime": "20261225153100",
+    "depTime": "20261226120200",
+    "arrTime": "20261226153100",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01013"
    },
    {
-    "depTime": "20261225122200",
-    "arrTime": "20261225155900",
+    "depTime": "20261226122200",
+    "arrTime": "20261226155900",
     "charge": "31100",
     "grade": "ITX-마음",
     "trainNo": "01015"
    },
    {
-    "depTime": "20261225130200",
-    "arrTime": "20261225171100",
+    "depTime": "20261226130200",
+    "arrTime": "20261226171100",
     "charge": "20900",
     "grade": "무궁화호",
     "trainNo": "01157"
    },
    {
-    "depTime": "20261225135300",
-    "arrTime": "20261225172300",
+    "depTime": "20261226135300",
+    "arrTime": "20261226172300",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01017"
    },
    {
-    "depTime": "20261225140200",
-    "arrTime": "20261225175800",
+    "depTime": "20261226140200",
+    "arrTime": "20261226175800",
     "charge": "20900",
     "grade": "무궁화호",
     "trainNo": "01159"
    },
    {
-    "depTime": "20261225144900",
-    "arrTime": "20261225183400",
+    "depTime": "20261226144900",
+    "arrTime": "20261226183400",
     "charge": "20900",
     "grade": "무궁화호",
     "trainNo": "01161"
    },
    {
-    "depTime": "20261225153900",
-    "arrTime": "20261225191100",
+    "depTime": "20261226153900",
+    "arrTime": "20261226191100",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01019"
    },
    {
-    "depTime": "20261225165000",
-    "arrTime": "20261225201000",
+    "depTime": "20261226165000",
+    "arrTime": "20261226201000",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01021"
    },
    {
-    "depTime": "20261225165500",
-    "arrTime": "20261225203600",
+    "depTime": "20261226165500",
+    "arrTime": "20261226203600",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01023"
    },
    {
-    "depTime": "20261225172900",
-    "arrTime": "20261225213900",
+    "depTime": "20261226172900",
+    "arrTime": "20261226213900",
     "charge": "20900",
     "grade": "무궁화호",
     "trainNo": "01163"
    },
    {
-    "depTime": "20261225192500",
-    "arrTime": "20261225224800",
+    "depTime": "20261226192500",
+    "arrTime": "20261226224800",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01111"
    },
    {
-    "depTime": "20261225200900",
-    "arrTime": "20261225234100",
+    "depTime": "20261226200900",
+    "arrTime": "20261226234100",
     "charge": "31100",
     "grade": "ITX-새마을",
     "trainNo": "01025"
    }
   ],
-  "fetchedAt": "2026-12-24"
+  "fetchedAt": "2026-12-25"
  },
  {
   "depTerminalId": "NAT010000",
@@ -2104,112 +2244,112 @@
   "arrTerminalNm": "서대구",
   "trips": [
    {
-    "depTime": "20261225055800",
-    "arrTime": "20261225074600",
+    "depTime": "20261226055800",
+    "arrTime": "20261226074600",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00005"
    },
    {
-    "depTime": "20261225082300",
-    "arrTime": "20261225101100",
+    "depTime": "20261226082300",
+    "arrTime": "20261226101100",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00205"
    },
    {
-    "depTime": "20261225093300",
-    "arrTime": "20261225112100",
-    "charge": "37900",
-    "grade": "KTX-산천(A-type)",
-    "trainNo": "00209"
-   },
-   {
-    "depTime": "20261225093300",
-    "arrTime": "20261225112100",
+    "depTime": "20261226093300",
+    "arrTime": "20261226112100",
     "charge": "37900",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00023"
    },
    {
-    "depTime": "20261225101800",
-    "arrTime": "20261225120500",
+    "depTime": "20261226093300",
+    "arrTime": "20261226112100",
+    "charge": "37900",
+    "grade": "KTX-산천(A-type)",
+    "trainNo": "00209"
+   },
+   {
+    "depTime": "20261226101800",
+    "arrTime": "20261226120500",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00143"
    },
    {
-    "depTime": "20261225131300",
-    "arrTime": "20261225150600",
+    "depTime": "20261226131300",
+    "arrTime": "20261226150600",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00105"
    },
    {
-    "depTime": "20261225133800",
-    "arrTime": "20261225152000",
+    "depTime": "20261226133800",
+    "arrTime": "20261226152000",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00217"
    },
    {
-    "depTime": "20261225143300",
-    "arrTime": "20261225162100",
+    "depTime": "20261226143300",
+    "arrTime": "20261226162100",
     "charge": "37900",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00269"
    },
    {
-    "depTime": "20261225180300",
-    "arrTime": "20261225195100",
+    "depTime": "20261226180300",
+    "arrTime": "20261226195100",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00225"
    },
    {
-    "depTime": "20261225184100",
-    "arrTime": "20261225203900",
+    "depTime": "20261226184100",
+    "arrTime": "20261226203900",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00109"
    },
    {
-    "depTime": "20261225202800",
-    "arrTime": "20261225220300",
+    "depTime": "20261226202800",
+    "arrTime": "20261226220300",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00073"
    },
    {
-    "depTime": "20261225204900",
-    "arrTime": "20261225223600",
+    "depTime": "20261226204900",
+    "arrTime": "20261226223600",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00183"
    },
    {
-    "depTime": "20261225213800",
-    "arrTime": "20261225232600",
+    "depTime": "20261226213800",
+    "arrTime": "20261226232600",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00113"
    },
    {
-    "depTime": "20261225215800",
-    "arrTime": "20261225234600",
+    "depTime": "20261226215800",
+    "arrTime": "20261226234600",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00081"
    },
    {
-    "depTime": "20261225225800",
-    "arrTime": "20261226005600",
+    "depTime": "20261226225800",
+    "arrTime": "20261227005600",
     "charge": "37900",
     "grade": "KTX",
     "trainNo": "00137"
    }
   ],
-  "fetchedAt": "2026-12-24"
+  "fetchedAt": "2026-12-25"
  },
  {
   "depTerminalId": "NAT010000",
@@ -2218,42 +2358,42 @@
   "arrTerminalNm": "광주송정",
   "trips": [
    {
-    "depTime": "20261225062200",
-    "arrTime": "20261225082800",
+    "depTime": "20261226062200",
+    "arrTime": "20261226082800",
     "charge": "42400",
     "grade": "KTX",
     "trainNo": "00405"
    },
    {
-    "depTime": "20261225070500",
-    "arrTime": "20261225095100",
+    "depTime": "20261226070500",
+    "arrTime": "20261226095100",
     "charge": "41800",
     "grade": "KTX-산천",
     "trainNo": "00453"
    },
    {
-    "depTime": "20261225073900",
-    "arrTime": "20261225094200",
+    "depTime": "20261226073900",
+    "arrTime": "20261226094200",
     "charge": "42400",
     "grade": "KTX-산천(A-type)",
     "trainNo": "00409"
    },
    {
-    "depTime": "20261225162900",
-    "arrTime": "20261225183500",
+    "depTime": "20261226162900",
+    "arrTime": "20261226183500",
     "charge": "42400",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00431"
    },
    {
-    "depTime": "20261225192900",
-    "arrTime": "20261225214100",
+    "depTime": "20261226192900",
+    "arrTime": "20261226214100",
     "charge": "42400",
     "grade": "KTX-산천(B-type)",
     "trainNo": "00437"
    }
   ],
-  "fetchedAt": "2026-12-24"
+  "fetchedAt": "2026-12-25"
  },
  {
   "depTerminalId": "NAT010000",
